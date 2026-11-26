@@ -38,7 +38,7 @@
       welcome: 'Xin chào anh/chị 👋 Em là trợ lý tự động của ReplyFlow. Anh/chị muốn tìm hiểu điều gì ạ?',
       quick: [
         ['Bảng giá các gói', 'gia goi'],
-        ['Dùng thử 19.000đ', 'dung thu'],
+        ['Phí khởi tạo 19.000đ', 'khoi tao'],
         ['Cách lấy Page ID', 'page id'],
         ['Có an toàn cho Fanpage?', 'an toan'],
         ['Gặp tư vấn viên', 'lien he']
@@ -47,10 +47,10 @@
         { k: ['goi dien', 'nguoi that', 'tu van vien', 'gap nhan vien'], a: CONTACT_LINE, action: 'contact' },
         { k: ['giao hang', 'ship'], a: 'Dạ ReplyFlow tư vấn phí và thời gian giao hàng theo đúng chính sách anh/chị cài đặt cho shop, đồng thời tự hỏi địa chỉ, số điện thoại khi khách muốn đặt ạ.' },
         { k: ['xin chao', 'hello', 'chao ', 'alo', 'hi '], a: 'Dạ em chào anh/chị ạ! ReplyFlow giúp Fanpage tự trả lời khách 24/7, tự ẩn số điện thoại trong bình luận và tự xác nhận chuyển khoản. Anh/chị đang bán ngành hàng gì để em tư vấn kỹ hơn ạ?' },
-        { k: ['ruby', 'diamond', 'kim cuong', 'ban dut', 'tron doi', 'vinh vien', 'goi cao'], a: 'Dạ hiện tại cả 3 gói VIP, RUBY và DIAMOND (bản quyền trọn đời) đều đã mở đăng ký chính thức.\n• Gói VIP: tháng đầu 19.000đ, sau đó 10.000đ/tháng (chốt đơn & ẩn SĐT).\n• Gói RUBY (299.000đ/tháng): tăng trưởng với AI học lịch sử chat cũ, cá nhân hóa 6 nhóm tâm lý Cialdini và xuất Excel chuyên sâu.\n• Gói DIAMOND (1.999.000đ bán đứt trọn đời 1 Fanpage): toàn quyền cài trên máy riêng Self-Hosted, không giới hạn khách hàng, hỗ trợ 1-1.\nAnh/chị chọn gói ngay tại mục Kích hoạt hoặc nhắn Zalo ' + CONTACT.phone + ' nhé.' },
-        { k: ['gia han', '10k', '10.000', '10000', 'het han'], a: 'Dạ sau tháng dùng thử, phí duy trì gói VIP là 10.000đ/tháng.\nAnh/chị chọn "Gia hạn 1 tháng — 10.000đ" ở mục Kích hoạt, nhập Page ID rồi quét QR. Thời gian sẽ được cộng dồn vào hạn đang còn, không bị mất ngày ạ.' },
-        { k: ['dung thu', '19k', '19.000', '2000', 'trial', 'thu nghiem'], a: 'Dạ gói VIP có tháng đầu dùng thử chỉ 19.000đ (mức chuyển tối thiểu để hệ thống ghi nhận).\n• Dùng đầy đủ tính năng gói VIP trong 30 ngày\n• Mỗi Fanpage được dùng thử 1 lần\n• Sau đó 10.000đ/tháng, không tự trừ tiền — anh/chị chủ động gia hạn khi muốn dùng tiếp.' },
-        { k: ['gia', 'bao nhieu', 'phi', 'chi phi', 'bang gia', 'goi', 'tien'], a: 'Dạ ReplyFlow hiện mở bán đầy đủ cả 3 gói:\n• VIP: tháng đầu 19.000đ, sau đó 10.000đ/tháng\n• RUBY: gói tăng trưởng (học lịch sử chat cũ & cá nhân hóa theo từng khách)\n• DIAMOND: gói toàn diện (bản quyền trọn đời 1 Fanpage)\nAnh/chị kéo xuống mục "Bảng giá" để xem chi tiết quyền lợi từng gói ạ.' },
+        { k: ['ruby', 'diamond', 'kim cuong', 'ban dut', 'tron doi', 'vinh vien', 'goi cao'], a: 'Dạ hiện tại cả 3 gói VIP, RUBY và DIAMOND (bản quyền trọn đời) đều đã mở đăng ký chính thức.\n• Gói VIP: phí khởi tạo ban đầu 19.000đ (đã kèm 30 ngày), sau đó duy trì 10.000đ/tháng (chốt đơn & ẩn SĐT).\n• Gói RUBY (299.000đ/tháng): tăng trưởng với AI học lịch sử chat cũ, cá nhân hóa 6 nhóm tâm lý Cialdini và xuất Excel chuyên sâu.\n• Gói DIAMOND (1.999.000đ bán đứt trọn đời 1 Fanpage): toàn quyền cài trên máy riêng Self-Hosted, không giới hạn khách hàng, hỗ trợ 1-1.\nAnh/chị chọn gói ngay tại mục Kích hoạt hoặc nhắn Zalo ' + CONTACT.phone + ' nhé.' },
+        { k: ['gia han', '10k', '10.000', '10000', 'het han', 'duy tri'], a: 'Dạ sau 30 ngày khởi tạo ban đầu, phí duy trì gói VIP chỉ 10.000đ/tháng.\nAnh/chị chọn "Gia hạn thêm 30 ngày sử dụng — 10.000đ" ở mục Kích hoạt, nhập Page ID rồi quét QR. Thời gian sẽ được cộng dồn vào hạn đang còn, không bị mất ngày ạ.' },
+        { k: ['khoi tao', '19k', '19.000', 'phi khoi tao', 'dung thu', 'trial'], a: 'Dạ gói VIP có phí khởi tạo ban đầu chỉ 19.000đ:\n• Đã bao gồm 30 ngày sử dụng trọn vẹn toàn bộ tính năng cao cấp của gói VIP\n• Mỗi Fanpage chỉ cần đóng phí khởi tạo 1 lần duy nhất khi kết nối ban đầu\n• Từ tháng thứ 2, phí duy trì chỉ 10.000đ/tháng, hoàn toàn không tự trừ tiền — anh/chị chủ động gia hạn khi có nhu cầu.' },
+        { k: ['gia', 'bao nhieu', 'phi', 'chi phi', 'bang gia', 'goi', 'tien'], a: 'Dạ ReplyFlow hiện mở bán đầy đủ cả 3 gói:\n• VIP: phí khởi tạo 19.000đ (kèm 30 ngày), sau đó duy trì 10.000đ/tháng\n• RUBY: gói tăng trưởng (học lịch sử chat cũ & cá nhân hóa theo từng khách)\n• DIAMOND: gói toàn diện (bản quyền trọn đời 1 Fanpage)\nAnh/chị kéo xuống mục "Bảng giá" để xem chi tiết quyền lợi từng gói ạ.' },
         { k: ['page id', 'id trang', 'lay id', 'fanpage id', 'id page', 'id cua trang'], a: 'Cách lấy Page ID:\n1. Mở Fanpage trên Facebook\n2. Bấm "Giới thiệu" → "Tính minh bạch của Trang"\n3. Sao chép dãy số "ID Trang"\nSau đó dán vào ô Page ID ở mục Kích hoạt là hệ thống tự tạo mã QR đúng nội dung ạ.' },
         { k: ['chua kich hoat', 'chua thay', 'khong kich hoat', 'loi', 'khong duoc', 'chuyen roi'], a: 'Dạ anh/chị vui lòng kiểm tra lại nội dung chuyển khoản đã ghi đúng dãy số Page ID của Fanpage (ví dụ: 100234567890123) chưa ạ.\nNếu đã đúng mà sau 5 phút vẫn chưa kích hoạt, anh/chị gửi ảnh giao dịch qua Zalo ' + CONTACT.phone + ' hoặc Telegram ' + CONTACT.telegramName + ', bên em xử lý ngay ạ.' },
         { k: ['kich hoat', 'bao lau', 'chuyen khoan', 'thanh toan', 'qr', 'nap'], a: 'Dạ quy trình rất đơn giản:\n1. Nhập Page ID\n2. Chọn gói\n3. Quét mã QR bằng app ngân hàng (đã điền sẵn số tiền và nội dung)\nHệ thống tự kích hoạt trong vài giây sau khi nhận tiền ạ.' },
@@ -85,24 +85,25 @@
         { k: ['gia', 'chi phi', 'bao nhieu', 'phi'], a: 'Dạ chi phí VidFlow phụ thuộc số kênh và số video mỗi ngày. Anh/chị nhắn Telegram ' + CONTACT.telegramName + ' hoặc Zalo ' + CONTACT.phone + ' để nhận báo giá phù hợp ạ.' },
         { k: ['demo', 'xem thu', 'dung thu', 'lich'], a: 'Dạ bên em demo trực tiếp trên kênh mẫu, không cần cam kết trước. Anh/chị nhắn Telegram ' + CONTACT.telegramName + ' hoặc Zalo ' + CONTACT.phone + ' để đặt lịch ạ.', action: 'contact' },
         { k: ['ban quyen', 'copyright', 'vi pham'], a: 'Dạ video thành phẩm thuộc quyền sở hữu của anh/chị. VidFlow ưu tiên tư liệu hợp lệ và có bước kiểm tra chất lượng trước khi đăng ạ. Chi tiết xem tại "Điều khoản VidFlow".' },
-        { k: ['ban hang', 'fanpage', 'replyflow', 'tra loi tin nhan'], a: 'Dạ nếu anh/chị cần trợ lý tự trả lời tin nhắn Fanpage, bên em có ReplyFlow — đang có gói dùng thử 19.000đ ở trang replyflow.html ạ.' },
+        { k: ['ban hang', 'fanpage', 'replyflow', 'tra loi tin nhan'], a: 'Dạ nếu anh/chị cần trợ lý tự trả lời tin nhắn Fanpage, bên em có ReplyFlow — phí khởi tạo chỉ 19.000đ (kèm 30 ngày sử dụng) tại trang replyflow ạ.' },
         { k: ['lien he', 'nguoi that', 'tu van', 'zalo', 'telegram', 'hotline'], a: CONTACT_LINE, action: 'contact' }
       ]
     },
 
     hub: {
       title: 'Trợ lý ShareThings',
-      welcome: 'Xin chào anh/chị 👋 ShareThings hiện có ReplyFlow (trợ lý bán hàng Fanpage) và VidFlow (tự động làm video). Anh/chị quan tâm sản phẩm nào ạ?',
+      welcome: 'Xin chào anh/chị 👋 ShareThings hiện có ReplyFlow (trợ lý bán hàng Fanpage), VidFlow (tự động làm video) và BabyGuard AI (giám sát giấc ngủ bé). Anh/chị quan tâm sản phẩm nào ạ?',
       quick: [
         ['ReplyFlow', 'replyflow'],
+        ['BabyGuard AI', 'babyguard'],
         ['VidFlow', 'vidflow'],
         ['Liên hệ', 'lien he']
       ],
       intents: [
-        { k: ['replyflow', 'fanpage', 'tin nhan', 'ban hang', 'chot don'], a: 'Dạ ReplyFlow giúp Fanpage tự trả lời khách 24/7, ẩn số điện thoại trong bình luận và xác nhận chuyển khoản. Đang có gói dùng thử 19.000đ — anh/chị xem tại trang ReplyFlow ạ.', action: 'go:replyflow.html' },
-        { k: ['vidflow', 'video', 'youtube', 'tiktok'], a: 'Dạ VidFlow tự làm và đăng video cho nhiều kênh Facebook, YouTube, TikTok. Anh/chị xem chi tiết tại trang VidFlow ạ.', action: 'go:vidflow.html' },
-        { k: ['babyguard', 'em be', 'camera'], a: 'Dạ BabyGuard đang trong giai đoạn thử nghiệm nội bộ, bên em sẽ thông báo khi ra mắt ạ.' },
-        { k: ['gia', 'bao nhieu', 'chi phi'], a: 'Dạ ReplyFlow có gói VIP chỉ 19.000đ tháng đầu, sau đó 10.000đ/tháng. VidFlow báo giá theo số kênh. Anh/chị quan tâm sản phẩm nào ạ?' },
+        { k: ['replyflow', 'fanpage', 'tin nhan', 'ban hang', 'chot don'], a: 'Dạ ReplyFlow giúp Fanpage tự trả lời khách 24/7, ẩn số điện thoại trong bình luận và xác nhận chuyển khoản. Phí khởi tạo chỉ 19.000đ (kèm 30 ngày) — anh/chị xem tại trang ReplyFlow ạ.', action: 'go:replyflow' },
+        { k: ['vidflow', 'video', 'youtube', 'tiktok'], a: 'Dạ VidFlow tự làm và đăng video cho nhiều kênh Facebook, YouTube, TikTok. Anh/chị xem chi tiết tại trang VidFlow ạ.', action: 'go:vidflow' },
+        { k: ['babyguard', 'em be', 'camera'], a: 'Dạ BabyGuard AI là hệ thống giám sát an toàn giấc ngủ cho bé thông minh qua camera, dùng thử 14 ngày miễn phí. Anh/chị xem chi tiết tại trang BabyGuard nhé.', action: 'go:babyguard' },
+        { k: ['gia', 'bao nhieu', 'chi phi'], a: 'Dạ ReplyFlow có phí khởi tạo gói VIP chỉ 19.000đ (kèm 30 ngày), sau đó phí duy trì 10.000đ/tháng. BabyGuard AI có 14 ngày dùng thử miễn phí và bản quyền 49.000đ trọn đời. Anh/chị quan tâm sản phẩm nào ạ?' },
         { k: ['lien he', 'zalo', 'telegram', 'hotline', 'tu van'], a: CONTACT_LINE, action: 'contact' }
       ]
     }
