@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Rounded Obsidian Slate tile -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#0F172A"/>
+  <!-- Minimalist geometric owl head + ear tufts -->
+  <path d="M30 42 L26 24 L48 34 C53 32 58 31 64 31 C70 31 75 32 80 34 L102 24 L98 42 C104 50 107 60 107 71 C107 92 89 104 64 104 C39 104 21 92 21 71 C21 60 24 50 30 42 Z"
+        fill="none" stroke="#F8FAFC" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Left eye ring -->
+  <circle cx="47" cy="64" r="14.5" fill="none" stroke="#F8FAFC" stroke-width="6"/>
+  <circle cx="47" cy="64" r="5.5" fill="#F8FAFC"/>
+  <!-- Right eye ring -->
+  <circle cx="81" cy="64" r="14.5" fill="none" stroke="#F8FAFC" stroke-width="6"/>
+  <circle cx="81" cy="64" r="5.5" fill="#F8FAFC"/>
+  <!-- Minimalist warm terracotta beak -->
+  <polygon points="64,74 57.5,84 64,91 70.5,84" fill="#EA580C"/>
+</svg>
