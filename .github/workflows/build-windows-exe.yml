@@ -1,0 +1,94 @@
+name: Build VidFlow Windows EXE (Inno Setup 6.4.3 Commercial-Free)
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'download/VidFlow_Windows.zip'
+      - '.github/workflows/build-windows-exe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-exe:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Inno Setup 6.4.3 (Commercial-Free Open Source)
+        shell: pwsh
+        run: |
+          $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
+          if (-not (Test-Path $iscc)) {
+            choco install innosetup --version=6.4.3 -y --no-progress
+          }
+          & $iscc /? | Select-Object -First 3
+
+      - name: Extract VidFlow_Windows.zip and Generate Inno Setup Script
+        shell: pwsh
+        run: |
+          $stage = "$env:RUNNER_TEMP\vf_stage"
+          if (Test-Path $stage) { Remove-Item -Recurse -Force $stage }
+          Expand-Archive -Path "download\VidFlow_Windows.zip" -DestinationPath $stage -Force
+          $srcDir = Join-Path $stage "VidFlow_Windows"
+          if (-not (Test-Path $srcDir)) { throw "Missing VidFlow_Windows folder inside zip" }
+
+          $outDir = (Resolve-Path "download").Path
+          $issPath = "$env:RUNNER_TEMP\vidflow.iss"
+
+          @"
+          [Setup]
+          AppId={{8E9F4A10-6C21-4E53-9F72-7C8A9B20D610}
+          AppName=VidFlow Studio
+          AppVersion=6.2.0
+          AppPublisher=ShareThings
+          AppPublisherURL=https://sharethings.top/vidflow
+          DefaultDirName={localappdata}\VidFlowStudio
+          DefaultGroupName=VidFlow Studio
+          PrivilegesRequired=lowest
+          Compression=lzma2/max
+          SolidCompression=yes
+          WizardStyle=modern
+          OutputDir=$outDir
+          OutputBaseFilename=VidFlow_Setup_Windows
+
+          [Languages]
+          Name: "english"; MessagesFile: "compiler:Default.isl"
+
+          [Tasks]
+          Name: "desktopicon"; Description: "Create a Desktop shortcut"; GroupDescription: "Additional icons:"
+
+          [Files]
+          Source: "$srcDir\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
+
+          [Icons]
+          Name: "{group}\VidFlow Studio"; Filename: "{app}\VidFlow Studio.bat"; WorkingDir: "{app}"
+          Name: "{group}\Tat VidFlow Studio"; Filename: "{app}\Tat_VidFlow_Studio.bat"; WorkingDir: "{app}"
+          Name: "{autodesktop}\VidFlow Studio"; Filename: "{app}\VidFlow Studio.bat"; WorkingDir: "{app}"; Tasks: desktopicon
+
+          [Run]
+          Filename: "{app}\VidFlow Studio.bat"; Description: "Launch VidFlow Studio"; Flags: shellexec postinstall skipifsilent
+          "@ | Set-Content -Path $issPath -Encoding UTF8
+
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" $issPath
+          Get-Item "download\VidFlow_Setup_Windows.exe" | Select-Object Name, Length, LastWriteTime
+
+      - name: Commit and Push VidFlow_Setup_Windows.exe to main and master
+        shell: bash
+        run: |
+          git config user.name "ShareThings Release Bot"
+          git config user.email "bot@sharethings.top"
+          git add download/VidFlow_Setup_Windows.exe
+          if git diff --cached --quiet; then
+            echo "No changes in VidFlow_Setup_Windows.exe"
+          else
+            git commit -m "chore(release): auto-build VidFlow_Setup_Windows.exe via GitHub Actions [skip ci]"
+            git branch -f master HEAD
+            git push origin HEAD:main
+            git push origin master --force
+          fi
