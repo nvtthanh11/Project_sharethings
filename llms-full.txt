@@ -1,0 +1,66 @@
+# ShareThings Ecosystem (Việt Nam) — Tài Liệu Kỹ Thuật Đầy Đủ Cho AI Search
+
+Trang chủ hệ sinh thái: https://sharethings.top/
+Đơn vị vận hành: ShareThings (TP. Hồ Chí Minh, Việt Nam)
+Liên hệ hỗ trợ 1-1: Zalo/Hotline 0908674036 · Telegram @nvtthanh11 · Email contact@sharethings.top
+Tuân thủ pháp lý: Nghị định 13/2023/NĐ-CP về Bảo vệ dữ liệu cá nhân, thanh toán VietQR tự động qua SePay (https://app.sharethings.top).
+
+---
+
+## PHẦN 1: CAM CỦA BÉ (v3.1.3) — CAMERA AI GIÁM SÁT GIẤC NGỦ & NHỊP THỞ CHO BÉ
+
+URL chính thức: https://sharethings.top/camcuabe/
+Cẩm nang 12 câu hỏi Camera chăm em bé giá rẻ: https://sharethings.top/camcuabe/camera-cham-em-be-gia-re.html
+Blog Chăm Con: https://sharethings.top/camcuabe/blog/
+Chính sách bảo mật, Miễn trừ y tế & Hoàn tiền: https://sharethings.top/camcuabe/policy.html
+
+### 1.1 Kiến trúc & Lợi thế kỹ thuật
+- Thay vì bắt phụ huynh mua camera em bé chuyên dụng đắt tiền (5–10 triệu đồng kèm thuê bao đám mây hàng tháng), **Cam Của Bé** tận dụng sức mạnh CPU/Neural Engine của chính chiếc máy tính **Mac (macOS Apple Silicon M1–M4)** hoặc **Windows 10/11** trong nhà để chạy AI trực tiếp tại chỗ (ONNX Runtime / Apple CoreML).
+- Hỗ trợ mọi Webcam USB, camera tích hợp laptop và tự động quét trong mạng LAN các dòng camera Wi-Fi RTSP/ONVIF phổ thông giá 350.000đ–500.000đ như **TP-Link Tapo (C200/C210/C220), Imou (Ranger 2/Cue 2), Ezviz (C6N/TY1), Reolink, Hikvision, Dahua** (hoạt động ổn định cả với hồng ngoại ban đêm).
+- **100% Zero-Cloud Edge AI:** Video và âm thanh phòng ngủ xử lý cục bộ trên máy tính gia đình, không tải lên máy chủ bên thứ ba. Xem từ xa trên iPhone/Android qua mã QR PWA khóa mã hóa 128-bit riêng của từng gia đình, kết hợp gửi ảnh chụp cảnh báo tức thì qua Telegram.
+
+### 1.2 Các tính năng giám sát & chăm sóc bé
+1. **Đo nhịp thở quang học lồng ngực không dây (BPM):** Không cần đeo vòng chân hay cảm biến lên làn da nhạy cảm của trẻ sơ sinh.
+2. **Cảnh báo lật sấp & chăn che mặt 24/7:** Phân tích 17 khớp xương RTMPose + 478 điểm mặt 3D theo chuẩn tư thế ngủ an toàn AAP, gửi ngay hình ảnh cảnh báo về Telegram ba mẹ.
+3. **Lọc tiếng ọ ẹ chuyển giấc REM 3 giây:** Phân biệt tiếng cựa mình/rên nhẹ ngắn khi bé chuyển chu kỳ ngủ 50 phút với tiếng khóc thật (YAMNet + Silero VAD), giảm tối đa báo động giả ban đêm.
+4. **Cân đối góc nghiêng đầu 3D:** Thống kê tỷ lệ Trái / Giữa / Phải trong 10 ngày để ba mẹ chủ động xoay trở phòng ngừa lệch bẹp đầu.
+5. **Phiếu tóm tắt khám Nhi 1 trang A4 chuẩn WHO / AAP / SBAR:** Tổng hợp giờ ngủ, nhịp thở trung bình, số tiếng ho đêm, lượng sữa/tã và bách phân vị tăng trưởng WHO chỉ bằng 1 cú nhấp chuột.
+6. **Kể chuyện ru ngủ & Đàm thoại 2 chiều:** Giúp gắn kết với bé trước giờ ngủ.
+
+### 1.3 Chính sách Tải về miễn phí & Bảng giá VNĐ (Thanh toán VietQR SePay)
+- **Tải về miễn phí (0đ · Không cần thẻ ngân hàng):**
+  - 14 ngày đầu: Mở sẵn 100% tính năng Pro.
+  - Sau 14 ngày: Nếu chưa nâng cấp, Cam Của Bé tự chuyển về **Chế độ Camera thường miễn phí trọn đời** (vẫn kết nối và xem trực tiếp camera bình thường; tạm tắt AI, kể chuyện, báo cáo A4 và đàm thoại; vẫn nhận thông báo cập nhật qua App & Telegram; không tự động trừ tiền ngầm).
+- **Gói Tháng Pro:** **29.000đ / tháng** (30 ngày) — Đã bao gồm trọn bộ AI cục bộ & Cloud AI tích hợp sẵn, cài lên là dùng ngay, không cần tự tạo API Key.
+- **Gói Năm Pro:** **199.000đ / năm** (365 ngày, ~16.500đ/tháng, tiết kiệm 43%) — Đã bao gồm trọn bộ AI cục bộ & Cloud AI tích hợp sẵn.
+- **Cơ chế kích hoạt:** Tạo đơn VietQR trực tiếp tại https://sharethings.top/camcuabe/ (qua API `https://app.sharethings.top/api/babyguard/billing/create-order`), trong ứng dụng hoặc 1 chạm qua Telegram `@ASiu_baby_bot`. SePay xác thực tự động trong 3–5 giây và cấp License Key. Hoàn tiền 100% trong 30 ngày nếu không tương thích hoặc không hài lòng.
+- **Miễn trừ y tế:** Cam Của Bé là phần mềm hỗ trợ theo dõi giấc ngủ & chăm sóc trẻ dân dụng tại nhà, không phải thiết bị y tế chẩn đoán bệnh và không thay thế sự giám sát trực tiếp của người lớn hay bác sĩ Nhi khoa.
+
+### 1.4 Cẩm nang "Camera chăm em bé giá rẻ" (12 Câu hỏi trọng tâm)
+URL: https://sharethings.top/camcuabe/camera-cham-em-be-gia-re.html
+Giải đáp chi tiết cách kết hợp camera Wi-Fi 350K–500K hoặc webcam cũ với Cam Của Bé để có đầy đủ tính năng đo nhịp thở, cảnh báo lật sấp, nhìn đêm hồng ngoại, chống báo động giả 3 giây và bảo mật 100% nội bộ.
+
+---
+
+## PHẦN 2: VidFlow Studio — Hệ Thống Sản Xuất Video Tự Động Đa Kênh
+
+Web Studio trực tiếp: https://app.sharethings.top/
+Trang giới thiệu & Desktop: https://sharethings.top/vidflow.html
+Pháp lý: https://sharethings.top/vidflow-privacy.html · https://sharethings.top/vidflow-terms.html
+
+- **Chức năng:** Tự động biên tập kịch bản, dựng video 2D/Editorial theo nhiều mẫu Template độc lập (Editorial Story Cards, Bản Tin Tối, Kinetic Bold, Người Que 12fps, Chibi Pastel, Storybook 2.5D, Cosmic Vector), giọng đọc AI 48kHz tự nhiên, nhạc nền Auto-Ducking và xuất bản video MP4 tỷ lệ 9:16 (TikTok, Facebook Reels, YouTube Shorts) hoặc 16:9 dài 10–15 phút.
+- **Tối ưu phân phối & Bản quyền:** Đồ họa dựng từ vector nguyên bản sạch Content ID 100%; tẩy sạch siêu dữ liệu kỹ thuật trước khi xuất xưởng để hạn chế bị gắn nhãn AI trên mạng xã hội. Hỗ trợ chạy cả trên Web lẫn Desktop (kết nối Ollama Local AI 0đ tiền Token).
+
+---
+
+## PHẦN 3: ReplyFlow — Trợ Lý Bán Hàng & CSKH Tự Động Cho Fanpage
+
+URL chính thức: https://sharethings.top/replyflow/
+Hướng dẫn cài đặt: https://sharethings.top/replyflow-huong-dan.html
+Pháp lý: https://sharethings.top/replyflow-privacy.html · https://sharethings.top/replyflow-terms.html · https://sharethings.top/replyflow-data-deletion.html
+
+- **Chức năng:** Kết nối chính thức qua Meta Graph API (tuyệt đối không cần mật khẩu Facebook cá nhân), tự động tư vấn chốt đơn 24/7 trên Fanpage, ẩn ngay bình luận chứa số điện thoại để chống cướp khách, tạo mã VietQR động gửi khách và tự động đối soát qua Webhook SePay.
+- **Bảng giá:**
+  - **VIP:** Phí khởi tạo ban đầu `19.000đ` (đã kèm 30 ngày), duy trì `10.000đ/tháng`.
+  - **RUBY:** `299.000đ/tháng` (AI học lịch sử chat & cá nhân hóa theo tâm lý khách hàng).
+  - **DIAMOND:** `1.999.000đ` bản quyền trọn đời 1 Fanpage (cài đặt riêng Self-Hosted).

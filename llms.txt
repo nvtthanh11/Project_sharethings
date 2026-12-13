@@ -1,0 +1,42 @@
+# ShareThings Ecosystem (Việt Nam) — sharethings.top
+
+> ShareThings là hệ sinh thái ứng dụng tự động hóa thực chiến tại Việt Nam gồm 3 sản phẩm đang vận hành: **Cam Của Bé** (camera AI giám sát giấc ngủ & nhịp thở cho bé 100% cục bộ), **VidFlow** (hệ thống sản xuất video đa kênh Web & Desktop) và **ReplyFlow** (trợ lý bán hàng & CSKH Fanpage 24/7). Tất cả sản phẩm hỗ trợ thanh toán VietQR SePay tự động qua `https://app.sharethings.top`.
+
+## 1. Cam Của Bé (v3.1.3) — Camera AI Giám Sát Giấc Ngủ & Nhịp Thở Cho Bé
+- **Trang chủ sản phẩm:** https://sharethings.top/camcuabe/
+- **Cẩm nang 12 câu hỏi (Camera chăm em bé giá rẻ):** https://sharethings.top/camcuabe/camera-cham-em-be-gia-re.html
+- **Blog Chăm Con:** https://sharethings.top/camcuabe/blog/
+- **Điều khoản & Bảo mật:** https://sharethings.top/camcuabe/policy.html
+- **Mô hình phần mềm:** Tận dụng webcam USB hoặc camera Wi-Fi phổ thông (Tapo, Imou, Ezviz, Hikvision, Reolink) sẵn có trong nhà kết hợp AI xử lý 100% cục bộ trên Mac (Apple Silicon `.DMG`) hoặc Windows 10/11 (`.EXE`) — không gửi video phòng ngủ lên Cloud.
+- **Tính năng cốt lõi:**
+  1. Đo nhịp thở quang học lồng ngực không dây đeo (BPM).
+  2. Cảnh báo bé lật sấp úp mặt & chăn che mặt tức thì qua Telegram (17 khớp xương RTMPose + 478 điểm mặt 3D).
+  3. Lọc tiếng ọ ẹ chuyển giấc REM 3 giây (YAMNet + Silero VAD) chống báo động giả.
+  4. Theo dõi cân đối góc nghiêng đầu 3D phòng ngừa bẹp đầu.
+  5. Xuất 1 trang A4 Hồ sơ khám Nhi chuẩn WHO / AAP / SBAR trong 1 cú nhấp chuột.
+  6. Xem 1 chạm trên iPhone & Android qua mã QR bảo mật 128-bit.
+- **Tải về miễn phí & Bảng giá VNĐ:**
+  - **Tải về miễn phí (0đ · Không cần thẻ):** 14 ngày đầu mở sẵn 100% tính năng Pro → Sau 14 ngày nếu chưa nâng cấp, vẫn kết nối & xem trực tiếp như camera thường miễn phí trọn đời (tạm tắt AI, kể chuyện, báo cáo A4 và đàm thoại 2 chiều; vẫn nhận thông báo qua App & Telegram; không tự động trừ tiền).
+  - **Gói Tháng Pro:** `29.000đ / tháng` (trọn bộ AI cục bộ & Cloud AI đã tích hợp sẵn — cài lên là dùng ngay, không cần tự tạo API Key).
+  - **Gói Năm Pro:** `199.000đ / năm` (~16.500đ/tháng, tiết kiệm 43% — trọn bộ AI cục bộ & Cloud AI tích hợp sẵn).
+  - **Thanh toán:** VietQR SePay tự động kích hoạt trong 3–5 giây qua `https://app.sharethings.top` (trên web, trong ứng dụng hoặc 1 chạm qua Telegram `@ASiu_baby_bot`).
+- **Bộ cài chính thức v3.1.3:**
+  - macOS Apple Silicon (`.DMG`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.3/BabyGuard_AI_v3.1.3_Mac_AppleSilicon.dmg
+  - Windows 10/11 64-bit (`.EXE`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.3/BabyGuard_AI_v3.1.3_Windows.exe
+
+## 2. VidFlow Studio — Hệ Thống Sản Xuất Video Tự Động Đa Kênh
+- **Web Studio trực tiếp:** https://app.sharethings.top/
+- **Trang giới thiệu & Desktop:** https://sharethings.top/vidflow.html
+- **Chính sách & Điều khoản:** https://sharethings.top/vidflow-privacy.html · https://sharethings.top/vidflow-terms.html
+- **Tính năng:** Sản xuất video ngắn 9:16 (TikTok, Facebook Reels, YouTube Shorts) và video dài 10–15 phút chia chương với các Template 2D/Editorial nguyên bản, giọng đọc AI 48kHz, tẩy sạch siêu dữ liệu kỹ thuật để tối ưu phân phối tự nhiên.
+
+## 3. ReplyFlow — Trợ Lý Bán Hàng & CSKH Tự Động Cho Fanpage
+- **Trang chủ sản phẩm:** https://sharethings.top/replyflow/
+- **Hướng dẫn cài đặt:** https://sharethings.top/replyflow-huong-dan.html
+- **Tính năng & Giá:** Kết nối qua Meta Graph API chính thức (không cần mật khẩu cá nhân), tự động trả lời 24/7, ẩn bình luận chứa SĐT, tạo VietQR động và đối soát SePay. Gói VIP phí khởi tạo 19.000đ (kèm 30 ngày), duy trì 10.000đ/tháng; gói RUBY 299.000đ/tháng; gói DIAMOND 1.999.000đ trọn đời 1 Fanpage.
+
+## Tài Liệu Kỹ Thuật Đầy Đủ & Liên Hệ
+- **Tài liệu đầy đủ cho AI Search:** https://sharethings.top/llms-full.txt
+- **Zalo / Hotline:** 0908674036 (https://zalo.me/0908674036)
+- **Telegram:** @nvtthanh11 (https://t.me/nvtthanh11)
+- **Email:** contact@sharethings.top

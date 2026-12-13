@@ -2,8 +2,6 @@
    ShareThings — site.js
    1) Light / Dark theme toggle (lưu lựa chọn trong localStorage)
    2) Chat widget trả lời theo KỊCH BẢN CÓ SẴN, chạy 100% trong trình duyệt.
-      KHÔNG gọi API AI, KHÔNG dùng bất kỳ API key nào => 0đ chi phí,
-      không lộ key, không lộ cấu trúc hệ thống.
    Chọn bộ kịch bản qua <body data-product="replyflow|vidflow|hub">
    ========================================================= */
 (function () {
@@ -14,7 +12,7 @@
     zalo: 'https://zalo.me/0908674036',
     telegram: 'https://t.me/nvtthanh11',
     telegramName: '@nvtthanh11',
-    email: 'nvtthanh11@gmail.com'
+    email: 'contact@sharethings.top'
   };
 
   /* ---------------- Theme ---------------- */
@@ -55,7 +53,7 @@
         { k: ['chua kich hoat', 'chua thay', 'khong kich hoat', 'loi', 'khong duoc', 'chuyen roi'], a: 'Dạ anh/chị vui lòng kiểm tra lại nội dung chuyển khoản đã ghi đúng dãy số Page ID của Fanpage (ví dụ: 100234567890123) chưa ạ.\nNếu đã đúng mà sau 5 phút vẫn chưa kích hoạt, anh/chị gửi ảnh giao dịch qua Zalo ' + CONTACT.phone + ' hoặc Telegram ' + CONTACT.telegramName + ', bên em xử lý ngay ạ.' },
         { k: ['kich hoat', 'bao lau', 'chuyen khoan', 'thanh toan', 'qr', 'nap'], a: 'Dạ quy trình rất đơn giản:\n1. Nhập Page ID\n2. Chọn gói\n3. Quét mã QR bằng app ngân hàng (đã điền sẵn số tiền và nội dung)\nHệ thống tự kích hoạt trong vài giây sau khi nhận tiền ạ.' },
         { k: ['khoa page', 'an toan', 'bi khoa', 'vi pham', 'chinh sach facebook', 'checkpoint'], a: 'Dạ ReplyFlow kết nối qua kênh chính thức do Facebook cung cấp cho doanh nghiệp, không cần mật khẩu Facebook của anh/chị, và tuân thủ quy định nhắn tin của Facebook. Anh/chị có thể gỡ kết nối bất cứ lúc nào trong phần cài đặt Facebook ạ.' },
-        { k: ['can gi', 'chuan bi', 'yeu cau', 'cai dat', 'setup', 'huong dan', 'bat dau'], a: 'Dạ ReplyFlow có hướng dẫn chi tiết cho cả 2 hình thức:\n• Gói Cloud (VIP/RUBY): Không cần cài đặt phần mềm, chỉ đăng nhập Dashboard nạp bảng giá + gắn VietQR/SePay là chạy.\n• Gói DIAMOND (tự cài máy riêng Windows/Mac): Có hướng dẫn từng bước cài PostgreSQL, file .env và kết nối Webhook Meta.\nAnh/chị bấm nút bên dưới để xem trang Hướng dẫn chi tiết, hoặc nhắn Zalo ' + CONTACT.phone + ' để bên em setup giúp 1-1 ạ.', action: 'go:replyflow-huong-dan' },
+        { k: ['can gi', 'chuan bi', 'yeu cau', 'cai dat', 'setup', 'huong dan', 'bat dau'], a: 'Dạ ReplyFlow có hướng dẫn chi tiết cho cả 2 hình thức:\n• Gói Cloud (VIP/RUBY): Không cần cài đặt phần mềm, chỉ đăng nhập Dashboard nạp bảng giá + gắn VietQR/SePay là chạy.\n• Gói DIAMOND (tự cài máy riêng Windows/Mac): Có hướng dẫn từng bước cài PostgreSQL, file .env và kết nối Webhook Meta.\nAnh/chị bấm nút bên dưới để xem trang Hướng dẫn chi tiết, hoặc nhắn Zalo ' + CONTACT.phone + ' để bên em setup giúp 1-1 ạ.', action: 'go:/replyflow-huong-dan' },
         { k: ['ban dem', '24/7', 'nghi', 'luc nao', 'ngay le'], a: 'Dạ ReplyFlow hoạt động 24/7, kể cả ban đêm và ngày lễ. Khi nhân viên của shop vào trả lời thì hệ thống tự nhường lại để không bị trùng tin nhắn ạ.' },
         { k: ['so dien thoai', 'binh luan', 'cuop khach', 'an sdt', 'comment'], a: 'Dạ khi khách để lại số điện thoại dưới bài viết, ReplyFlow tự ẩn bình luận gần như ngay lập tức và nhắn tin riêng cho khách, giúp đối thủ không thể lấy được thông tin khách của shop ạ.' },
         { k: ['bill', 'xac nhan', 'anh chuyen khoan', 'doi soat', 'vietqr', 'sepay', 'qr'], a: 'Dạ khi chốt đơn chuyển khoản, ReplyFlow tự tạo mã VietQR động đúng số tiền kèm nội dung DHxxx gửi vào Messenger. Nếu shop gắn Webhook SePay (miễn phí gói đầu), hệ thống tự xác thực 100% khi tiền thật vào tài khoản. Nếu chưa gắn SePay, AI OCR đọc bill dự phòng và cảnh báo chủ shop kiểm tra tài khoản trước khi gửi hàng ạ.' },
@@ -63,7 +61,8 @@
         { k: ['nhieu page', 'nhieu fanpage', '2 page', 'hai page', 'agency'], a: 'Dạ mỗi gói áp dụng cho 1 Fanpage. Nếu anh/chị cần dùng cho nhiều Fanpage hoặc làm agency, vui lòng liên hệ Telegram ' + CONTACT.telegramName + ' để được báo giá riêng ạ.' },
         { k: ['hoan tien', 'tra lai tien', 'refund'], a: 'Dạ chi tiết chính sách hoàn tiền anh/chị xem tại trang "Điều khoản dịch vụ" ở cuối trang. Nếu có vấn đề kỹ thuật, bên em luôn ưu tiên hỗ trợ khắc phục trước ạ.' },
         { k: ['du lieu', 'bao mat', 'xoa du lieu', 'rieng tu', 'privacy'], a: 'Dạ ReplyFlow không bán hay chia sẻ dữ liệu khách hàng của shop cho bên thứ ba. Anh/chị xem chi tiết tại "Chính sách bảo mật" và có thể yêu cầu xóa dữ liệu bất cứ lúc nào ở trang "Xóa dữ liệu" ạ.' },
-        { k: ['video', 'vidflow'], a: 'Dạ nếu anh/chị cần tự động làm và đăng video, bên em có sản phẩm VidFlow. Anh/chị xem tại trang vidflow.html nhé.' },
+        { k: ['video', 'vidflow'], a: 'Dạ nếu anh/chị cần tự động làm và đăng video, bên em có sản phẩm VidFlow tại app.sharethings.top hoặc trang /vidflow nhé.' },
+        { k: ['cam cua be', 'em be', 'camera'], a: 'Dạ bên em có phần mềm Cam Của Bé (camera AI giám sát giấc ngủ & nhịp thở cho bé 100% cục bộ) tại /camcuabe/ ạ.', action: 'go:/camcuabe/' },
         { k: ['lien he', 'nguoi that', 'nhan vien', 'tu van vien', 'goi dien', 'zalo', 'telegram', 'hotline'], a: CONTACT_LINE, action: 'contact' }
       ]
     },
@@ -79,31 +78,31 @@
       ],
       intents: [
         { k: ['xin chao', 'hello', 'chao ', 'alo', 'hi '], a: 'Dạ em chào anh/chị! VidFlow giúp tự động làm và đăng video cho nhiều kênh cùng lúc. Anh/chị đang quản lý khoảng bao nhiêu kênh ạ?' },
-        { k: ['lam duoc gi', 'la gi', 'tinh nang', 'chuc nang'], a: 'Dạ VidFlow tự tìm chủ đề đang được quan tâm, viết kịch bản, dựng video ngắn và dài, rồi đăng đúng lịch lên các kênh của anh/chị. Đội ngũ chỉ cần duyệt và theo dõi kết quả ạ.' },
-        { k: ['nen tang', 'facebook', 'youtube', 'tiktok', 'dang len'], a: 'Dạ VidFlow hỗ trợ đăng lên Facebook, YouTube và TikTok qua kênh chính thức của từng nền tảng ạ.' },
-        { k: ['dai', 'thoi luong', 'phut', 'ngan'], a: 'Dạ VidFlow làm được cả video ngắn và video dài khoảng 10–15 phút ạ.' },
-        { k: ['gia', 'chi phi', 'bao nhieu', 'phi'], a: 'Dạ chi phí VidFlow phụ thuộc số kênh và số video mỗi ngày. Anh/chị nhắn Telegram ' + CONTACT.telegramName + ' hoặc Zalo ' + CONTACT.phone + ' để nhận báo giá phù hợp ạ.' },
-        { k: ['demo', 'xem thu', 'dung thu', 'lich'], a: 'Dạ bên em demo trực tiếp trên kênh mẫu, không cần cam kết trước. Anh/chị nhắn Telegram ' + CONTACT.telegramName + ' hoặc Zalo ' + CONTACT.phone + ' để đặt lịch ạ.', action: 'contact' },
-        { k: ['ban quyen', 'copyright', 'vi pham'], a: 'Dạ video thành phẩm thuộc quyền sở hữu của anh/chị. VidFlow ưu tiên tư liệu hợp lệ và có bước kiểm tra chất lượng trước khi đăng ạ. Chi tiết xem tại "Điều khoản VidFlow".' },
-        { k: ['ban hang', 'fanpage', 'replyflow', 'tra loi tin nhan'], a: 'Dạ nếu anh/chị cần trợ lý tự trả lời tin nhắn Fanpage, bên em có ReplyFlow — phí khởi tạo chỉ 19.000đ (kèm 30 ngày sử dụng) tại trang replyflow ạ.' },
+        { k: ['lam duoc gi', 'la gi', 'tinh nang', 'chuc nang'], a: 'Dạ VidFlow tự tìm chủ đề đang được quan tâm, viết kịch bản, dựng video ngắn và dài, rồi xuất bản tối ưu cho các kênh của anh/chị tại app.sharethings.top hoặc bản Desktop ạ.' },
+        { k: ['nen tang', 'facebook', 'youtube', 'tiktok', 'dang len'], a: 'Dạ VidFlow hỗ trợ xuất bản video chuẩn 9:16 và 16:9 cho Facebook Reels, YouTube Shorts/Video và TikTok ạ.' },
+        { k: ['dai', 'thoi luong', 'phut', 'ngan'], a: 'Dạ VidFlow làm được cả video ngắn 9:16 lẫn video dài khoảng 10–15 phút chia chương ạ.' },
+        { k: ['gia', 'chi phi', 'bao nhieu', 'phi'], a: 'Dạ bạn có thể dùng thử ngay tại app.sharethings.top hoặc tải bản Desktop miễn phí. Gói Pro linh hoạt từ 39.000đ/tháng hoặc nhắn Telegram ' + CONTACT.telegramName + ' để được tư vấn gói phù hợp ạ.' },
+        { k: ['demo', 'xem thu', 'dung thu', 'lich'], a: 'Dạ anh/chị có thể trải nghiệm trực tiếp tại app.sharethings.top hoặc nhắn Telegram ' + CONTACT.telegramName + ' / Zalo ' + CONTACT.phone + ' để bên em hỗ trợ demo ạ.', action: 'contact' },
+        { k: ['ban quyen', 'copyright', 'vi pham'], a: 'Dạ video thành phẩm thuộc quyền sở hữu của anh/chị, đồ họa dựng từ vector nguyên bản nên sạch bản quyền 100%. Chi tiết xem tại "Điều khoản VidFlow".' },
+        { k: ['ban hang', 'fanpage', 'replyflow', 'tra loi tin nhan'], a: 'Dạ nếu anh/chị cần trợ lý tự trả lời tin nhắn Fanpage, bên em có ReplyFlow — phí khởi tạo chỉ 19.000đ (kèm 30 ngày sử dụng) tại /replyflow/ ạ.', action: 'go:/replyflow/' },
         { k: ['lien he', 'nguoi that', 'tu van', 'zalo', 'telegram', 'hotline'], a: CONTACT_LINE, action: 'contact' }
       ]
     },
 
     hub: {
       title: 'Trợ lý ShareThings',
-      welcome: 'Xin chào anh/chị 👋 ShareThings hiện có ReplyFlow (trợ lý bán hàng Fanpage), VidFlow (tự động làm video) và BabyGuard AI (giám sát giấc ngủ bé). Anh/chị quan tâm sản phẩm nào ạ?',
+      welcome: 'Xin chào anh/chị 👋 ShareThings hiện có Cam Của Bé (giám sát giấc ngủ & nhịp thở cho bé), VidFlow (tự động làm video) và ReplyFlow (trợ lý bán hàng Fanpage). Anh/chị quan tâm sản phẩm nào ạ?',
       quick: [
-        ['ReplyFlow', 'replyflow'],
-        ['BabyGuard AI', 'babyguard'],
+        ['Cam Của Bé', 'cam cua be'],
         ['VidFlow', 'vidflow'],
+        ['ReplyFlow', 'replyflow'],
         ['Liên hệ', 'lien he']
       ],
       intents: [
-        { k: ['replyflow', 'fanpage', 'tin nhan', 'ban hang', 'chot don'], a: 'Dạ ReplyFlow giúp Fanpage tự trả lời khách 24/7, ẩn số điện thoại trong bình luận và xác nhận chuyển khoản. Phí khởi tạo chỉ 19.000đ (kèm 30 ngày) — anh/chị xem tại trang ReplyFlow ạ.', action: 'go:replyflow' },
-        { k: ['vidflow', 'video', 'youtube', 'tiktok'], a: 'Dạ VidFlow tự làm và đăng video cho nhiều kênh Facebook, YouTube, TikTok. Anh/chị xem chi tiết tại trang VidFlow ạ.', action: 'go:vidflow' },
-        { k: ['babyguard', 'em be', 'camera'], a: 'Dạ BabyGuard AI là hệ thống giám sát an toàn giấc ngủ cho bé thông minh qua camera, dùng thử 14 ngày miễn phí. Anh/chị xem chi tiết tại trang BabyGuard nhé.', action: 'go:babyguard' },
-        { k: ['gia', 'bao nhieu', 'chi phi'], a: 'Dạ ReplyFlow có phí khởi tạo gói VIP chỉ 19.000đ (kèm 30 ngày), sau đó phí duy trì 10.000đ/tháng. BabyGuard AI có 14 ngày dùng thử miễn phí và bản quyền 49.000đ trọn đời. Anh/chị quan tâm sản phẩm nào ạ?' },
+        { k: ['cam cua be', 'em be', 'camera', 'giac ngu', 'nhip tho', 'babyguard'], a: 'Dạ Cam Của Bé giúp tận dụng camera Wi-Fi hoặc webcam sẵn có để đo nhịp thở không dây, cảnh báo lật sấp qua Telegram và xuất phiếu khám Nhi A4 (100% cục bộ). Tải về miễn phí 14 ngày full tính năng (sau đó xem camera thường miễn phí trọn đời); gói Pro 29.000đ/tháng hoặc 199.000đ/năm tích hợp sẵn AI qua VietQR SePay.', action: 'go:/camcuabe/' },
+        { k: ['replyflow', 'fanpage', 'tin nhan', 'ban hang', 'chot don'], a: 'Dạ ReplyFlow giúp Fanpage tự trả lời khách 24/7, ẩn số điện thoại trong bình luận và xác nhận chuyển khoản. Phí khởi tạo gói VIP chỉ 19.000đ (kèm 30 ngày) — anh/chị xem tại trang ReplyFlow ạ.', action: 'go:/replyflow/' },
+        { k: ['vidflow', 'video', 'youtube', 'tiktok'], a: 'Dạ VidFlow tự tạo kịch bản, dựng video 2D/Editorial và giọng đọc phòng thu cho Facebook, YouTube, TikTok tại app.sharethings.top. Anh/chị xem chi tiết tại trang VidFlow ạ.', action: 'go:/vidflow' },
+        { k: ['gia', 'bao nhieu', 'chi phi'], a: 'Dạ bảng giá hệ sinh thái ShareThings:\n• Cam Của Bé: Tải miễn phí 14 ngày full (sau đó xem camera thường miễn phí trọn đời); Pro 29.000đ/tháng hoặc 199.000đ/năm (VietQR SePay).\n• ReplyFlow: Phí khởi tạo VIP 19.000đ (kèm 30 ngày), duy trì 10.000đ/tháng.\n• VidFlow: Dùng thử miễn phí trên Web Studio (app.sharethings.top) hoặc Desktop.\nAnh/chị quan tâm sản phẩm nào ạ?' },
         { k: ['lien he', 'zalo', 'telegram', 'hotline', 'tu van'], a: CONTACT_LINE, action: 'contact' }
       ]
     }
@@ -186,7 +185,6 @@
       var textToSearch = query || display;
       var res = findAnswer(kb, textToSearch);
 
-      // Nếu có sẵn trong kịch bản: trả lời ngay lập tức trong 0.25 giây
       if (res && res.action !== 'contact') {
         setTimeout(function () {
           bot(res.a);
@@ -200,7 +198,6 @@
         return;
       }
 
-      // Nếu nằm ngoài kịch bản: Gọi API Gemini AI thông minh qua máy chủ (Bảo mật 100%, không lộ API key)
       var typingEl = el('div', 'chat-msg bot', 'Đang suy nghĩ câu trả lời...');
       typingEl.style.opacity = '0.7';
       typingEl.style.fontStyle = 'italic';
