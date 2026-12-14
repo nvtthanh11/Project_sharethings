@@ -2,7 +2,7 @@
 
 > ShareThings là hệ sinh thái ứng dụng tự động hóa thực chiến tại Việt Nam gồm 3 sản phẩm đang vận hành: **Cam Của Bé** (camera AI giám sát giấc ngủ & nhịp thở cho bé 100% cục bộ), **VidFlow** (hệ thống sản xuất video đa kênh Web & Desktop) và **ReplyFlow** (trợ lý bán hàng & CSKH Fanpage 24/7). Tất cả sản phẩm hỗ trợ thanh toán VietQR SePay tự động qua `https://app.sharethings.top`.
 
-## 1. Cam Của Bé (v3.1.3) — Camera AI Giám Sát Giấc Ngủ & Nhịp Thở Cho Bé
+## 1. Cam Của Bé (v3.1.4) — Camera AI Giám Sát Giấc Ngủ & Nhịp Thở Cho Bé
 - **Trang chủ sản phẩm:** https://sharethings.top/camcuabe/
 - **Cẩm nang 12 câu hỏi (Camera chăm em bé giá rẻ):** https://sharethings.top/camcuabe/camera-cham-em-be-gia-re.html
 - **Blog Chăm Con:** https://sharethings.top/camcuabe/blog/
@@ -20,9 +20,9 @@
   - **Gói Tháng Pro:** `29.000đ / tháng` (trọn bộ AI cục bộ & Cloud AI đã tích hợp sẵn — cài lên là dùng ngay, không cần tự tạo API Key).
   - **Gói Năm Pro:** `199.000đ / năm` (~16.500đ/tháng, tiết kiệm 43% — trọn bộ AI cục bộ & Cloud AI tích hợp sẵn).
   - **Thanh toán:** VietQR SePay tự động kích hoạt trong 3–5 giây qua `https://app.sharethings.top` (trên web, trong ứng dụng hoặc 1 chạm qua Telegram `@ASiu_baby_bot`).
-- **Bộ cài chính thức v3.1.3:**
-  - macOS Apple Silicon (`.DMG`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.3/BabyGuard_AI_v3.1.3_Mac_AppleSilicon.dmg
-  - Windows 10/11 64-bit (`.EXE`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.3/BabyGuard_AI_v3.1.3_Windows.exe
+- **Bộ cài chính thức v3.1.4:**
+  - macOS Apple Silicon (`.DMG`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.4/BabyGuard_AI_v3.1.4_Mac_AppleSilicon.dmg
+  - Windows 10/11 64-bit (`.EXE`): https://github.com/nvtthanh11/Babyguard/releases/download/v3.1.4/BabyGuard_AI_v3.1.4_Windows.exe
 
 ## 2. VidFlow Studio — Hệ Thống Sản Xuất Video Tự Động Đa Kênh
 - **Web Studio trực tiếp:** https://app.sharethings.top/
