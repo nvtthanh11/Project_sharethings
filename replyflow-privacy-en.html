@@ -62,69 +62,52 @@
     <span class="eyebrow-sm">Legal Terms — ReplyFlow</span>
     <h1 class="section-title">Privacy Policy</h1>
     <p class="section-sub">Transparent description of how ReplyFlow processes, safeguards, and handles Facebook Page and Messenger Platform Data.</p>
-    <p class="legal-meta">Last Updated: November 2026 • Effective Date: November 04, 2026</p>
+    <p class="legal-meta">Last updated:&nbsp;December 15, 2026</p>
   </div>
 </section>
 <div class="wrap">
   <article class="legal-box">
-    <h2>1. Scope &amp; Meta Platform Compliance</h2>
-    <p>This Privacy Policy describes how ReplyFlow (a product within the ShareThings ecosystem) collects, processes, stores, and protects data when integrated with Facebook Fanpages via Meta’s official Messenger API and Webhooks. We strictly adhere to:</p>
-    <ul>
-      <li><strong>Meta Platform Terms</strong> and Meta Developer Policies.</li>
-      <li><strong>Decree 13/2023/ND-CP</strong> of the Government of Vietnam on Personal Data Protection.</li>
-      <li><strong>Law on Protection of Consumer Rights 2023</strong> and international data security standards.</li>
-    </ul>
+<h2>1. Scope &amp; Regulatory Compliance</h2>
+<p>This Privacy Policy explains how <strong>ReplyFlow v2 (ShareThings)</strong> collects, encrypts, processes, and safeguards data across Facebook Messenger, Facebook Comments, Instagram, Telegram, Web Livechat, and BYO Zalo OA. We comply with:</p>
+<ul>
+  <li><strong>Vietnam Decree 13/2023/ND-CP</strong> on Personal Data Protection.</li>
+  <li><strong>EU/UK GDPR</strong> and <strong>California CCPA/CPRA</strong>.</li>
+  <li><strong>Meta Platform Terms &amp; Developer Policies (v22+)</strong>.</li>
+</ul>
 
-    <h2>2. Data We Collect</h2>
-    <ul>
-      <li><strong>Fanpage Information:</strong> Page ID, Page name, and Page access tokens authorized by the administrator.</li>
-      <li><strong>Messenger Communications:</strong> Page-Scoped User ID (PSID provided by Meta, not personal Facebook account ID), public display name, message timestamps, and message contents.</li>
-      <li><strong>Public Comments:</strong> Public comments left on Page posts, used solely to respond and automatically hide comments containing customer phone numbers per administrator configuration.</li>
-      <li><strong>Customer-Initiated Images:</strong> Images voluntarily sent by customers (e.g., payment receipts) to verify order transactions.</li>
-      <li><strong>Order Fulfillment Information:</strong> Voluntarily provided details: customer name, shipping address, and phone number.</li>
-      <li><strong>Service Billing Information:</strong> Merchant payment records: amount, timestamp, and transfer memo. We never store banking passwords or credit card numbers.</li>
-    </ul>
+<h2>2. Data We Collect (Privacy-by-Design)</h2>
+<ul>
+  <li><strong>Workspace Account Data:</strong> Shop name, login email, PBKDF2-SHA256 hashed passwords, and channel tokens (Page Access Tokens, Bot Tokens, BYOK API Keys) encrypted at rest with <strong>AES-256 (Fernet)</strong>.</li>
+  <li><strong>Scoped Messaging Data:</strong> Strictly within authorized Pages/channels — Page-Scoped User ID (PSID), public display name, message/comment text, and phone/address voluntarily shared for order fulfillment.</li>
+  <li><strong>Opt-In Auto-Onboarding:</strong> Only when explicitly triggered by the merchant, the system scans up to the 50 most recent conversations solely to configure that workspace brand tone and private Smart Cache FAQs.</li>
+  <li><strong>Payment Metadata:</strong> We <strong>never</strong> store credit card numbers or banking passwords; we record only transaction reconciliation IDs from PCI-DSS compliant processors or SePay.</li>
+</ul>
 
-    <h2>3. Data We Do NOT Collect</h2>
-    <ul>
-      <li>Facebook personal account passwords or any credential data.</li>
-      <li>Friends lists, personal timeline newsfeeds, or private user data outside the authorized Page scope.</li>
-      <li>Sensitive biometric or health personal data.</li>
-    </ul>
+<h2>3. Strict Data Commitments</h2>
+<ul>
+  <li>We <strong>NEVER sell</strong> merchant or end-customer personal data.</li>
+  <li>We <strong>NEVER share</strong> private conversations for third-party advertising or data brokerage.</li>
+  <li>We <strong>NEVER use</strong> private shop messages to train public foundation AI models.</li>
+  <li><strong>Multi-Tenant Isolation (RLS):</strong> Every workspace is strictly isolated with zero cross-tenant data access.</li>
+</ul>
 
-    <h2>4. Purpose of Data Processing</h2>
-    <ul>
-      <li>Answering product inquiries, consulting customers, and logging orders on behalf of the Page administrator.</li>
-      <li>Masking public phone numbers in comments to protect consumer privacy and prevent lead poaching.</li>
-      <li>Verifying customer bank transfer payments.</li>
-      <li>Customer care messaging strictly within Meta’s standard messaging policies.</li>
-      <li>Compiling operational summaries and analytics for the Fanpage administrator.</li>
-      <li>Service activation, renewal, and technical support.</li>
-    </ul>
-    <p>We <strong>never sell customer data</strong>, do not share data with third parties for marketing or advertising purposes, and <strong>never utilize private customer conversations to train public AI foundation models</strong>.</p>
+<h2>4. Security &amp; Retention</h2>
+<ul>
+  <li>All traffic is encrypted over HTTPS/TLS; incoming Meta webhooks enforce <code>X-Hub-Signature-256</code> HMAC verification.</li>
+  <li>Product images are stored via isolated CDN storage (Cloudflare R2). Conversation history is retained solely to provide customer support and can be erased upon request at any time.</li>
+</ul>
 
-    <h2>5. Security &amp; Data Storage</h2>
-    <p>Data is stored in secured relational databases, protected by multi-layer firewalls, and encrypted in transit via TLS 1.3 / HSTS. Administrative access is restricted with strict role-based access control (RBAC). For DIAMOND Self-Hosted installations, 100% of data resides entirely on the customer’s private machine.</p>
+<h2>5. Your Rights &amp; Right to Erasure</h2>
+<p>Under GDPR Art. 17, CCPA, and VN Decree 13/2023, you may access, rectify, withdraw consent, or permanently erase your data at any time via our <a href="replyflow-data-deletion-en">User Data Deletion Guide</a> or by removing the app in <em>Facebook Business Integrations</em> (automated Data Deletion Callback with verifiable confirmation code; manual requests completed within 72 hours).</p>
 
-    <h2>6. User Data Deletion &amp; Your Rights</h2>
-    <p>Both Fanpage administrators and messaging consumers have the absolute right to request inspection, modification, or complete deletion of their data at any time:</p>
-    <ul>
-      <li><strong>Revoking App Permissions:</strong> Administrators can revoke access immediately via <em>Facebook Settings &amp; Privacy → Settings → Business Integrations → Remove ReplyFlow</em>.</li>
-      <li><strong>Permanent Data Erasure:</strong> To delete all stored conversation history and database records, visit our <a href="replyflow-data-deletion-en">Data Deletion Guide</a> or email <a href="mailto:nvtthanh11@gmail.com">nvtthanh11@gmail.com</a>. Requests are permanently executed within 72 hours.</li>
-    </ul>
-
-    <h2>7. Policy Updates</h2>
-    <p>We may periodically update this policy to reflect new Meta platform guidelines or statutory amendments. Significant revisions will be prominently notified on our website.</p>
-
-    <h2>8. Contact Information</h2>
-    <ul>
-      <li><strong>Operating Entity:</strong> Nguyen Vu Truong Thanh (Business Individual)</li>
-      <li><strong>Hotline / Zalo:</strong> <a href="https://zalo.me/0908674036" target="_blank" rel="noopener">+84 908 674 036</a></li>
-      <li><strong>Telegram Support:</strong> <a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">@nvtthanh11</a></li>
-      <li><strong>Official Email:</strong> <a href="mailto:nvtthanh11@gmail.com">nvtthanh11@gmail.com</a></li>
-      <li><strong>Headquarters:</strong> Ho Chi Minh City, Vietnam</li>
-    </ul>
-  </article>
+<h2>6. Data Protection Contact</h2>
+<ul>
+  <li><strong>Operating Entity:</strong> Nguyen Vu Truong Thanh (ShareThings / ReplyFlow)</li>
+  <li><strong>Hotline / Zalo:</strong> <a href="https://zalo.me/0908674036" target="_blank" rel="noopener">+84 908 674 036</a></li>
+  <li><strong>Telegram Support:</strong> <a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">@nvtthanh11</a></li>
+  <li><strong>Official Email:</strong> <a href="mailto:nvtthanh11@gmail.com">nvtthanh11@gmail.com</a></li>
+</ul>
+</article>
 </div>
 
 </main>

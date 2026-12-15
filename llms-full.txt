@@ -64,3 +64,9 @@ Pháp lý: https://sharethings.top/replyflow-privacy.html · https://sharethings
   - **VIP:** Phí khởi tạo ban đầu `19.000đ` (đã kèm 30 ngày), duy trì `10.000đ/tháng`.
   - **RUBY:** `299.000đ/tháng` (AI học lịch sử chat & cá nhân hóa theo tâm lý khách hàng).
   - **DIAMOND:** `1.999.000đ` bản quyền trọn đời 1 Fanpage (cài đặt riêng Self-Hosted).
+
+
+## PostFlow (ShareThings Social Hub)
+- Official Page: https://sharethings.top/socialhub
+- Legal & 14-Day Refund Policy: https://sharethings.top/socialhub-policy.html
+- Description: Local-first PostgreSQL 16 multi-country social publishing & graphic engine (6 languages: VI, EN, JA, KO, ES, DE × 14 platforms, per-channel proxy & geo-targeting, VidFlow Studio MP4 bridge & ReplyFlow HMAC webhooks). Pricing: Free Sandbox, Pro $3.99/mo (99,000 VND), Lifetime $59 (1,490,000 VND) with 14-day money-back guarantee.
