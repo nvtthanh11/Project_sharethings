@@ -1,344 +1,656 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ShareThings — Practical Automation Apps Ecosystem</title>
-<meta name="description" content="ShareThings develops 4 practical automation tools: ReplyFlow v2 (Unified Omnichannel AI Inbox), BabyGuard AI (Smart Pediatric Sentry), VidFlow Studio (automated video production), and PostFlow (multi-country social publishing).">
-<meta name="color-scheme" content="dark light">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; connect-src 'self' https: wss:;">
+  <meta name="google-site-verification" content="6f83KPWnAjRKn7FcfnQVh8PuZhgydK1uQ7r7CllilV4">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShareThings — Local-First AI Video, 15-Platform Publishing &amp; 24/7 Inbox OS</title>
+  <meta name="description" content="One computer, one closed-loop Local-First stack with $0 cloud render fees: VidFlow Studio (48kHz multi-ratio video), PostFlow (15 platforms × 6 languages), ReplyFlow (24/7 inbox automation), and BabyGuard AI (100% offline baby monitor).">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; connect-src 'self' https: wss:;">
+  <link rel="canonical" href="https://sharethings.top/index-en.html">
+  <link rel="alternate" hreflang="vi" href="https://sharethings.top/">
+  <link rel="alternate" hreflang="en" href="https://sharethings.top/index-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://sharethings.top/">
 
-<link rel="icon" type="image/svg+xml" href="assets/logo-owl.svg?v=owl3">
-<link rel="icon" type="image/png" sizes="64x64" href="assets/logo-64.png?v=owl3">
-<link rel="icon" href="assets/favicon.ico?v=owl3">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=owl3">
-<script>(function(){try{var t=localStorage.getItem('st-theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ShareThings — Local-First AI Video, 15-Platform Publishing &amp; 24/7 Inbox OS">
+  <meta property="og:description" content="Replace $150+/mo cloud subscriptions with one Local-First stack: VidFlow Studio, PostFlow, ReplyFlow, and BabyGuard AI.">
+  <meta property="og:url" content="https://sharethings.top/index-en.html">
+  <meta property="og:image" content="https://sharethings.top/assets/socialhub/dashboard-desktop.png">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-owl.svg?v=owl3">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/logo-64.png?v=owl3">
+  <link rel="icon" href="/assets/favicon.ico?v=owl3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=owl3">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('st-theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "ShareThings",
+        "url": "https://sharethings.top/index-en.html",
+        "logo": "https://sharethings.top/assets/logo-180.png",
+        "sameAs": [
+          "https://bsky.app/profile/jasminebae.bsky.social",
+          "https://dev.to/thanh_sharethings",
+          "https://qiita.com/nvtthanh11",
+          "https://peerlist.io/nvtthanh11"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ShareThings Local-First Ecosystem (VidFlow Studio, PostFlow, ReplyFlow, BabyGuard AI)",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Windows",
+        "url": "https://sharethings.top/index-en.html",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body data-product="hub">
-
-<div class="top-banner">
-  <div class="wrap">
-    <div class="status-indicator"><span class="dot"></span>24/7 Technical Support via Telegram &amp; WhatsApp/Zalo</div>
-    <div class="top-banner-links">
-      <a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">Telegram: <strong>@nvtthanh11</strong></a>
-      <a href="https://zalo.me/0908674036" target="_blank" rel="noopener">Hotline: <strong>+84 908 674 036</strong></a>
-    </div>
-  </div>
-</div>
+<body>
 
 <header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index-en">
-      <img src="/assets/logo-64.png" alt="ShareThings" width="32" height="32">
-      <span class="brand-name">ShareThings</span>
-      <span class="brand-badge">Hub</span>
+  <div class="wrap nav-inner">
+    <a class="brand" href="/index-en.html">
+      <img src="/assets/logo-64.png" alt="ShareThings Logo" width="32" height="32">
+      <span>ShareThings</span>
+      <span class="brand-pill">Local-First OS</span>
     </a>
-    <nav class="site-nav" aria-label="Main Navigation">
-        <a href="#apps">Products</a>
-        <a href="#testimonials">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a href="replyflow-en">ReplyFlow v2</a>
-        <a href="https://babyguard.site/" target="_blank" rel="noopener">BabyGuard AI</a>
-        <a href="vidflow">VidFlow</a>
-        <a href="/socialhub">PostFlow</a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#pipeline">Closed Loop</a>
+      <a href="#ecosystem">4 Products</a>
+      <a href="#roi">Savings Calculator</a>
+      <a href="#compare">Why Us</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <div class="header-actions">
-      <a id="langToggle" class="lang-toggle" href="/" aria-label="Switch to Vietnamese" title="Switch to Vietnamese">🇻🇳 VI</a>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle light/dark theme" title="Toggle theme">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M1.5 12H4M20 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
-      </button>
-      <a class="btn-nav" href="https://bot.sharethings.top" target="_blank" rel="noopener">Try ReplyFlow v2</a>
+
+    <div class="nav-actions">
+      <a class="icon-btn" href="/" aria-label="Chuyển sang Tiếng Việt" title="Chuyển sang Tiếng Việt">VI</a>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
+      <a class="btn btn-primary" href="https://social.sharethings.top/">Open PostFlow</a>
+      <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">☰</button>
     </div>
   </div>
+  <nav id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <a href="#pipeline">3-in-1 Closed Loop</a>
+    <a href="#ecosystem">4 Live Products</a>
+    <a href="#roi">Savings Calculator</a>
+    <a href="#compare">ShareThings vs Cloud SaaS</a>
+    <a href="#faq">FAQ</a>
+    <a href="https://social.sharethings.top/">Open PostFlow Web App →</a>
+  </nav>
 </header>
 
 <main>
-
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Practical Automation Ecosystem</span>
-    <h1>Practical tools engineered to <span class="text-highlight">cut manual toil, scale results</span></h1>
-    <p class="lead">ShareThings develops and operates 4 practical automation solutions for online sellers, digital creators, and families — from <strong>ReplyFlow v2</strong> (Unified Omnichannel AI Inbox), <strong>BabyGuard AI</strong> (100% on-device pediatric sentry), and <strong>VidFlow Studio</strong> (multi-channel video factory) to <strong>PostFlow</strong> (6-market × 14-platform social publishing).</p>
-    <div class="hero-ctas">
-      <a class="btn-primary" href="#apps">Explore 4 Products</a>
-      <a class="btn-secondary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Try ReplyFlow v2 Live</a>
-    </div>
-    <div class="stats-bar">
-      <div class="stat-item"><div class="num">04</div><div class="label">Live Active Products</div></div>
-      <div class="stat-item"><div class="num">24/7</div><div class="label">Continuous Automation</div></div>
-      <div class="stat-item"><div class="num">100%</div><div class="label">On-Device Privacy Available</div></div>
-      <div class="stat-item"><div class="num">Modular</div><div class="label">Dedicated Independent Policies</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="apps">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Product Portfolio</span>
-      <h2 class="section-title">Active Applications Across Our Ecosystem</h2>
-      <p class="section-sub">Each application is purpose-built to solve a critical operational bottleneck, complete with dedicated documentation and independent terms.</p>
-    </div>
-    <div class="grid-2">
-      <!-- Card 1: ReplyFlow v2 -->
-      <div class="card" style="border-color: rgba(92,200,255,0.38); background: linear-gradient(180deg, rgba(92,200,255,0.07) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● New: Version 2</span><span class="tag-pill">Unified Omnichannel AI</span>
+  <!-- 2. Asymmetric Split Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Local-First Ecosystem · $0 Cloud Render Fees</div>
+        <h1>One machine — <span class="highlight">Create Videos, Publish to 15 Platforms &amp; Automate Replies 24/7</span></h1>
+        <p class="hero-lead">Stop paying $150+/month across separate cloud tools like CapCut Pro, Buffer, Hootsuite, and Manychat. <strong>ShareThings</strong> connects video production, multilingual publishing, and 24/7 inbox automation in one private stack — plus <strong>BabyGuard AI</strong> for 100% offline nursery safety.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://social.sharethings.top/">Try PostFlow Free →</a>
+          <a class="btn btn-secondary" href="#ecosystem">Explore All 4 Products</a>
         </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <img src="assets/replyflow/logo-64.png" alt="ReplyFlow v2" width="44" height="44" style="border-radius:10px;">
-          <div><h3 style="margin:0;">ReplyFlow v2</h3><span style="font-size:14px;color:var(--text-dim);">1-Screen Omnichannel AI Inbox &amp; Sales Copilot</span></div>
-        </div>
-        <p>Unifies <strong>Facebook, Instagram, Telegram, Web Chat &amp; Zalo OA</strong> into one inbox. Human-like 1–3 bubble replies, auto-hides phone numbers in comments, learns from chat history, and classifies <strong>10 buyer personas</strong>.</p>
-        <ul class="feature-list">
-          <li><strong>Synonym Smart Cache = 0 credits</strong> &amp; 4-layer anti-spam protection</li>
-          <li>Instant human takeover brake + 1-Click AI Upsell &amp; sales suggestions</li>
-          <li>Upload your catalog to test live for free before purchasing</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Open App &amp; Test →</a>
-          <a class="btn-outline" href="replyflow-en">Details &amp; Plans</a>
-          <a class="btn-outline" href="replyflow-privacy-en">Privacy</a>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>4 Live Products</strong>
+            <span>VidFlow · PostFlow · ReplyFlow · BabyGuard</span>
+          </div>
+          <div class="metric-item">
+            <strong>15 Platforms × 6 Markets</strong>
+            <span>EN · VI · JA · KO · DE · ES</span>
+          </div>
+          <div class="metric-item">
+            <strong>$0 Cloud Render Tax</strong>
+            <span>Clean metadata · Fernet AES encryption</span>
+          </div>
         </div>
       </div>
 
-      <!-- Card 2: BabyGuard AI -->
-      <div class="card" style="border-color: rgba(139,92,246,0.3); background: linear-gradient(180deg, rgba(139,92,246,0.06) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Ready to Download</span><span class="tag-pill" style="color:#a78bfa;border-color:rgba(139,92,246,0.3);">$3.99/mo · $29/yr</span>
+      <div class="visual-frame">
+        <div class="frame-bar">
+          <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+          <span class="frame-url">https://social.sharethings.top/ — PostFlow v4.0</span>
         </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <div style="width:44px;height:44px;border-radius:10px;background:rgba(139,92,246,0.2);display:flex;align-items:center;justify-content:center;font-size:24px;border:1px solid rgba(139,92,246,0.3);">🍼</div>
-          <div><h3 style="margin:0;">BabyGuard AI</h3><span style="font-size:14px;color:var(--text-dim);">Smart Pediatric Sentry &amp; Sleep Monitor</span></div>
+        <img src="/assets/socialhub/dashboard-desktop.png" alt="Live PostFlow (ShareThings Social Hub v4.0) multi-platform dashboard" width="1280" height="800" fetchpriority="high">
+        <div class="frame-caption">
+          <span>One cockpit: review posts, render 48kHz video, auto-post Comment #1</span>
+          <span class="live-tag">● Live 24/7</span>
         </div>
-        <p>100% on-device computer vision &amp; acoustic AI: detects prone sleeping, airway hazards, and cries, tracks contactless respiration, and dispatches instant Telegram photo alerts.</p>
-        <ul class="feature-list">
-          <li>Real-time prone sleep &amp; suffocation hazard sentry</li>
-          <li>Contactless thoracic respiration tracking (AAP &amp; AASM)</li>
-          <li>Free Download (14-day full trial → Free forever standard camera mode); Pro $3.99/mo or $29/yr (built-in local + Cloud AI)</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="https://babyguard.site/" target="_blank" rel="noopener" style="background:#7c3aed;border-color:#7c3aed;">Explore BabyGuard →</a>
-          <a class="btn-outline" href="https://babyguard.site/policy.html" target="_blank" rel="noopener">Policy &amp; Health</a>
-        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Interactive Closed-Loop 3-Step Pipeline -->
+  <section class="section section-alt" id="pipeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">3-in-1 Closed-Loop Architecture</span>
+        <h2 class="section-title">Zero manual copy-pasting across disconnected apps</h2>
+        <p class="section-sub">Click each stage to see how content flows automatically from local video rendering to global distribution and customer conversion.</p>
       </div>
 
-      <!-- Card 3: VidFlow -->
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Active Operations</span><span class="tag-pill">Content &amp; Media</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <img src="assets/vidflow/logo-64.png" alt="" width="44" height="44" style="border-radius:10px;">
-          <div><h3 style="margin:0;">VidFlow</h3><span style="font-size:14px;color:var(--text-dim);">Automated Video Production Studio</span></div>
-        </div>
-        <p>Automatically tracks trending topics, edits scripts, renders short-form and long-form videos, and schedules publishing seamlessly across Facebook, YouTube, and TikTok channels.</p>
-        <ul class="feature-list">
-          <li>Renders both short vertical clips and full 10–15 min videos</li>
-          <li>Automated time-slot scheduling optimized per platform</li>
-          <li>Centralized cross-channel analytics and performance tracking</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-secondary" href="vidflow">Explore VidFlow →</a>
-          <a class="btn-outline" href="vidflow-privacy">Dedicated Policy</a>
-        </div>
-      </div>
-      <!-- Card 4: PostFlow -->
-      <div class="card" style="border-color: rgba(13,148,136,0.38); background: linear-gradient(180deg, rgba(13,148,136,0.07) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Active Operations</span><span class="tag-pill">$3.99/mo · $59 Lifetime</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#ea580c,#0d9488);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">PF</div>
-          <div><h3 style="margin:0;">PostFlow (Social Hub)</h3><span style="font-size:14px;color:var(--text-dim);">Multi-country social publishing (6 markets × 14 platforms)</span></div>
-        </div>
-        <p>Local-first PostgreSQL 16 social publishing engine: native storytelling in 6 languages, auto 2:3/1:1/16:9 infographics, per-channel proxy &amp; geo-targeting, VidFlow MP4 bridge &amp; ReplyFlow webhooks.</p>
-        <ul class="feature-list">
-          <li>11 official API platforms + 3 one-click queues with Comment #1 links</li>
-          <li>Pro $3.99/mo · Lifetime $59 · 14-day money-back guarantee</li>
-          <li>Closed-loop automation: VidFlow → PostFlow → ReplyFlow v2</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="/socialhub" style="background:#0d9488;border-color:#0d9488;">Explore PostFlow →</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      <div class="pipeline-shell">
+        <div class="pipeline-tabs" role="tablist" aria-label="3-step closed-loop pipeline">
+          <button class="pipe-tab" type="button" role="tab" aria-selected="true" data-step="0">
+            <div class="pipe-step-num">Step 01 · $0 Video Creation</div>
+            <h3>VidFlow Studio — 48kHz Audio &amp; 3-Ratio Auto Reflow</h3>
+            <p>Turn a script or RSS story into crisp 1080p MP4s across 9:16, 1:1, and 16:9 locally with clean stripped metadata.</p>
+          </button>
 
-<!-- ========== DEPLOYMENT ARCHITECTURE ========== -->
-<section>
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Flexible Deployment Architecture</span>
-      <h2 class="section-title">Two Operational Models Built for Every Scale</h2>
-      <p class="section-sub">Whether you are a growing shop seeking instant cloud convenience or an agency demanding complete local data sovereignty.</p>
-    </div>
-    <div class="deploy-grid">
-      <div class="deploy-card featured">
-        <span class="tag-pill ok">● Most Popular</span>
-        <h3 style="margin:12px 0 8px;font-size:22px;">1. Cloud SaaS (Zero Setup)</h3>
-        <p style="color:var(--text-muted);font-size:14.5px;margin-bottom:16px;">No installation or hardware needed. ShareThings operates 24/7 on high-speed cloud infrastructure.</p>
-        <ul class="feature-list" style="margin-bottom:20px;">
-          <li>Instant activation in 2 minutes via automated payment</li>
-          <li>Continuous operations even when your personal computer is off</li>
-          <li>Ideal for 95% of small and mid-sized e-commerce sellers</li>
-        </ul>
-        <a class="btn-primary" href="replyflow-en#checkout">Activate ReplyFlow Now →</a>
-      </div>
-      <div class="deploy-card">
-        <span class="tag-pill">For Large Shops / Agencies</span>
-        <h3 style="margin:12px 0 8px;font-size:22px;">2. Self-Hosted On-Device</h3>
-        <p style="color:var(--text-muted);font-size:14.5px;margin-bottom:16px;">Download the complete software to your Windows/Mac host. Leverage 100% of your machine's local hardware for total privacy.</p>
-        <ul class="feature-list" style="margin-bottom:20px;">
-          <li>All customer and nursery data remains 100% on your local machine</li>
-          <li>Low-latency AI inference with zero external network dependencies</li>
-          <li>Perpetual lifetime license key assigned per machine or page</li>
-        </ul>
-        <a class="btn-outline" href="replyflow-en#pricing">Explore Lifetime BYOK →</a>
-      </div>
-    </div>
-  </div>
-</section>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-step="1">
+            <div class="pipe-step-num">Step 02 · Global Distribution</div>
+            <h3>PostFlow — 15 Platforms × 6 Languages</h3>
+            <p>Adapt tone per market (EN, VI, JA, KO, DE, ES), push links to Facebook Comment #1, and route per-channel proxies &amp; geo-targeting.</p>
+          </button>
 
-<!-- ========== FAQ ========== -->
-<section class="alt" id="faq">
-  <div class="wrap" style="max-width:820px;">
-    <div class="section-head">
-      <span class="eyebrow-sm">Frequently Asked Questions</span>
-      <h2 class="section-title">Common Questions About the ShareThings Ecosystem</h2>
-    </div>
-    <details class="faq-item"><summary>What is ShareThings and what applications are included?</summary><p>ShareThings is a modular ecosystem of 4 commercial and family automation tools: <strong>ReplyFlow v2</strong> (Unified Omnichannel AI Inbox for Facebook, Instagram, Telegram, Web Chat &amp; Zalo OA), <strong>BabyGuard AI</strong> (100% on-device smart pediatric nursery sentry), <strong>VidFlow Studio</strong> (automated multi-platform video production), and <strong>PostFlow (Social Hub)</strong> (6-market × 14-platform social publishing).</p></details>
-    <details class="faq-item"><summary>Do I ever need to share personal Facebook account passwords?</summary><p>Never! All ShareThings applications connect strictly through Meta’s official Graph API business protocols. You never share personal passwords or bank credentials.</p></details>
-    <details class="faq-item"><summary>How does the automated payment and activation mechanism work?</summary><p>Our infrastructure connects directly to automated payment gateways. Upon scanning the QR code with the designated memo, licenses unlock automatically within 3–5 seconds without manual intervention.</p></details>
-    <details class="faq-item"><summary>How is customer data and business revenue protected?</summary><p>We strictly comply with Vietnam's Personal Data Protection Decree 13/2023/ND-CP, Meta Platform Terms, and undergo regular security evaluations compliant with OWASP Top 10 standards. We guarantee never selling or sharing your business data with third parties.</p></details>
-  </div>
-</section>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-step="2">
+            <div class="pipe-step-num">Step 03 · 24/7 Conversion</div>
+            <h3>ReplyFlow v2 — Webhook Triggered Inbox &amp; Sales</h3>
+            <p>Signed HMAC-SHA256 webhooks notify ReplyFlow the second a post goes live to protect phone-number comments and answer buyers 24/7.</p>
+          </button>
+        </div>
 
-<!-- ========== TESTIMONIALS ========== -->
-<section id="testimonials">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Client Testimonials</span>
-      <h2 class="section-title">What Our Users Say</h2>
-      <p class="section-sub">Authentic feedback from store owners and creators relying on our automation tools daily.</p>
-    </div>
-    <div class="grid-3">
-      <div class="testimonial-card">
-        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-        <p class="testimonial-quote">“I initially paid the modest setup fee to connect ReplyFlow just to test the waters. Within the very first month, it closed several extra midnight orders on autopilot, so staying on was a no-brainer.”</p>
-        <div class="testimonial-author">
-          <div class="author-avatar">MH</div>
-          <div class="author-meta"><strong>Mai H.</strong><span>Fashion Boutique Owner — using ReplyFlow</span></div>
-        </div>
-      </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-        <p class="testimonial-quote">“The instant a prospect leaves their phone number under a sponsored post, it is immediately masked and engaged in private chat. We run ads confidently without competitors poaching leads.”</p>
-        <div class="testimonial-author">
-          <div class="author-avatar">QB</div>
-          <div class="author-meta"><strong>Quoc B.</strong><span>Accessories Retailer — using ReplyFlow</span></div>
-        </div>
-      </div>
-      <div class="testimonial-card">
-        <div class="testimonial-stars" aria-label="5 stars">★★★★★</div>
-        <p class="testimonial-quote">“Our media team uses VidFlow to maintain consistent daily publishing schedules across multiple channels, drastically reducing video editing burnout while keeping viewership steady.”</p>
-        <div class="testimonial-author">
-          <div class="author-avatar">TL</div>
-          <div class="author-meta"><strong>Thao L.</strong><span>Digital Media Producer — using VidFlow</span></div>
+        <div class="pipe-panel" id="pipePanel" role="tabpanel">
+          <img id="pipeImg" src="/assets/guides/vidflow-studio.png" alt="VidFlow Studio local video rendering interface" width="1280" height="800" loading="lazy">
+          <div class="pipe-panel-body">
+            <h3 id="pipeTitle">VidFlow Studio — Deterministic local rendering without per-minute cloud fees</h3>
+            <p id="pipeDesc">One voiceover automatically reflows into 9:16 Shorts/Reels, 1:1 Feeds, and 16:9 YouTube layouts with zero text clipping or cloud wait queues.</p>
+            <div class="pipe-pills" id="pipePills">
+              <span>48kHz Local Audio</span>
+              <span>9:16 · 1:1 · 16:9</span>
+              <span>-map_metadata -1 Clean Export</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ========== ARTICLES / INSIGHTS ========== -->
-<section class="alt" id="articles">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Practical Insights</span>
-      <h2 class="section-title">Real-World Case Studies &amp; Best Practices</h2>
-      <p class="section-sub">Actionable takeaways to optimize your sales funnels and digital workflows.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card"><span class="eyebrow-sm">Fanpage Sales</span><h3>Why should you immediately hide comments containing phone numbers?</h3><p>Every public phone number in comment threads is an open invitation for competitors to intercept your leads. Real-time masking safeguards your marketing ROI.</p></div>
-      <div class="card"><span class="eyebrow-sm">Customer Care</span><h3>How to re-engage unconverted buyers with natural, courteous messaging</h3><p>Choosing the right timing and helpful conversational phrasing ensures customers feel genuinely valued rather than spammed, while remaining fully compliant with Meta platform policies.</p></div>
-      <div class="card"><span class="eyebrow-sm">Media Production</span><h3>Maintaining steady video publishing across channels without creator fatigue</h3><p>Decoupling high-level creative ideation from repetitive rendering workflows allows your creative team to focus on editorial quality rather than manual rendering toil.</p></div>
-    </div>
-  </div>
-</section>
+  <!-- 4. Product Bento Grid -->
+  <section class="section" id="ecosystem">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">4 Live Production Apps</span>
+        <h2 class="section-title">Start with one tool — or run the full ecosystem together</h2>
+        <p class="section-sub">Clearly separated into two tracks: <strong>Creator &amp; Business Automation</strong> and <strong>100% Offline Family Safety</strong>.</p>
+      </div>
 
+      <p class="group-label">Track 1 · Creators, Faceless Channels &amp; Small Business</p>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/socialhub/dashboard-desktop.png" alt="PostFlow Social Hub v4.0 Dashboard" width="1280" height="720" loading="lazy">
+            <span class="product-badge">PostFlow v4.0 · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>PostFlow (Social Hub)</h3>
+              <span class="price-chip">Free · Pro $3.99</span>
+            </div>
+            <p class="product-desc">Multilingual social scheduler &amp; publisher across 15 platforms (Bluesky, Dev.to, Qiita JP, Facebook, LinkedIn, Threads, Pinterest, Telegram, Mastodon...).</p>
+            <ul class="check-list">
+              <li>Automatic <strong>Comment #1 link separation</strong> to protect Facebook organic reach.</li>
+              <li>Built-in AI-label sanitizer &amp; Fernet AES credential encryption on PostgreSQL 16.</li>
+              <li>Native <code>/r/...</code> short-link analytics + optional local 0-cost Ollama drafting.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://social.sharethings.top/">Open Web App</a>
+              <a class="btn btn-secondary" href="/socialhub">Pricing &amp; Specs</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/guides/vidflow-studio.png" alt="VidFlow Studio Interface" width="1280" height="720" loading="lazy">
+            <span class="product-badge">VidFlow Studio · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>VidFlow Studio</h3>
+              <span class="price-chip">Free · Lifetime</span>
+            </div>
+            <p class="product-desc">Local-first video production studio for faceless channels and product explainers — built for Apple Silicon &amp; Web without per-minute render bills.</p>
+            <ul class="check-list">
+              <li>Adaptive multi-ratio reflow across <strong>9:16, 1:1, and 16:9</strong> from one timeline.</li>
+              <li>Deterministic SVG/CSS motion templates with zero cloud watermark.</li>
+              <li>Clean 1080p MP4 exports with stripped computer metadata.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://app.sharethings.top/?lang=en" target="_blank" rel="noopener">Open VidFlow</a>
+              <a class="btn btn-secondary" href="/vidflow">Watch Demos</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/guides/rf-02-inbox-3col.png" alt="ReplyFlow v2 3-Column AI Inbox" width="1280" height="720" loading="lazy">
+            <span class="product-badge">ReplyFlow v2 · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>ReplyFlow v2</h3>
+              <span class="price-chip">SMB Automation</span>
+            </div>
+            <p class="product-desc">Unified 3-column AI inbox that protects ad spend by instantly hiding customer phone comments, replying in seconds, and reconciling payments.</p>
+            <ul class="check-list">
+              <li>Sub-second auto-hide for public phone numbers to stop competitor poaching.</li>
+              <li>Receives real-time HMAC-SHA256 webhooks directly from PostFlow.</li>
+              <li>Built-in order tracking, smart reply cache, and 24/7 customer follow-up.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Open ReplyFlow v2</a>
+              <a class="btn btn-secondary" href="/replyflow-en.html">Full Details</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card family-card">
+          <div class="product-thumb">
+            <img src="/assets/camcuabe/og-camcuabe.png" alt="BabyGuard AI Offline Baby Monitor" width="1280" height="720" loading="lazy">
+            <span class="product-badge family">Family Track · 100% Offline</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>BabyGuard AI</h3>
+              <span class="price-chip teal">Offline · Private</span>
+            </div>
+            <p class="product-desc">Turn any standard $20 Wi-Fi camera into a private AI baby monitor detecting rollover, covered face, and crying — with zero cloud video uploads.</p>
+            <ul class="check-list">
+              <li><strong>100% local processing</strong> inside your home Wi-Fi — nursery footage never leaves home.</li>
+              <li>Instant Telegram &amp; phone alerts when risky sleep positions are detected.</li>
+              <li>No $300 proprietary hardware lock-in or monthly cloud storage fees.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-teal" href="https://babyguard.site/" target="_blank" rel="noopener">Visit BabyGuard AI</a>
+              <a class="btn btn-secondary" href="/babyguard-en.html">Overview</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive ROI Calculator -->
+  <section class="section section-alt" id="roi">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Transparent Economics</span>
+        <h2 class="section-title">How much are you paying every year for separate cloud subscriptions?</h2>
+        <p class="section-sub">Slide to match your active social channels and compare typical SaaS pricing vs ShareThings.</p>
+      </div>
+
+      <div class="roi-box">
+        <div class="roi-control">
+          <label for="channelRange">
+            <span>Active social channels</span>
+            <span class="roi-count"><span id="channelVal">5</span> channels</span>
+          </label>
+          <input id="channelRange" class="roi-slider" type="range" min="1" max="10" value="5" step="1">
+          <p class="roi-note">Estimate based on a typical solo stack: cloud video editor ($15/mo) + per-channel social scheduler ($6/channel/mo) + inbox chatbot ($15/mo).</p>
+        </div>
+
+        <div class="roi-results">
+          <div class="roi-stat">
+            <small>Typical Cloud SaaS Stack / year</small>
+            <strong id="saasAnnual">$720</strong>
+          </div>
+          <div class="roi-stat">
+            <small>PostFlow Pro (ShareThings) / year</small>
+            <strong id="stAnnual">$48</strong>
+          </div>
+          <div class="roi-stat highlight-stat">
+            <small>Estimated annual savings</small>
+            <strong id="saveAnnual">Save ~$672 / year</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Core Differentiation Table -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Why ShareThings is different</span>
+        <h2 class="section-title">6 architectural advantages over generic SaaS tools</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th class="col-st">ShareThings Ecosystem</th>
+              <th>Separate Cloud Tools (Buffer / CapCut / Manychat)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Privacy &amp; Architecture</strong></td>
+              <td class="col-st">Local-First (Ollama + local 48kHz TTS + PostgreSQL 16 + Fernet AES). Your media stays on your hardware.</td>
+              <td>100% cloud-dependent; private videos and customer data live on third-party servers.</td>
+            </tr>
+            <tr>
+              <td><strong>Closed-Loop Workflow</strong></td>
+              <td class="col-st">VidFlow → PostFlow → ReplyFlow wired directly via API &amp; HMAC-SHA256 webhooks.</td>
+              <td>Manual exports, uploads, and re-formatting across 3–4 disconnected dashboards.</td>
+            </tr>
+            <tr>
+              <td><strong>Organic Reach Protection</strong></td>
+              <td class="col-st">Auto Comment #1 link separation + safe 12h Meta spacing built in.</td>
+              <td>Often gated behind expensive agency tiers or requires manual workarounds.</td>
+            </tr>
+            <tr>
+              <td><strong>Clean Non-Robotic Output</strong></td>
+              <td class="col-st">Automatic AI-label &amp; boilerplate scrubber + stripped MP4 metadata (<code>-map_metadata -1</code>).</td>
+              <td>Frequently retains cloud encoder tags or watermarks on entry plans.</td>
+            </tr>
+            <tr>
+              <td><strong>6-Market Localization</strong></td>
+              <td class="col-st">Native tone adaptation across EN, VI, JA, KO, DE, ES + per-channel proxy &amp; geo-targeting.</td>
+              <td>Posts identical text everywhere unless translated manually.</td>
+            </tr>
+            <tr>
+              <td><strong>Pricing &amp; Guarantee</strong></td>
+              <td class="col-st">Free tier, Pro at $3.99/mo, Lifetime $59 option, transparent 14-day refund policy.</td>
+              <td>Compounding per-channel monthly subscriptions ($30–$150+/mo).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Architecture & Trust Strip -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Production Engineering</span>
+        <h2 class="section-title">Built for 24/7 reliability — not a weekend demo</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>Fernet AES Encryption</h3>
+          <p>Every channel token, API key, and proxy URL is encrypted at rest on PostgreSQL 16 with strict per-user tenant isolation.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Google SSO &amp; Backups</h3>
+          <p>Sign in securely from desktop or mobile over Cloudflare HTTPS, backed by automated nightly PostgreSQL snapshots.</p>
+        </div>
+        <div class="trust-card">
+          <h3>14-Day Refund Policy</h3>
+          <p>Start free on PostFlow and VidFlow. Paid plans carry a clear 14-day refund guarantee with zero hidden cancellation traps.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Direct Builder Support</h3>
+          <p>Talk directly to the engineer building the stack via Telegram (<strong>@nvtthanh11</strong>) or Dev.to / Bluesky build-in-public threads.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Compact Proof & Knowledge Hub -->
+  <section class="section" id="proof">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Real-World Usage</span>
+        <h2 class="section-title">How solo builders and families use ShareThings</h2>
+      </div>
+
+      <div class="proof-grid">
+        <article class="proof-card">
+          <span class="proof-tag">PostFlow + VidFlow</span>
+          <blockquote>“Re-editing every video from 9:16 to 16:9 and posting across platforms used to eat half my week. Now one local workflow renders all ratios and queues every channel from one screen.”</blockquote>
+          <div class="proof-meta">Multi-Channel Faceless Creator</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">ReplyFlow v2</span>
+          <blockquote>“Auto-hiding public phone-number comments and replying within seconds stopped competitors from poaching ad leads overnight.”</blockquote>
+          <div class="proof-meta">Online Retail Store Owner</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">BabyGuard AI</span>
+          <blockquote>“Repurposing an affordable home Wi-Fi camera with 100% local processing meant zero nursery footage in the cloud and immediate rollover alerts on our phones.”</blockquote>
+          <div class="proof-meta">Parents of a 7-Month-Old</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">Dogfooded 24/7</span>
+          <blockquote>“ShareThings runs its own live production channels in English, Japanese, and Vietnamese across Facebook, YouTube Shorts, Bluesky, Dev.to, and Qiita every day.”</blockquote>
+          <div class="proof-meta">ShareThings Engineering · Build-in-Public</div>
+        </article>
+      </div>
+
+      <div class="articles-grid" id="articles">
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Reach Optimization</span>
+          <h3>Why external links belong in Comment #1 on Facebook</h3>
+          <p>Keeping outbound URLs out of the main post body preserves organic feed distribution while still driving measurable clicks via Comment #1.</p>
+          <a class="article-link" href="/socialhub">See how PostFlow automates it →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Clean Exports</span>
+          <h3>Stripping encoder metadata &amp; robotic boilerplate before publish</h3>
+          <p>Clean organic filenames, <code>-map_metadata -1</code> exports, and automatic text sanitization keep multi-platform posts natural and compliant.</p>
+          <a class="article-link" href="/vidflow">Explore VidFlow Studio →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Offline Privacy</span>
+          <h3>Turning a $20 Wi-Fi camera into an offline AI baby monitor</h3>
+          <p>Why running pose and cry detection locally on your own computer beats paying monthly cloud camera subscriptions.</p>
+          <a class="article-link" href="https://babyguard.site/" target="_blank" rel="noopener">Learn about BabyGuard AI →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Native Details FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Quick Answers</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Do I need coding skills to use PostFlow or VidFlow?</summary>
+          <div class="faq-body">No. Both <strong>PostFlow</strong> (<code>https://social.sharethings.top/</code>) and <strong>VidFlow Studio</strong> (<code>https://app.sharethings.top/?lang=en</code>) work directly in your browser with Google SSO and a guided UI.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>What makes ShareThings "Local-First"?</summary>
+          <div class="faq-body">Heavy workloads like 48kHz audio synthesis, 1080p video rendering, optional Ollama text drafting, and BabyGuard nursery monitoring run on local hardware — cutting out per-minute cloud render bills and keeping sensitive media private.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>How are my social media tokens protected?</summary>
+          <div class="faq-body">All tokens and proxy credentials are encrypted at rest with <strong>Fernet AES</strong> inside PostgreSQL 16 and strictly isolated per user account. Auto-publishing stays OFF by default until you approve sample posts and enable it yourself.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Can I test it before paying, and is there a refund policy?</summary>
+          <div class="faq-body">Yes — start on the Free tier immediately. Paid plans (Pro $3.99/mo or Lifetime $59 on Gumroad) are backed by a transparent 14-day refund policy linked in the footer.</div>
+        </details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="index-en">
-          <img src="/assets/logo-64.png" alt="ShareThings" width="32" height="32">
-          <span class="brand-name">ShareThings</span>
+        <a class="brand" href="/index-en.html" style="margin-bottom:10px;">
+          <img src="/assets/logo-64.png" alt="ShareThings" width="28" height="28">
+          <span>ShareThings</span>
         </a>
-        <p>A practical automation platform empowering e-commerce sellers, content creators, and families worldwide.</p>
-        <div class="trust-badges">
-          <span class="badge-pill">Automated Verification</span>
-          <span class="badge-pill">Privacy Compliance</span>
-        </div>
+        <p style="margin:0;color:var(--muted);">Local-First automation ecosystem for creators, small businesses, and privacy-conscious families worldwide.</p>
       </div>
+
       <div class="footer-col">
         <h4>Products</h4>
         <ul>
-          <li><a href="replyflow-en">ReplyFlow v2</a> · <a href="https://bot.sharethings.top" target="_blank" rel="noopener">Open App</a></li>
-          <li><a href="https://babyguard.site/" target="_blank" rel="noopener">BabyGuard AI</a></li>
-          <li><a href="vidflow">VidFlow Studio</a></li>
           <li><a href="/socialhub">PostFlow (Social Hub)</a></li>
+          <li><a href="/vidflow">VidFlow Studio</a></li>
+          <li><a href="/replyflow-en.html">ReplyFlow v2</a></li>
+          <li><a href="https://babyguard.site/" target="_blank" rel="noopener">BabyGuard AI</a></li>
         </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Legal</h4>
+        <h4>Legal &amp; Privacy</h4>
         <ul>
-            <li><a href="privacy-en">Privacy Policy</a></li>
-            <li><a href="terms-en">Terms of Service</a></li>
-            <li><a href="data-deletion-en">Data Deletion Request</a></li>
+          <li><a href="/privacy-en.html">Privacy Policy</a></li>
+          <li><a href="/terms-en.html">Terms of Service</a></li>
+          <li><a href="/socialhub-policy.html">PostFlow Policy</a></li>
+          <li><a href="/vidflow-policy.html">VidFlow Policy</a></li>
+          <li><a href="/data-deletion-en.html">Data Deletion</a></li>
         </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Contact</h4>
+        <h4>Community &amp; Support</h4>
         <ul>
-          <li><span class="k">Telegram:</span><a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">@nvtthanh11</a></li>
-          <li><span class="k">Hotline/Zalo:</span><a href="https://zalo.me/0908674036" target="_blank" rel="noopener">+84 908 674 036</a></li>
-          <li><span class="k">Email:</span><a href="mailto:contact@sharethings.top">contact@sharethings.top</a></li>
-          <li><span class="k">Location:</span>Ho Chi Minh City, Vietnam</li>
+          <li><a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">Telegram: @nvtthanh11</a></li>
+          <li><a href="https://bsky.app/profile/jasminebae.bsky.social" target="_blank" rel="noopener">Bluesky Build-in-Public</a></li>
+          <li><a href="https://dev.to/thanh_sharethings" target="_blank" rel="noopener">Dev.to Engineering</a></li>
+          <li><a href="/">Tiếng Việt (VN)</a></li>
         </ul>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>&copy; 2026 ShareThings. All rights reserved.</span>
-      <nav aria-label="Legal">
-        <a href="privacy-en">Privacy Policy</a>
-        <a href="terms-en">Terms of Service</a>
-        <a href="data-deletion-en">Data Deletion Request</a>
-      </nav>
+      <span>© 2026 ShareThings. All rights reserved.</span>
+      <span>Built Local-First · PostgreSQL 16 · Cloudflare SSL</span>
     </div>
   </div>
 </footer>
 
-<div style="background: rgba(0,0,0,0.2); border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 0; margin-top: 30px; font-size: 0.82rem; color: #94a3b8; text-align: center;">
-  <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;">
-    <span>🔒 <strong>Security &amp; Compliance:</strong> OWASP Top 10 Standards Compliant (TLS 1.3 / HSTS Enforced)</span>
-    <a href="privacy-en" style="color: #cbd5e1;">Data Privacy Policy</a>
-    <a href="terms-en" style="color: #cbd5e1;">Terms of Service</a>
-    <a href="data-deletion-en" style="color: #cbd5e1;">User Data Deletion</a>
-  </div>
-</div>
+<script>
+(function () {
+  var themeBtn = document.getElementById('themeToggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('st-theme', next); } catch (e) {}
+    });
+  }
 
-  <script src="assets/review-mode.js" defer></script>
-  <script src="/assets/rf-chat-widget.js" defer></script>
+  var menuBtn = document.getElementById('menuToggle');
+  var drawer = document.getElementById('mobileDrawer');
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener('click', function () {
+      var open = drawer.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    drawer.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        drawer.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  var steps = [
+    {
+      img: '/assets/guides/vidflow-studio.png',
+      alt: 'VidFlow Studio local video rendering interface',
+      title: 'VidFlow Studio — Deterministic local rendering without per-minute cloud fees',
+      desc: 'One voiceover automatically reflows into 9:16 Shorts/Reels, 1:1 Feeds, and 16:9 YouTube layouts with zero text clipping or cloud wait queues.',
+      pills: ['48kHz Local Audio', '9:16 · 1:1 · 16:9', '-map_metadata -1 Clean Export']
+    },
+    {
+      img: '/assets/socialhub/dashboard-desktop.png',
+      alt: 'PostFlow Social Hub 15-platform dashboard',
+      title: 'PostFlow v4.0 — Manage 15 platforms × 6 markets from one cockpit',
+      desc: 'Adapts tone per market, enforces safe 12h Meta spacing, pushes outbound links to Comment #1 automatically, and tracks clicks via /r/... short links.',
+      pills: ['15 Platforms', 'Auto Comment #1', 'Proxy & Geo-Targeting']
+    },
+    {
+      img: '/assets/guides/rf-02-inbox-3col.png',
+      alt: 'ReplyFlow v2 3-column AI inbox',
+      title: 'ReplyFlow v2 — Webhook-triggered inbox & 24/7 customer replies',
+      desc: 'Instantly hides public phone numbers under ad posts, replies in seconds, and tracks orders without losing late-night buyers.',
+      pills: ['HMAC-SHA256 Webhooks', '1s Phone-Number Hide', '24/7 Smart Cache']
+    }
+  ];
+
+  var tabs = document.querySelectorAll('.pipe-tab');
+  var pipeImg = document.getElementById('pipeImg');
+  var pipeTitle = document.getElementById('pipeTitle');
+  var pipeDesc = document.getElementById('pipeDesc');
+  var pipePills = document.getElementById('pipePills');
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var idx = Number(btn.getAttribute('data-step')) || 0;
+      var s = steps[idx];
+      if (!s) return;
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t === btn ? 'true' : 'false'); });
+      pipeImg.src = s.img;
+      pipeImg.alt = s.alt;
+      pipeTitle.textContent = s.title;
+      pipeDesc.textContent = s.desc;
+      pipePills.innerHTML = s.pills.map(function (p) { return '<span>' + p + '</span>'; }).join('');
+    });
+  });
+
+  var range = document.getElementById('channelRange');
+  var valEl = document.getElementById('channelVal');
+  var saasEl = document.getElementById('saasAnnual');
+  var stEl = document.getElementById('stAnnual');
+  var saveEl = document.getElementById('saveAnnual');
+  function updateRoi() {
+    var ch = Number(range.value) || 5;
+    var saasYr = (15 + (ch * 6) + 15) * 12;
+    var stYr = 48;
+    var diff = Math.max(0, saasYr - stYr);
+    valEl.textContent = ch;
+    saasEl.textContent = '$' + saasYr.toLocaleString('en-US');
+    stEl.textContent = '$' + stYr;
+    saveEl.textContent = 'Save ~$' + diff.toLocaleString('en-US') + ' / year';
+  }
+  if (range) {
+    range.addEventListener('input', updateRoi);
+    updateRoi();
+  }
+})();
+</script>
 </body>
 </html>

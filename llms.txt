@@ -45,4 +45,4 @@
 ## PostFlow (ShareThings Social Hub)
 - Official Page: https://sharethings.top/socialhub
 - Legal & 14-Day Refund Policy: https://sharethings.top/socialhub-policy.html
-- Description: Local-first PostgreSQL 16 multi-country social publishing & graphic engine (6 languages: VI, EN, JA, KO, ES, DE × 14 platforms, per-channel proxy & geo-targeting, VidFlow Studio MP4 bridge & ReplyFlow HMAC webhooks). Pricing: Free Sandbox, Pro $3.99/mo (99,000 VND), Lifetime $59 (1,490,000 VND) with 14-day money-back guarantee.
+- Description: Local-first PostgreSQL 16 multi-country social publishing & graphic engine (6 languages: VI, EN, JA, KO, ES, DE × 15 platforms, per-channel proxy & geo-targeting, VidFlow Studio MP4 bridge & ReplyFlow HMAC webhooks). Pricing: Free Sandbox, Pro $3.99/mo (99,000 VND), Lifetime $59 (1,490,000 VND) with 14-day money-back guarantee.

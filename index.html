@@ -1,461 +1,668 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="dark">
+<html lang="vi" data-theme="light">
 <head>
-  <meta name="google-site-verification" content="6f83KPWnAjRKn7FcfnQVh8PuZhgydK1uQ7r7CllilV4" />
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ShareThings — Hệ sinh thái ứng dụng tự động hóa Việt Nam</title>
-<meta name="description" content="ShareThings phát triển hệ sinh thái 4 ứng dụng tự động hóa thực chiến: ReplyFlow v2 (Hộp thư AI Đa Kênh 1 màn hình), Cam Của Bé (camera AI giám sát giấc ngủ 100% cục bộ), VidFlow Studio (tự động làm video đa kênh) và PostFlow (đăng bài 6 quốc gia × 14 nền tảng).">
-<meta name="color-scheme" content="dark light">
-<meta http-equiv="X-Content-Type-Options" content="nosniff">
-<meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; connect-src 'self' https: wss:;">
-<link rel="canonical" href="https://sharethings.top/">
+  <meta name="google-site-verification" content="6f83KPWnAjRKn7FcfnQVh8PuZhgydK1uQ7r7CllilV4">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShareThings — Hệ Sinh Thái Local-First Tạo Video, Phủ 15 Kênh &amp; Chốt Đơn 24/7</title>
+  <meta name="description" content="1 máy tính, trọn hệ sinh thái Local-First 0đ phí render cloud: VidFlow Studio (tạo video 48kHz), PostFlow (đăng 15 nền tảng × 6 quốc gia, tự tách Comment #1), ReplyFlow (trực comment & chốt đơn 24/7) và Cam Của Bé / BabyGuard AI (giám sát giấc ngủ 100% offline).">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' https: data: blob: 'unsafe-inline' 'unsafe-eval'; img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; connect-src 'self' https: wss:;">
+  <link rel="canonical" href="https://sharethings.top/">
+  <link rel="alternate" hreflang="vi" href="https://sharethings.top/">
+  <link rel="alternate" hreflang="en" href="https://sharethings.top/index-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://sharethings.top/">
 
-<link rel="icon" type="image/svg+xml" href="/assets/logo-owl.svg?v=owl3">
-<link rel="icon" type="image/png" sizes="64x64" href="/assets/logo-64.png?v=owl3">
-<link rel="icon" href="/assets/favicon.ico?v=owl3">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=owl3">
-<script>(function(){try{var t=localStorage.getItem('st-theme');if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
-<link rel="stylesheet" href="/style.css">
-<script src="/site.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ShareThings — 1 Máy Tính, Trọn Hệ Sinh Thái Tạo Video, Phủ 15 Kênh &amp; Chốt Đơn 24/7">
+  <meta property="og:description" content="Hệ điều hành nội dung & bán hàng Local-First 0đ phí cloud: VidFlow Studio, PostFlow, ReplyFlow và BabyGuard AI / Cam Của Bé.">
+  <meta property="og:url" content="https://sharethings.top/">
+  <meta property="og:image" content="https://sharethings.top/assets/socialhub/dashboard-desktop.png">
+
+  <link rel="icon" type="image/svg+xml" href="/assets/logo-owl.svg?v=owl3">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/logo-64.png?v=owl3">
+  <link rel="icon" href="/assets/favicon.ico?v=owl3">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=owl3">
+
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('st-theme');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "ShareThings",
+        "url": "https://sharethings.top/",
+        "logo": "https://sharethings.top/assets/logo-180.png",
+        "sameAs": [
+          "https://bsky.app/profile/jasminebae.bsky.social",
+          "https://dev.to/thanh_sharethings",
+          "https://qiita.com/nvtthanh11",
+          "https://peerlist.io/nvtthanh11"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+84-908-674-036",
+          "contactType": "customer support",
+          "availableLanguage": ["Vietnamese", "English"]
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "ShareThings Ecosystem (VidFlow Studio, PostFlow, ReplyFlow, BabyGuard AI)",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web, macOS, Windows",
+        "url": "https://sharethings.top/",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "VND"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body data-product="hub">
-
-<div class="top-banner">
-  <div class="wrap">
-    <div class="status-indicator"><span class="dot"></span>Hỗ trợ trực tuyến 24/7 qua Zalo &amp; Telegram</div>
-    <div class="top-banner-links">
-      <a href="https://zalo.me/0908674036" target="_blank" rel="noopener">Zalo / Hotline: <strong>0908674036</strong></a>
-      <a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">Telegram: <strong>@nvtthanh11</strong></a>
-    </div>
-  </div>
-</div>
+<body>
 
 <header class="site-header">
-  <div class="wrap">
+  <div class="wrap nav-inner">
     <a class="brand" href="/">
-      <img src="/assets/logo-64.png" alt="ShareThings" width="32" height="32">
-      <span class="brand-name">ShareThings</span>
-      <span class="brand-badge">Hub</span>
+      <img src="/assets/logo-64.png" alt="Logo ShareThings" width="32" height="32">
+      <span>ShareThings</span>
+      <span class="brand-pill">Local-First OS</span>
     </a>
-    <nav class="site-nav" aria-label="Điều hướng chính">
-        <a href="/#apps">Sản phẩm</a>
-        <a href="/#testimonials">Đánh giá</a>
-        <a href="/#articles">Chia sẻ</a>
-        <a href="/replyflow/">ReplyFlow</a>
-        <a href="/camcuabe/">Cam Của Bé</a>
-        <a href="/vidflow">VidFlow</a>
-        <a href="/socialhub">PostFlow</a>
-        <a href="/huong-dan.html">Hướng dẫn</a>
+
+    <nav class="nav-links" aria-label="Điều hướng chính">
+      <a href="#pipeline">Vòng khép kín</a>
+      <a href="#ecosystem">4 Sản phẩm</a>
+      <a href="#roi">Tính tiết kiệm</a>
+      <a href="#compare">Khác biệt</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <div class="header-actions">
-      <a id="langToggle" class="lang-toggle" href="index-en" aria-label="Switch to English" title="Switch to English">🇺🇸 EN</a>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Đổi giao diện sáng/tối" title="Đổi giao diện sáng/tối">
-        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.2 4.2l1.8 1.8M18 18l1.8 1.8M1.5 12H4M20 12h2.5M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
-      </button>
-      <a class="btn-nav" href="https://bot.sharethings.top" target="_blank" rel="noopener">Mở ReplyFlow v2</a>
+
+    <div class="nav-actions">
+      <a class="icon-btn" href="/index-en.html" aria-label="Switch to English" title="Switch to English">EN</a>
+      <button id="themeToggle" class="icon-btn" type="button" aria-label="Đổi giao diện sáng tối" title="Đổi giao diện sáng tối">◐</button>
+      <a class="btn btn-primary" href="https://social.sharethings.top/">Mở PostFlow</a>
+      <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu">☰</button>
     </div>
   </div>
+  <nav id="mobileDrawer" class="mobile-drawer" aria-label="Điều hướng di động">
+    <a href="#pipeline">Vòng khép kín 3-trong-1</a>
+    <a href="#ecosystem">4 Sản phẩm đang chạy</a>
+    <a href="#roi">Máy tính tiết kiệm chi phí</a>
+    <a href="#compare">So sánh với SaaS đại trà</a>
+    <a href="#faq">Câu hỏi thường gặp</a>
+    <a href="https://social.sharethings.top/">Mở PostFlow Web App →</a>
+  </nav>
 </header>
 
 <main>
-
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Hệ sinh thái ứng dụng tự động hóa Việt Nam</span>
-    <h1>Những công cụ thiết thực giúp bạn <span class="text-highlight">giảm việc tay, tăng hiệu quả</span></h1>
-    <p class="lead">ShareThings phát triển và vận hành 4 giải pháp tự động hóa thực chiến cho gia đình &amp; doanh nghiệp Việt — từ <strong>ReplyFlow v2</strong> (Hộp thư AI Đa Kênh 1 màn hình: Facebook, Instagram, Telegram, Web Chat &amp; Zalo OA), <strong>Cam Của Bé</strong> (camera AI giám sát giấc ngủ an toàn 100% cục bộ), <strong>VidFlow Studio</strong> (hệ thống sản xuất video đa kênh), đến <strong>PostFlow (Social Hub)</strong> (tự động đăng bài, vẽ ảnh &amp; video 6 quốc gia × 14 nền tảng).</p>
-    <div class="hero-ctas">
-      <a class="btn-primary" href="#apps">Khám phá 4 sản phẩm</a>
-      <a class="btn-secondary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Trải nghiệm ReplyFlow v2</a>
-      <a class="btn-outline" href="/huong-dan.html">Hướng dẫn có ảnh</a>
-    </div>
-    <div class="stats-bar">
-      <div class="stat-item"><div class="num">04</div><div class="label">Sản phẩm đang vận hành</div></div>
-      <div class="stat-item"><div class="num">24/7</div><div class="label">Hoạt động tự động liên tục</div></div>
-      <div class="stat-item"><div class="num">VietQR</div><div class="label">Kích hoạt SePay trong 3–5 giây</div></div>
-      <div class="stat-item"><div class="num">Độc lập</div><div class="label">Chính sách &amp; hướng dẫn riêng</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="apps">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Danh mục sản phẩm</span>
-      <h2 class="section-title">Các ứng dụng đang hoạt động trong hệ sinh&nbsp;thái</h2>
-      <p class="section-sub">Mỗi sản phẩm được xây dựng chuyên sâu cho một bài toán thực tế của người Việt, kèm thanh toán VietQR minh bạch và văn bản pháp lý độc&nbsp;lập.</p>
-    </div>
-    <div class="grid-2">
-      <div class="card" style="border-color: rgba(92,200,255,0.38); background: linear-gradient(180deg, rgba(92,200,255,0.07) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Mới: Phiên bản v2</span><span class="tag-pill">Starter 179k · Pro 299k</span>
+  <!-- 2. Asymmetric Split Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow"><span class="eyebrow-dot"></span>Hệ sinh thái Local-First · 0đ phí render Cloud</div>
+        <h1>1 máy tính — trọn vòng <span class="highlight">Tạo Video, Phủ 15 Kênh &amp; Chốt Đơn 24/7</span></h1>
+        <p class="hero-lead">Thay vì trả 3–4 triệu/tháng cho CapCut Pro, Buffer, Hootsuite và Manychat mà dữ liệu vẫn nằm trên máy chủ lạ — <strong>ShareThings</strong> kết nối khép kín 3 công cụ tự động hóa ngay trên hạ tầng của bạn (cùng nhánh gia đình <strong>Cam Của Bé / BabyGuard AI</strong> 100% offline).</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://social.sharethings.top/">Dùng thử PostFlow miễn phí →</a>
+          <a class="btn btn-secondary" href="#ecosystem">Xem cả 4 sản phẩm</a>
         </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <img src="/assets/replyflow/logo-64.png" alt="ReplyFlow v2" width="44" height="44" style="border-radius:10px;">
-          <div><h3 style="margin:0;">ReplyFlow v2</h3><span style="font-size:14px;color:var(--text-dim);">Hộp thư AI Đa Kênh 1 màn hình &amp; Chốt đơn 24/7</span></div>
-        </div>
-        <p>Gom toàn bộ tin nhắn <strong>Facebook, Instagram, Telegram, Khung chat Web &amp; Zalo OA</strong> vào 1 màn hình duy nhất. AI chat tự nhiên 1–3 bóng, tự ẩn SĐT bình luận, tự học lịch sử chat cũ và phân loại <strong>10 nhóm tâm lý khách hàng</strong>.</p>
-        <ul class="feature-list">
-          <li><strong>Smart Cache đồng nghĩa = 0 lượt</strong> &amp; Chống Spam 4 tầng không trừ lượt</li>
-          <li>Starter 179.000đ (2.000 lượt) · Pro 299.000đ (8.000 lượt + Upsell 1-Click) · Nạp thêm 49.000đ/2.000 lượt</li>
-          <li>Up bảng giá test thử miễn phí trước khi mua — chỉ trừ khi AI trả lời</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Mở App &amp; Test thử →</a>
-          <a class="btn-outline" href="/replyflow/">Chi tiết &amp; Bảng giá</a>
-          <a class="btn-outline" href="/huong-dan.html#replyflow">Hướng dẫn</a>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>4 Sản phẩm LIVE</strong>
+            <span>VidFlow · PostFlow · ReplyFlow · Cam Của Bé</span>
+          </div>
+          <div class="metric-item">
+            <strong>15 Nền tảng × 6 Nước</strong>
+            <span>VI · EN · JA · KO · DE · ES</span>
+          </div>
+          <div class="metric-item">
+            <strong>0đ Phí Cloud Render</strong>
+            <span>Tẩy sạch metadata AI · Mã hóa Fernet AES</span>
+          </div>
         </div>
       </div>
 
-      <div class="card" style="border-color: rgba(234,88,12,0.35); background: linear-gradient(180deg, rgba(234,88,12,0.06) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Tải miễn phí 14 ngày</span><span class="tag-pill" style="color:#fb923c;border-color:rgba(234,88,12,0.35);">29.000đ/tháng · 199.000đ/năm</span>
+      <div class="visual-frame">
+        <div class="frame-bar">
+          <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
+          <span class="frame-url">https://social.sharethings.top/ — PostFlow v4.0</span>
         </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <img src="/assets/camcuabe/icons/icon-192.png" alt="Cam Của Bé" width="44" height="44" style="border-radius:10px;">
-          <div><h3 style="margin:0;">Cam Của Bé</h3><span style="font-size:14px;color:var(--text-dim);">Giám sát an toàn &amp; giấc ngủ cho bé 100% cục bộ</span></div>
-        </div>
-        <p>Tận dụng Camera Wi-Fi hoặc Webcam sẵn có: đo nhịp thở không dây, cảnh báo lật sấp ngạt mặt qua Telegram, lọc tiếng ọ ẹ 3s và xuất phiếu khám Nhi A4 chuẩn WHO/AAP.</p>
-        <ul class="feature-list">
-          <li>14 ngày đầu full tính năng → xem camera thường miễn phí trọn&nbsp;đời</li>
-          <li>Pro 29.000đ/tháng · 199.000đ/năm (tích hợp sẵn AI cục bộ &amp; Cloud AI)</li>
-          <li>Thanh toán VietQR SePay tự động qua <code>app.sharethings.top</code></li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="/camcuabe/" style="background:#c2410c;border-color:#c2410c;">Khám phá Cam Của Bé →</a>
-          <a class="btn-outline" href="/huong-dan.html#camcuabe">Hướng dẫn</a>
-          <a class="btn-outline" href="/camcuabe/policy.html">Chính sách &amp; Y tế</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Đang vận hành</span><span class="tag-pill">Web Studio &amp; Desktop</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <img src="/assets/vidflow/logo-64.png" alt="VidFlow" width="44" height="44" style="border-radius:10px;">
-          <div><h3 style="margin:0;">VidFlow Studio</h3><span style="font-size:14px;color:var(--text-dim);">Hệ thống sản xuất video chuẩn các mẫu đang viral</span></div>
-        </div>
-        <p>Tạo video kể chuyện, phân tích, review sách phù hợp cho Facebook, YouTube, TikTok, Instagram — chạy trực tiếp trên Web Studio hoặc cài đặt Desktop kèm Ollama local 0đ.</p>
-        <ul class="feature-list">
-          <li>Sản xuất cả định dạng ngắn 9:16 lẫn video dài 10–15&nbsp;phút</li>
-          <li>8 mẫu Template 2D/Editorial tối ưu giữ chân người&nbsp;xem</li>
-          <li>Tẩy sạch siêu dữ liệu kỹ thuật để tăng phân phối tự&nbsp;nhiên</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="https://app.sharethings.top/" target="_blank" rel="noopener">Mở VidFlow Web →</a>
-          <a class="btn-outline" href="/vidflow">Chi tiết</a>
-          <a class="btn-outline" href="/huong-dan.html#vidflow">Hướng dẫn</a>
-        </div>
-      </div>
-
-      <div class="card" style="border-color: rgba(13,148,136,0.38); background: linear-gradient(180deg, rgba(13,148,136,0.07) 0%, var(--surface) 100%);">
-        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
-          <span class="tag-pill ok">● Đang vận hành</span><span class="tag-pill">99.000đ/tháng · 1.490.000đ trọn đời</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
-          <div style="width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#ea580c,#0d9488);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;">PF</div>
-          <div><h3 style="margin:0;">PostFlow (Social Hub)</h3><span style="font-size:14px;color:var(--text-dim);">Đăng bài, vẽ ảnh &amp; video 6 quốc gia × 14 nền tảng</span></div>
-        </div>
-        <p>Hệ thống kể chuyện bán hàng đa quốc gia (VI, EN, JA, KO, ES, DE), tự vẽ ảnh Infographic 0đ, rải lịch giờ vàng 24/7 trên PostgreSQL 16, Proxy riêng từng kênh &amp; nối khép kín VidFlow → PostFlow → ReplyFlow.</p>
-        <ul class="feature-list">
-          <li>11 nền tảng API chính thức + 3 hàng đợi 1-Click, tự tách link Comment&nbsp;#1</li>
-          <li>Pro 99.000đ/tháng · Trọn đời 1.490.000đ · Hoàn tiền 14&nbsp;ngày</li>
-          <li>Đồng bộ tự động với VidFlow Studio &amp; Webhook ReplyFlow&nbsp;v2</li>
-        </ul>
-        <div class="card-foot">
-          <a class="btn-primary" href="/socialhub" style="background:#0d9488;border-color:#0d9488;">Xem chi tiết PostFlow →</a>
-          <a class="btn-outline" href="/huong-dan.html#postflow">Hướng dẫn</a>
+        <img src="/assets/socialhub/dashboard-desktop.png" alt="Giao diện thật của PostFlow (ShareThings Social Hub v4.0) quản lý đa kênh toàn cầu" width="1280" height="800" fetchpriority="high">
+        <div class="frame-caption">
+          <span>Quản lý 1 chỗ: duyệt bài, dựng video 48kHz, tự thả Comment #1</span>
+          <span class="live-tag">● Đang chạy 24/7</span>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ========== KHỐI CÂU HỎI THƯỜNG GẶP TỔNG QUAN ========== -->
-<section class="alt" id="faq">
-  <div class="wrap" style="max-width:860px;">
-    <div class="section-head">
-      <span class="eyebrow-sm">Thắc mắc thường gặp</span>
-      <h2 class="section-title">Câu hỏi phổ biến về hệ sinh thái ShareThings</h2>
-      <p class="section-sub">Giải đáp nhanh mọi thắc mắc về ReplyFlow v2, Cam Của Bé, VidFlow Studio và PostFlow trước khi bắt&nbsp;đầu.</p>
-    </div>
-    <details class="faq-item"><summary>PostFlow (ShareThings Social Hub) làm được gì và có kết nối với VidFlow / ReplyFlow không?</summary><p><strong>PostFlow (Social Hub)</strong> tự động viết bài bán hàng bản địa theo 6 ngôn ngữ (VI, EN, JA, KO, ES, DE), tự vẽ ảnh Infographic 0đ (2:3, 1:1, 16:9), rải lịch giờ vàng 24/7 trên 14 nền tảng (hỗ trợ Proxy riêng từng nước &amp; tự thả Comment #1), đồng thời kết nối khép kín <strong>VidFlow Studio → PostFlow → ReplyFlow v2</strong> qua Webhook ký HMAC-SHA256. Xem chi tiết tại <a href="/socialhub">/socialhub</a>.</p></details>
-    <details class="faq-item"><summary>ShareThings là gì và hiện có những sản phẩm nào?</summary><p>ShareThings là hệ sinh thái 4 công cụ tự động hóa thực chiến cho người dùng Việt Nam: <strong>ReplyFlow v2</strong> (Hộp thư AI Đa Kênh 1 màn hình: Facebook, Instagram, Telegram, Web Chat &amp; Zalo OA tại <a href="/replyflow/">/replyflow/</a>), <strong>Cam Của Bé</strong> (camera AI giám sát giấc ngủ &amp; nhịp thở trẻ sơ sinh 100% cục bộ tại <a href="/camcuabe/">/camcuabe/</a>), <strong>VidFlow Studio</strong> (sản xuất video đa kênh tại <a href="https://app.sharethings.top/" target="_blank" rel="noopener">app.sharethings.top</a>) và <strong>PostFlow (Social Hub)</strong> (đăng bài 6 quốc gia × 14 nền tảng tại <a href="/socialhub">/socialhub</a>).</p></details>
-    <details class="faq-item"><summary>Cam Của Bé có cần gắn cảm biến lên người bé không? Chi phí ra sao?</summary><p>Hoàn toàn <strong>không chạm vào người bé</strong> — <strong>Cam Của Bé</strong> tận dụng camera Wi-Fi hoặc webcam sẵn có trong phòng để đo nhịp thở quang học, cảnh báo lật sấp/ngạt mặt qua Telegram và xuất phiếu khám Nhi A4. Video xử lý 100% cục bộ trên máy tính gia đình (Zero-Cloud). Bạn được <strong>tải về miễn phí 14 ngày full tính năng</strong>; sau 14 ngày vẫn xem camera thường miễn phí trọn đời, hoặc nâng cấp Pro chỉ <strong>29.000đ/tháng</strong> hoặc <strong>199.000đ/năm</strong> (tích hợp sẵn AI, thanh toán VietQR SePay qua <code>app.sharethings.top</code>).</p></details>
-    <details class="faq-item"><summary>ReplyFlow v2 tính phí ra sao và có cần cung cấp mật khẩu Facebook không?</summary><p>ReplyFlow v2 có 3 gói rõ ràng: <strong>Starter 179.000đ</strong> (sẵn 2.000 lượt AI, 1 Page/nền tảng), <strong>Pro Đa Kênh 299.000đ</strong> (8.000 lượt AI, không giới hạn Page, mở khóa 10 Nhóm Tâm Lý &amp; AI Upsell 1-Click, Zalo OA BYO) và <strong>Bản Quyền Mua Đứt 1.999.000đ</strong> (Full Pro + cắm API Key riêng). Hết lượt nạp thêm chỉ <strong>49.000đ/2.000 lượt</strong>; chỉ trừ khi AI thực sự trả lời (Spam &amp; Smart Cache đồng nghĩa = 0 lượt). Hệ thống kết nối 100% qua Meta Graph API chính thống nên bạn <strong>tuyệt đối không bao giờ phải chia sẻ mật khẩu cá nhân</strong>.</p></details>
-    <details class="faq-item"><summary>VidFlow Studio tạo được những loại video nào? Có bị Facebook gắn nhãn "Nội Dung Do AI Tạo" không?</summary><p>VidFlow Studio tích hợp sẵn các mẫu Template độc lập (Editorial Story Cards, Bản Tin Tối, Kinetic Bold, Người Que 12fps, Chibi Pastel, Storybook 2.5D, Cosmic Vector) phù hợp làm video kể chuyện, review sách, tin tức cho Facebook, YouTube, TikTok, Instagram. Video xuất ra được tẩy sạch siêu dữ liệu kỹ thuật &amp; đặt tên chuẩn hữu cơ để tối ưu phân phối tự nhiên.</p></details>
-    <details class="faq-item"><summary>VidFlow Studio có bản dùng trên Web và bản cài về máy không?</summary><p>Có! Bạn có thể sử dụng trực tiếp trên trình duyệt tại <a href="https://app.sharethings.top/" target="_blank" rel="noopener">app.sharethings.top</a> hoặc xem chi tiết bộ cài Desktop tại <a href="/vidflow">trang VidFlow</a>.</p></details>
-    <details class="faq-item"><summary>Người không rành công nghệ có tự cài đặt và sử dụng được không?</summary><p>Rất dễ dùng! Toàn bộ giao diện bằng tiếng Việt rõ ràng từng bước. Riêng VidFlow và Cam Của Bé đều có bộ cài đặt 1-click cho Mac &amp; Windows (không cần gõ lệnh), đồng thời đội ngũ ShareThings luôn hỗ trợ trực tiếp qua Zalo <strong>0908674036</strong> hoặc Telegram <strong>@nvtthanh11</strong> khi bạn cần.</p></details>
-    <details class="faq-item"><summary>Cơ chế thanh toán và kích hoạt gói diễn ra trong bao lâu?</summary><p>Tất cả sản phẩm đều tích hợp VietQR kết nối tự động qua cổng SePay (<code>app.sharethings.top</code>). Chỉ cần quét mã QR bằng app ngân hàng đúng số tiền và nội dung chuyển khoản, hệ thống tự xác nhận và mở khóa tài khoản hoặc cấp License Key trong <strong>3–5 giây</strong>, hoạt động 24/7 và không tự động trừ tiền ngầm.</p></details>
-    <details class="faq-item"><summary>Dữ liệu khách hàng, hình ảnh gia đình và kịch bản của tôi có được bảo mật không?</summary><p>Hệ thống tuân thủ nghiêm ngặt <strong>Nghị định 13/2023/NĐ-CP</strong> về bảo vệ dữ liệu cá nhân, mã hóa kết nối bằng TLS 1.3 / HSTS và cam kết không bao giờ chia sẻ hay bán dữ liệu của bạn cho bất kỳ bên thứ ba nào.</p></details>
-    <details class="faq-item"><summary>Khi cần hỗ trợ kỹ thuật hoặc xem hướng dẫn chi tiết tôi xem ở đâu?</summary><p>Bạn có thể xem <a href="/huong-dan.html">bộ Hướng dẫn sử dụng có ảnh chụp màn hình</a>, hỏi trực tiếp <strong>Trợ lý AI ShareThings</strong> ở góc phải màn hình, hoặc nhắn Zalo/Hotline <strong>0908674036</strong>, Telegram <strong>@nvtthanh11</strong>, email <strong>contact@sharethings.top</strong> — chúng tôi phản hồi nhanh mỗi ngày.</p></details>
-  </div>
-</section>
+  <!-- 3. Interactive Closed-Loop 3-Step Pipeline -->
+  <section class="section section-alt" id="pipeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Kiến trúc khép kín 3-trong-1</span>
+        <h2 class="section-title">Không còn copy-paste rời rạc giữa 4 phần mềm khác nhau</h2>
+        <p class="section-sub">Bấm vào từng bước để xem cách dữ liệu chảy tự động từ lúc dựng video tới lúc chốt đơn khách hàng.</p>
+      </div>
 
-<style>
-  .st-marquee-wrap { overflow:hidden; position:relative; padding:8px 0; mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); -webkit-mask-image:linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
-  .st-marquee-track { display:flex; gap:18px; width:max-content; will-change:transform; }
-  .st-marquee-track.left { animation: stMarqueeLeft 46s linear infinite; }
-  .st-marquee-track.right { animation: stMarqueeRight 50s linear infinite; margin-top:18px; }
-  .st-marquee-wrap:hover .st-marquee-track { animation-play-state:paused; }
-  .st-marquee-track .testimonial-card { width:360px; flex:0 0 360px; margin:0; display:flex; flex-direction:column; justify-content:space-between; }
-  .st-tm-head { display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:10px; }
-  .st-tm-app { font-size:11px; font-weight:700; padding:3px 9px; border-radius:999px; border:1px solid var(--border); color:var(--text-dim); background:var(--surface-2, rgba(148,163,184,0.1)); }
-  @keyframes stMarqueeLeft { 0% { transform:translateX(0); } 100% { transform:translateX(-50%); } }
-  @keyframes stMarqueeRight { 0% { transform:translateX(-50%); } 100% { transform:translateX(0); } }
-  @media (prefers-reduced-motion: reduce) { .st-marquee-track { animation:none !important; flex-wrap:wrap; width:auto; } }
-  @media (max-width:640px) { .st-marquee-track .testimonial-card { width:295px; flex:0 0 295px; } }
-</style>
-<section id="testimonials">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Đánh giá thực tế từ người dùng</span>
-      <h2 class="section-title">Khách hàng nói gì về 4 sản phẩm của&nbsp;ShareThings</h2>
-      <p class="section-sub">Hàng trăm chủ shop, ba mẹ bỉm sữa và nhà sáng tạo nội dung đang tiết kiệm hàng giờ mỗi ngày — rê chuột vào thẻ bất kỳ để dừng&nbsp;đọc.</p>
-    </div>
-  </div>
-  <div class="st-marquee-wrap" aria-label="Đánh giá khách hàng hàng 1">
-    <div class="st-marquee-track left">
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Gói Starter 179k có sẵn 2.000 lượt mà dùng mãi chưa hết nhờ Smart Cache bắt được cả câu hỏi đồng nghĩa 0 lượt. Khách bình luận để lại SĐT dưới bài ads là tự ẩn ngay, chốt đơn xuyên đêm cực mượt.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">MH</div><div class="author-meta"><strong>Chị Minh Hằng</strong><span>Chủ shop thời trang nữ · TP.HCM</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Thích nhất là các mẫu Template kể chuyện cực cuốn và xuất video đăng lên Facebook Reels không hề bị gắn nhãn Nội Dung Do AI Tạo. Lượt tiếp cận tự nhiên tăng rõ rệt ngay tuần đầu.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">DK</div><div class="author-meta"><strong>Anh Đức Khải</strong><span>Xây kênh TikTok &amp; Reels · Hà Nội</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Đi làm trên công ty vẫn quan sát bé ở nhà cực nhanh bằng camera Wi-Fi sẵn có. Tối về có sẵn phiếu tổng hợp giấc ngủ A4, gia hạn gói 199k/năm quét VietQR 5 giây xong luôn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">TN</div><div class="author-meta"><strong>Chị Thảo Nguyên</strong><span>Mẹ bé Bắp 7 tháng · Đà Nẵng</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Nâng lên gói ReplyFlow Pro 299k gom cả 4 Fanpage, Instagram và Telegram về 1 màn hình duy nhất. AI tự phân loại 10 nhóm tâm lý khách hàng và gợi ý câu chốt đơn 1-Click cho sale quá nhàn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">QB</div><div class="author-meta"><strong>Anh Quốc Bảo</strong><span>Phụ kiện điện thoại · Bình Dương</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Mình dùng VidFlow Web lẫn bản Desktop cắm Ollama chạy trên máy ở nhà, làm video phân tích tài chính &amp; review sách cho YouTube Shorts cực nhàn mỗi tuần.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">HL</div><div class="author-meta"><strong>Anh Hoàng Long</strong><span>Creator Review Sách · TP.HCM</span></div></div>
-      </div>
-      <!-- Duplicate set for seamless infinite CSS loop -->
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Gói Starter 179k có sẵn 2.000 lượt mà dùng mãi chưa hết nhờ Smart Cache bắt được cả câu hỏi đồng nghĩa 0 lượt. Khách bình luận để lại SĐT dưới bài ads là tự ẩn ngay, chốt đơn xuyên đêm cực mượt.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">MH</div><div class="author-meta"><strong>Chị Minh Hằng</strong><span>Chủ shop thời trang nữ · TP.HCM</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Thích nhất là các mẫu Template kể chuyện cực cuốn và xuất video đăng lên Facebook Reels không hề bị gắn nhãn Nội Dung Do AI Tạo. Lượt tiếp cận tự nhiên tăng rõ rệt ngay tuần đầu.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">DK</div><div class="author-meta"><strong>Anh Đức Khải</strong><span>Xây kênh TikTok &amp; Reels · Hà Nội</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Đi làm trên công ty vẫn quan sát bé ở nhà cực nhanh bằng camera Wi-Fi sẵn có. Tối về có sẵn phiếu tổng hợp giấc ngủ A4, gia hạn gói 199k/năm quét VietQR 5 giây xong luôn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">TN</div><div class="author-meta"><strong>Chị Thảo Nguyên</strong><span>Mẹ bé Bắp 7 tháng · Đà Nẵng</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Nâng lên gói ReplyFlow Pro 299k gom cả 4 Fanpage, Instagram và Telegram về 1 màn hình duy nhất. AI tự phân loại 10 nhóm tâm lý khách hàng và gợi ý câu chốt đơn 1-Click cho sale quá nhàn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">QB</div><div class="author-meta"><strong>Anh Quốc Bảo</strong><span>Phụ kiện điện thoại · Bình Dương</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Mình dùng VidFlow Web lẫn bản Desktop cắm Ollama chạy trên máy ở nhà, làm video phân tích tài chính &amp; review sách cho YouTube Shorts cực nhàn mỗi tuần.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">HL</div><div class="author-meta"><strong>Anh Hoàng Long</strong><span>Creator Review Sách · TP.HCM</span></div></div>
-      </div>
-    </div>
+      <div class="pipeline-shell">
+        <div class="pipeline-tabs" role="tablist" aria-label="Quy trình khép kín 3 bước">
+          <button class="pipe-tab" type="button" role="tab" aria-selected="true" data-step="0">
+            <div class="pipe-step-num">Bước 01 · Tạo nội dung 0đ</div>
+            <h3>VidFlow Studio — Dựng Video 48kHz &amp; 3 Khung Hình</h3>
+            <p>Nhập 1 ý tưởng hoặc tin RSS sạch → tự tạo giọng đọc 48kHz, bố cục tự co giãn 9:16 / 1:1 / 16:9 và tẩy sạch metadata AI.</p>
+          </button>
 
-    <div class="st-marquee-track right" aria-label="Đánh giá khách hàng hàng 2">
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Bé nhà mình hay lật sấp lúc rạng sáng, có lần 3 giờ sáng Cam Của Bé báo thẳng qua Telegram giúp hai vợ chồng dậy kịp chỉnh tư thế cho con. Chỉ 29k/tháng quá xứng đáng.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">MT</div><div class="author-meta"><strong>Anh Minh Trí</strong><span>Ba bé Sóc 5 tháng · Cần Thơ</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Không biết dựng CapCut hay After Effects mà vẫn làm được video với giọng đọc phòng thu tự động sửa phát âm tiếng Anh cực tự nhiên. Một ngày xuất 5–6 clip nhẹ tênh.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">LA</div><div class="author-meta"><strong>Chị Lan Anh</strong><span>Kinh doanh mỹ phẩm &amp; Affiliate · Hải Phòng</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Cắm Fanpage vào là AI tự đọc lịch sử chat cũ để học đúng giọng văn của shop. Khi nhân viên mình gõ tay vào là bot tự nhường ngay, khách chat 1–3 bóng tự nhiên không phân biệt được đâu là AI.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">NT</div><div class="author-meta"><strong>Chị Ngọc Trâm</strong><span>Cửa hàng mẹ &amp; bé · Đồng Nai</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Cài đặt nhanh, không cần đeo vòng hay cảm biến khó chịu lên người bé. Ông bà ở nhà trông cháu cũng không cần thao tác gì phức tạp mà bố mẹ đi làm vẫn nắm rõ tình hình mỗi ngày.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">PA</div><div class="author-meta"><strong>Chị Phương Anh</strong><span>Mẹ bé Mây 9 tháng · TP.HCM</span></div></div>
-      </div>
-      <div class="testimonial-card">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars" aria-label="5 sao">★★★★★</div><span class="st-tm-app">PostFlow</span></div>
-          <p class="testimonial-quote">“Team mình dùng PostFlow lên lịch đăng bài &amp; vẽ ảnh Infographic tự động cho 6 kênh Facebook, Instagram và Threads. Nối thẳng với VidFlow và ReplyFlow v2 thành 1 vòng khép kín cực nhàn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">TL</div><div class="author-meta"><strong>Chị Thảo Linh</strong><span>Team Content Đa Kênh · Hà Nội</span></div></div>
-      </div>
-      <!-- Duplicate set for seamless infinite CSS loop -->
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Bé nhà mình hay lật sấp lúc rạng sáng, có lần 3 giờ sáng Cam Của Bé báo thẳng qua Telegram giúp hai vợ chồng dậy kịp chỉnh tư thế cho con. Chỉ 29k/tháng quá xứng đáng.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">MT</div><div class="author-meta"><strong>Anh Minh Trí</strong><span>Ba bé Sóc 5 tháng · Cần Thơ</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">VidFlow Studio</span></div>
-          <p class="testimonial-quote">“Không biết dựng CapCut hay After Effects mà vẫn làm được video với giọng đọc phòng thu tự động sửa phát âm tiếng Anh cực tự nhiên. Một ngày xuất 5–6 clip nhẹ tênh.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">LA</div><div class="author-meta"><strong>Chị Lan Anh</strong><span>Kinh doanh mỹ phẩm &amp; Affiliate · Hải Phòng</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">ReplyFlow v2</span></div>
-          <p class="testimonial-quote">“Cắm Fanpage vào là AI tự đọc lịch sử chat cũ để học đúng giọng văn của shop. Khi nhân viên mình gõ tay vào là bot tự nhường ngay, khách chat 1–3 bóng tự nhiên không phân biệt được đâu là AI.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">NT</div><div class="author-meta"><strong>Chị Ngọc Trâm</strong><span>Cửa hàng mẹ &amp; bé · Đồng Nai</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">Cam Của Bé</span></div>
-          <p class="testimonial-quote">“Cài đặt nhanh, không cần đeo vòng hay cảm biến khó chịu lên người bé. Ông bà ở nhà trông cháu cũng không cần thao tác gì phức tạp mà bố mẹ đi làm vẫn nắm rõ tình hình mỗi ngày.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">PA</div><div class="author-meta"><strong>Chị Phương Anh</strong><span>Mẹ bé Mây 9 tháng · TP.HCM</span></div></div>
-      </div>
-      <div class="testimonial-card" aria-hidden="true">
-        <div>
-          <div class="st-tm-head"><div class="testimonial-stars">★★★★★</div><span class="st-tm-app">PostFlow</span></div>
-          <p class="testimonial-quote">“Team mình dùng PostFlow lên lịch đăng bài &amp; vẽ ảnh Infographic tự động cho 6 kênh Facebook, Instagram và Threads. Nối thẳng với VidFlow và ReplyFlow v2 thành 1 vòng khép kín cực nhàn.”</p>
-        </div>
-        <div class="testimonial-author"><div class="author-avatar">TL</div><div class="author-meta"><strong>Chị Thảo Linh</strong><span>Team Content Đa Kênh · Hà Nội</span></div></div>
-      </div>
-    </div>
-  </div>
-</section>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-step="1">
+            <div class="pipe-step-num">Bước 02 · Phủ sóng toàn cầu</div>
+            <h3>PostFlow — Rải 15 Nền Tảng × 6 Ngôn Ngữ</h3>
+            <p>Tự đổi văn phong bản địa (VI, EN, JA, KO, DE, ES), đẩy link xuống Comment #1 chống bóp reach Facebook, hỗ trợ Proxy theo kênh.</p>
+          </button>
 
-<section class="alt" id="articles">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="eyebrow-sm">Góc chia sẻ kiến thức</span>
-      <h2 class="section-title">Kinh nghiệm thực tế về bán hàng, chăm bé &amp; xây kênh&nbsp;video</h2>
-      <p class="section-sub">ShareThings Hub tổng hợp những kiến thức ngắn gọn, áp dụng được ngay để bạn làm việc nhàn hơn và hiệu quả hơn mỗi&nbsp;ngày.</p>
-    </div>
-    <div class="grid-3">
-      <div class="card"><span class="eyebrow-sm">Bán hàng Fanpage</span><h3>Vì sao cần ẩn ngay bình luận chứa số điện thoại dưới bài quảng&nbsp;cáo?</h3><p>Mỗi số điện thoại hiển thị công khai là cơ hội để đối thủ liên hệ trước bạn. Tự động ẩn tức thì và nhắn tin riêng ngay khi khách vừa bình luận giúp shop giữ trọn doanh thu quảng&nbsp;cáo.</p></div>
-      <div class="card"><span class="eyebrow-sm">Phân phối Facebook Reels</span><h3>Làm sao để video đăng lên Facebook không bị gắn nhãn &ldquo;Nội Dung Do AI Tạo&rdquo;?</h3><p>Thuật toán Meta quét đồng thời tên tệp, siêu dữ liệu mã hóa (Metadata/C2PA) và hashtag kỹ thuật. Tẩy sạch metadata trước khi xuất bản và đặt tên tệp tự nhiên giúp video được phân phối rộng hơn gấp nhiều&nbsp;lần.</p></div>
-      <div class="card"><span class="eyebrow-sm">Chăm sóc trẻ sơ sinh</span><h3><a href="/camcuabe/camera-cham-em-be-gia-re.html" style="color:inherit;">Tận dụng camera Wi-Fi 350K–500K thành Baby Monitor AI với Cam Của&nbsp;Bé</a></h3><p>Luôn đặt bé nằm ngửa trên mặt đệm phẳng, không để gối mềm gần mặt bé. Kết hợp camera sẵn có với <a href="/camcuabe/">Cam Của Bé</a> giúp phát hiện sớm bé lật sấp, đo nhịp thở không dây và đọc thêm tại <a href="/camcuabe/blog/">Blog Chăm Con</a>.</p></div>
-      <div class="card"><span class="eyebrow-sm">Chăm sóc khách hàng</span><h3>Cách nhắn tin nhắc lại khách chưa mua mà vẫn tạo thiện&nbsp;cảm</h3><p>Tránh gửi tin nhắn thúc ép liên tục. Chỉ cần 1 lời hỏi thăm nhẹ nhàng đúng khung giờ khách rảnh kèm ưu đãi nhỏ hoặc giải đáp nốt băn khoăn về size/màu sẽ giúp tăng 20–30% tỷ lệ quay lại chốt&nbsp;đơn.</p></div>
-      <div class="card"><span class="eyebrow-sm">Xây kênh đa nền tảng</span><h3>Công thức giữ chân 3 giây đầu cho video kể chuyện &amp; phân&nbsp;tích</h3><p>Thay vì mở đầu bằng lời chào dài dòng, hãy đưa thẳng con số gây tò mò hoặc mâu thuẫn thực tế ngay khung hình đầu tiên, kết hợp nhịp chuyển cảnh 4–6 giây và chữ lớn dễ đọc trên điện&nbsp;thoại.</p></div>
-      <div class="card"><span class="eyebrow-sm">Tối ưu chi phí AI</span><h3>Khi nào nên dùng Cloud API và khi nào nên chạy Ollama Local trên máy&nbsp;nhà?</h3><p>Nếu mới bắt đầu làm 5–10 video/tuần, dùng <a href="https://app.sharethings.top/" target="_blank" rel="noopener">VidFlow Web Studio</a> tiết kiệm thời gian cài đặt nhất. Khi bạn sản xuất số lượng lớn hằng ngày, chạy Ollama Local trên máy tính riêng giúp cắt chi phí Token về 0đ.</p></div>
-    </div>
-  </div>
-</section>
+          <button class="pipe-tab" type="button" role="tab" aria-selected="false" data-step="2">
+            <div class="pipe-step-num">Bước 03 · Chốt đơn tự động</div>
+            <h3>ReplyFlow v2 — Nhận Webhook, Ẩn SĐT &amp; Chốt Đơn 24/7</h3>
+            <p>Ngay khi PostFlow đăng bài, Webhook HMAC-SHA256 báo sang ReplyFlow để tự ẩn bình luận chứa SĐT, tư vấn và tạo mã VietQR/SePay.</p>
+          </button>
+        </div>
 
+        <div class="pipe-panel" id="pipePanel" role="tabpanel">
+          <img id="pipeImg" src="/assets/guides/vidflow-studio.png" alt="Giao diện VidFlow Studio dựng video 48kHz" width="1280" height="800" loading="lazy">
+          <div class="pipe-panel-body">
+            <h3 id="pipeTitle">VidFlow Studio — Sản xuất video không tốn phí render theo phút</h3>
+            <p id="pipeDesc">Hỗ trợ đồng bộ trực tiếp sang PostFlow: 1 kịch bản tự dàn trang sang 9:16 (Shorts/Reels), 1:1 (Feed) và 16:9 (YouTube) mà không bị tràn chữ tiếng Việt.</p>
+            <div class="pipe-pills" id="pipePills">
+              <span>Giọng đọc 48kHz</span>
+              <span>9:16 · 1:1 · 16:9</span>
+              <span>-map_metadata -1 sạch nhãn AI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Product Bento Grid -->
+  <section class="section" id="ecosystem">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">4 Sản phẩm đang hoạt động thực tế</span>
+        <h2 class="section-title">Chọn đúng công cụ bạn cần — hoặc ghép thành hệ thống hoàn chỉnh</h2>
+        <p class="section-sub">Tách rõ 2 nhóm nhu cầu: nhóm <strong>Xây kênh &amp; Bán hàng tự động</strong> và nhóm <strong>Bảo vệ gia đình 100% riêng tư</strong>.</p>
+      </div>
+
+      <p class="group-label">Nhóm 1 · Kinh doanh, Xây kênh giấu mặt &amp; Tự động hóa</p>
+      <div class="product-grid" style="margin-bottom: 34px;">
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/socialhub/dashboard-desktop.png" alt="Giao diện PostFlow Social Hub v4.0" width="1280" height="720" loading="lazy">
+            <span class="product-badge">PostFlow v4.0 · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>PostFlow (Social Hub)</h3>
+              <span class="price-chip">Miễn phí · Pro 99k</span>
+            </div>
+            <p class="product-desc">Trung tâm lên lịch và đăng bài đa ngôn ngữ cho 15 nền tảng (Facebook, YouTube Shorts, Bluesky, Dev.to, Qiita Nhật, LinkedIn, Threads, Telegram...).</p>
+            <ul class="check-list">
+              <li>Tự động tách link bán hàng xuống <strong>Comment #1</strong> trên Facebook.</li>
+              <li>Bộ lọc chặn nhãn AI &amp; mã hóa Token bằng Fernet AES trên PostgreSQL 16.</li>
+              <li>Rút gọn link <code>/r/...</code> đo lượt bấm thực tế theo từng kênh &amp; quốc gia.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://social.sharethings.top/">Mở Web App</a>
+              <a class="btn btn-secondary" href="/socialhub">Chi tiết &amp; Bảng giá</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/guides/vidflow-studio.png" alt="Giao diện VidFlow Studio" width="1280" height="720" loading="lazy">
+            <span class="product-badge">VidFlow Studio · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>VidFlow Studio</h3>
+              <span class="price-chip">Miễn phí · Trọn đời</span>
+            </div>
+            <p class="product-desc">Phòng dựng video tự động chạy trên máy tính (Mac Apple Silicon / Web Studio) dành cho người xây nhiều kênh giấu mặt và video giới thiệu sản phẩm.</p>
+            <ul class="check-list">
+              <li>Tự động dàn lại bố cục thông minh sang 3 tỷ lệ <strong>9:16, 1:1, 16:9</strong>.</li>
+              <li>Khóa xuống dòng tiếng Việt chuẩn, không cắt đôi từ ghép hay đè phụ đề.</li>
+              <li>Xuất MP4 1080p giọng 48kHz và tẩy sạch siêu dữ liệu AI.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://app.sharethings.top/" target="_blank" rel="noopener">Mở VidFlow Studio</a>
+              <a class="btn btn-secondary" href="/vidflow">Xem mẫu video</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <img src="/assets/guides/rf-02-inbox-3col.png" alt="Giao diện Hộp thư 3 cột ReplyFlow v2" width="1280" height="720" loading="lazy">
+            <span class="product-badge">ReplyFlow v2 · LIVE</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>ReplyFlow v2</h3>
+              <span class="price-chip">Từ 19k dùng thử</span>
+            </div>
+            <p class="product-desc">Hộp thư AI đa kênh 1 màn hình giúp shop giữ trọn khách quảng cáo Facebook: ẩn SĐT tức thì, nhắn tin chốt đơn và tự đối soát chuyển khoản.</p>
+            <ul class="check-list">
+              <li>Ẩn bình luận chứa số điện thoại ngay trong 1 giây, chống đối thủ cướp đơn.</li>
+              <li>Tự sinh mã <strong>VietQR động</strong> và đối soát tiền vào qua SePay từng shop.</li>
+              <li>Nhận Webhook tự động từ PostFlow ngay khi có bài đăng mới.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-primary" href="https://bot.sharethings.top" target="_blank" rel="noopener">Mở ReplyFlow v2</a>
+              <a class="btn btn-secondary" href="/replyflow/">Xem tính năng</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card family-card">
+          <div class="product-thumb">
+            <img src="/assets/camcuabe/og-camcuabe.png" alt="Giao diện Cam Của Bé / BabyGuard AI" width="1280" height="720" loading="lazy">
+            <span class="product-badge family">Nhóm Gia Đình · 100% Offline</span>
+          </div>
+          <div class="product-body">
+            <div class="product-top">
+              <h3>Cam Của Bé (BabyGuard AI)</h3>
+              <span class="price-chip teal">Offline · Bảo mật</span>
+            </div>
+            <p class="product-desc">Biến camera Wi-Fi 350k–500k sẵn có tại nhà thành hệ thống AI giám sát giấc ngủ, phát hiện bé lật sấp, trùm chăn hoặc khóc đêm mà không đẩy video lên mạng.</p>
+            <ul class="check-list">
+              <li>Xử lý AI <strong>100% cục bộ trong mạng nhà</strong> — tuyệt đối không rò rỉ hình ảnh bé.</li>
+              <li>Báo động tức thì qua Telegram / điện thoại khi phát hiện tư thế nguy hiểm.</li>
+              <li>Không cần mua phần cứng 8–10 triệu hay đóng phí lưu trữ cloud hằng tháng.</li>
+            </ul>
+            <div class="product-actions">
+              <a class="btn btn-teal" href="/camcuabe/">Khám phá Cam Của Bé</a>
+              <a class="btn btn-secondary" href="https://babyguard.site/" target="_blank" rel="noopener">Bản Quốc Tế</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Interactive ROI Calculator -->
+  <section class="section section-alt" id="roi">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Minh bạch chi phí</span>
+        <h2 class="section-title">Bạn đang tốn bao nhiêu tiền thuê bao mỗi năm cho các app rời rạc?</h2>
+        <p class="section-sub">Kéo thanh trượt chọn số kênh bạn đang (hoặc sắp) vận hành để so sánh chi phí thực tế.</p>
+      </div>
+
+      <div class="roi-box">
+        <div class="roi-control">
+          <label for="channelRange">
+            <span>Số kênh mạng xã hội vận hành</span>
+            <span class="roi-count"><span id="channelVal">5</span> kênh</span>
+          </label>
+          <input id="channelRange" class="roi-slider" type="range" min="1" max="10" value="5" step="1">
+          <p class="roi-note">Ước tính dựa trên combo phổ biến: công cụ dựng video Cloud (~250k/tháng) + công cụ lên lịch đa kênh tính phí theo từng kênh (~150k/kênh/tháng) + chatbot bán hàng (~380k/tháng).</p>
+        </div>
+
+        <div class="roi-results">
+          <div class="roi-stat">
+            <small>Thuê lẻ SaaS nước ngoài / năm</small>
+            <strong id="saasAnnual">16.560.000 đ</strong>
+          </div>
+          <div class="roi-stat">
+            <small>Hệ sinh thái ShareThings / năm</small>
+            <strong id="stAnnual">1.188.000 đ</strong>
+          </div>
+          <div class="roi-stat highlight-stat">
+            <small>Tiền bạn giữ lại được mỗi năm</small>
+            <strong id="saveAnnual">Tiết kiệm ~15.372.000 đ / năm</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Core Differentiation Table -->
+  <section class="section" id="compare">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Tại sao không giống phần mềm AI đại trà?</span>
+        <h2 class="section-title">6 điểm khác biệt cốt lõi tạo nên ShareThings</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Tiêu chí vận hành</th>
+              <th class="col-st">Hệ sinh thái ShareThings</th>
+              <th>Công cụ SaaS riêng lẻ (Buffer / CapCut / Manychat)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Kiến trúc &amp; Quyền riêng tư</strong></td>
+              <td class="col-st">Local-First (Ollama + TTS cục bộ + PostgreSQL 16 + Fernet AES). Không bán hay đẩy dữ liệu nhạy cảm lên máy chủ lạ.</td>
+              <td>100% phụ thuộc Cloud, video &amp; dữ liệu khách hàng nằm trên máy chủ bên thứ ba.</td>
+            </tr>
+            <tr>
+              <td><strong>Vòng khép kín 3-trong-1</strong></td>
+              <td class="col-st">VidFlow → PostFlow → ReplyFlow nối thẳng bằng API &amp; Webhook HMAC-SHA256.</td>
+              <td>Tự tải file từ app này sang app khác, tự gõ lại nội dung, dễ sai sót.</td>
+            </tr>
+            <tr>
+              <td><strong>Chống bóp tương tác Facebook</strong></td>
+              <td class="col-st">Tự động đẩy link bán hàng xuống Comment #1, khóa giãn cách 12h an toàn.</td>
+              <td>Đa phần gói rẻ không hỗ trợ tự thả Comment #1 hoặc tính thêm phí cao.</td>
+            </tr>
+            <tr>
+              <td><strong>Chống gắn nhãn AI tự động</strong></td>
+              <td class="col-st">Cổng lọc câu chữ/hashtag AI tự động + tẩy sạch metadata video (<code>-map_metadata -1</code>).</td>
+              <td>Thường để lại dấu vết encoder hoặc watermark/nhãn AI nếu không mua gói cao.</td>
+            </tr>
+            <tr>
+              <td><strong>Đa ngôn ngữ bản địa (6 nước)</strong></td>
+              <td class="col-st">Tự chuyển văn phong chuẩn VI, EN, JA, KO, DE, ES + hỗ trợ Proxy &amp; Geo-Targeting theo kênh.</td>
+              <td>Chỉ đăng nguyên văn 1 ngôn ngữ, người dùng phải tự dịch thủ công.</td>
+            </tr>
+            <tr>
+              <td><strong>Chi phí &amp; Cam kết</strong></td>
+              <td class="col-st">Có gói Miễn phí, gói Pro từ 99k ($3.99), gói Trọn đời, hoàn tiền minh bạch 14 ngày.</td>
+              <td>Thuê bao theo tháng cộng dồn từng kênh ($30–$150+/tháng).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Architecture & Trust Strip -->
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Bảo chứng kỹ thuật</span>
+        <h2 class="section-title">Xây để chạy ổn định 24/7, không phải bản demo</h2>
+      </div>
+      <div class="trust-grid">
+        <div class="trust-card">
+          <h3>Mã hóa Fernet AES</h3>
+          <p>Toàn bộ Page Token, API Key và Proxy URL được mã hóa khi lưu trữ trên PostgreSQL 16, tách biệt tuyệt đối theo từng tài khoản.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Đăng nhập Google SSO</h3>
+          <p>Truy cập nhanh trên điện thoại lẫn máy tính qua kết nối HTTPS Cloudflare, có sao lưu cơ sở dữ liệu tự động mỗi đêm.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Hoàn tiền 14 ngày</h3>
+          <p>Chính sách minh bạch cho mọi gói trả phí — dùng thử trước bản miễn phí, chỉ nâng cấp khi thấy phù hợp công việc thực tế.</p>
+        </div>
+        <div class="trust-card">
+          <h3>Hỗ trợ trực tiếp 1-1</h3>
+          <p>Đội ngũ phát triển trực tiếp hỗ trợ cài đặt và xử lý lỗi qua Zalo (<strong>0908674036</strong>) và Telegram (<strong>@nvtthanh11</strong>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Compact Proof & Knowledge Hub -->
+  <section class="section" id="proof">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Ứng dụng thực tế</span>
+        <h2 class="section-title">Ai đang dùng ShareThings mỗi ngày?</h2>
+      </div>
+
+      <div class="proof-grid">
+        <article class="proof-card">
+          <span class="proof-tag">PostFlow + VidFlow</span>
+          <blockquote>“Trước đây mỗi tuần chỉ làm nổi 2–3 video vì mất quá nhiều thời gian chỉnh lại khung hình 9:16 sang 16:9 và đăng từng trang. Giờ mình gom hết về 1 màn hình PostFlow, kiểm tra 5 phút buổi sáng là đủ lịch cả tuần.”</blockquote>
+          <div class="proof-meta">Người xây kênh nội dung đa nền tảng · TP.HCM</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">ReplyFlow v2</span>
+          <blockquote>“Chạy quảng cáo bán lẻ trên Fanpage sợ nhất là bị đối thủ vào bình luận lấy mất số điện thoại khách. Từ lúc bật tự ẩn SĐT và gửi VietQR tự động, tỷ lệ chốt đơn tối muộn tăng rõ rệt.”</blockquote>
+          <div class="proof-meta">Chủ shop kinh doanh trực tuyến · Hà Nội</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">Cam Của Bé / BabyGuard AI</span>
+          <blockquote>“Nhà có sẵn camera Wi-Fi 400k, nối vào Cam Của Bé chạy hoàn toàn trong mạng nhà nên không lo lộ hình ảnh của con. Tối có cảnh báo khi bé lật sấp nên vợ chồng ngủ yên tâm hơn hẳn.”</blockquote>
+          <div class="proof-meta">Gia đình có bé 7 tháng tuổi · Đà Nẵng</div>
+        </article>
+
+        <article class="proof-card">
+          <span class="proof-tag">Build-in-Public Global</span>
+          <blockquote>“Hệ thống đang tự vận hành đồng thời tiếng Việt, tiếng Anh và tiếng Nhật trên Facebook, YouTube Shorts, Bluesky, Dev.to và Qiita — minh chứng sống ngay trên chính hạ tầng của ShareThings.”</blockquote>
+          <div class="proof-meta">Nhóm phát triển ShareThings · 24/7 Production</div>
+        </article>
+      </div>
+
+      <div class="articles-grid" id="articles">
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Chống bóp tương tác</span>
+          <h3>Vì sao không nên đặt link bán hàng trong thân bài Facebook?</h3>
+          <p>Thuật toán Facebook ưu tiên giữ người dùng ở lại nền tảng. Đẩy link xuống Comment #1 giúp giữ nguyên độ phủ tự nhiên mà khách vẫn bấm mua dễ dàng.</p>
+          <a class="article-link" href="/socialhub">Xem cơ chế tự thả Comment #1 →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Sạch nhãn AI</span>
+          <h3>Cách tẩy sạch metadata để video &amp; bài viết không bị gắn nhãn AI</h3>
+          <p>Kết hợp tên tệp tự nhiên, xóa siêu dữ liệu máy tính (<code>-map_metadata -1</code>) và lọc bỏ hashtag kích hoạt giúp nội dung phân phối tự nhiên hơn.</p>
+          <a class="article-link" href="/vidflow">Xem quy trình xuất video VidFlow →</a>
+        </article>
+
+        <article class="article-card">
+          <span class="section-kicker" style="margin:0;">Mẹ &amp; Bé Offline</span>
+          <h3>Tận dụng camera Wi-Fi 350k–500k thành Baby Monitor AI riêng tư</h3>
+          <p>Không cần mua thiết bị đắt tiền hay đóng phí cloud: hướng dẫn đặt góc camera an toàn cho cũi và bật cảnh báo lật sấp hoàn toàn cục bộ.</p>
+          <a class="article-link" href="/camcuabe/camera-cham-em-be-gia-re.html">Đọc hướng dẫn chi tiết →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Native Details FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Giải đáp nhanh</span>
+        <h2 class="section-title">Câu hỏi thường gặp</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>Tôi không biết lập trình có dùng được PostFlow và VidFlow không?</summary>
+          <div class="faq-body">Có. Cả <strong>PostFlow</strong> (<code>https://social.sharethings.top/</code>) và <strong>VidFlow Studio</strong> (<code>https://app.sharethings.top/</code>) đều dùng trực tiếp trên trình duyệt web với giao diện tiếng Việt rõ ràng. Bạn chỉ cần đăng nhập Google là tạo bài và quản lý lịch được ngay.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Tại sao gọi là hệ sinh thái Local-First 0đ phí Cloud?</summary>
+          <div class="faq-body">Các tác vụ tốn tiền nhất ở phần mềm khác là render video theo phút và gọi API AI trả phí. ShareThings hỗ trợ chạy mô hình Ollama và bộ dựng video/giọng đọc 48kHz ngay trên máy tính cá nhân, giúp bạn sản xuất số lượng lớn mà không phát sinh hóa đơn cloud hằng tháng.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Tài khoản Facebook, YouTube của tôi nối vào PostFlow có bị lộ token không?</summary>
+          <div class="faq-body">Không. Mọi token và Proxy URL đều được mã hóa bằng chuẩn <strong>Fernet AES</strong> trước khi lưu vào PostgreSQL 16 và tách biệt dữ liệu theo từng người dùng (Multi-tenant isolation). Hệ thống cũng mặc định tắt Auto 100% cho tới khi bạn duyệt bài mẫu và tự bật.</div>
+        </details>
+
+        <details class="faq-item">
+          <summary>Chính sách dùng thử và hoàn tiền như thế nào?</summary>
+          <div class="faq-body">Bạn có thể bắt đầu ngay với bản Miễn phí trên PostFlow và VidFlow. Với các gói trả phí (Pro / Lifetime / ReplyFlow), ShareThings áp dụng chính sách hoàn tiền minh bạch trong 14 ngày theo điều khoản công khai ở chân trang.</div>
+        </details>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-col">
-        <a class="brand" href="/">
-          <img src="/assets/logo-64.png" alt="ShareThings" width="32" height="32">
-          <span class="brand-name">ShareThings</span>
+        <a class="brand" href="/" style="margin-bottom:10px;">
+          <img src="/assets/logo-64.png" alt="ShareThings" width="28" height="28">
+          <span>ShareThings</span>
         </a>
-        <p>Hệ sinh thái ứng dụng tự động hóa thiết thực tại Việt Nam cho gia đình trẻ, chủ shop kinh doanh và đội ngũ sáng tạo nội&nbsp;dung.</p>
-        <div class="trust-badges">
-          <span class="badge-pill">Thanh toán VietQR</span>
-          <span class="badge-pill">Tuân thủ NĐ 13/2023/NĐ-CP</span>
-        </div>
+        <p style="margin:0;color:var(--muted);">Hệ sinh thái ứng dụng tự động hóa Local-First cho nhà sáng tạo nội dung, chủ shop và gia đình Việt Nam &amp; Quốc tế.</p>
       </div>
+
       <div class="footer-col">
         <h4>Sản phẩm</h4>
         <ul>
-          <li><a href="/replyflow/">ReplyFlow v2</a> · <a href="https://bot.sharethings.top" target="_blank" rel="noopener">Mở App</a></li>
-          <li><a href="/camcuabe/">Cam Của Bé</a> · <a href="/camcuabe/blog/">Blog</a></li>
-          <li><a href="/vidflow">VidFlow Studio</a> · <a href="https://app.sharethings.top/" target="_blank" rel="noopener">Web</a></li>
           <li><a href="/socialhub">PostFlow (Social Hub)</a></li>
-          <li><a href="/huong-dan.html">Hướng dẫn sử dụng (có ảnh)</a></li>
+          <li><a href="/vidflow">VidFlow Studio</a></li>
+          <li><a href="/replyflow/">ReplyFlow v2</a></li>
+          <li><a href="/camcuabe/">Cam Của Bé / BabyGuard</a></li>
         </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Pháp lý</h4>
+        <h4>Pháp lý &amp; Bảo mật</h4>
         <ul>
-            <li><a href="/privacy">Chính sách bảo mật</a></li>
-            <li><a href="/camcuabe/policy.html">Bảo mật Cam Của Bé</a></li>
-            <li><a href="/terms">Điều khoản sử dụng</a></li>
-            <li><a href="/replyflow-refund">Chính sách hoàn tiền</a></li>
-            <li><a href="/data-deletion">Yêu cầu xóa dữ liệu</a></li>
+          <li><a href="/privacy.html">Chính sách Bảo mật</a></li>
+          <li><a href="/terms.html">Điều khoản Sử dụng</a></li>
+          <li><a href="/socialhub-policy.html">Chính sách PostFlow</a></li>
+          <li><a href="/vidflow-policy.html">Chính sách VidFlow</a></li>
+          <li><a href="/data-deletion.html">Xóa dữ liệu người dùng</a></li>
         </ul>
       </div>
+
       <div class="footer-col">
-        <h4>Liên hệ</h4>
+        <h4>Hỗ trợ trực tiếp</h4>
         <ul>
-          <li><span class="k">Zalo:</span><a href="https://zalo.me/0908674036" target="_blank" rel="noopener">0908674036</a></li>
-          <li><span class="k">Telegram:</span><a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">@nvtthanh11</a></li>
-          <li><span class="k">Email:</span><a href="mailto:contact@sharethings.top">contact@sharethings.top</a></li>
-          <li><span class="k">Khu vực:</span>TP.&nbsp;Hồ&nbsp;Chí&nbsp;Minh</li>
+          <li><a href="https://zalo.me/0908674036" target="_blank" rel="noopener">Zalo / Hotline: 0908674036</a></li>
+          <li><a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">Telegram: @nvtthanh11</a></li>
+          <li><a href="/huong-dan.html">Trung tâm Hướng dẫn</a></li>
+          <li><a href="/index-en.html">English Version</a></li>
         </ul>
       </div>
     </div>
+
     <div class="footer-bottom">
-      <span>&copy; 2026 ShareThings. Bảo lưu mọi quyền.</span>
-      <nav aria-label="Pháp lý">
-        <a href="/privacy">Chính sách bảo mật</a>
-        <a href="/terms">Điều khoản sử dụng</a>
-        <a href="/data-deletion">Yêu cầu xóa dữ liệu</a>
-      </nav>
+      <span>© 2026 ShareThings. Tất cả quyền được bảo lưu.</span>
+      <span>Built Local-First · PostgreSQL 16 · Cloudflare SSL</span>
     </div>
   </div>
 </footer>
 
-<div style="background: rgba(0,0,0,0.2); border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 0; margin-top: 30px; font-size: 0.82rem; color: #94a3b8; text-align: center;">
-  <div style="max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px;">
-    <span>🔒 <strong>Bảo mật &amp; Tuân thủ:</strong> Đạt tiêu chuẩn OWASP Top 10 &amp; An toàn cấp bởi VScanner (TLS 1.3 / HSTS Enforced)</span>
-    <a href="/privacy" style="color: #cbd5e1;">Chính sách bảo mật dữ liệu</a>
-    <a href="/terms" style="color: #cbd5e1;">Điều khoản thương mại &amp; Dịch vụ</a>
-    <a href="/data-deletion" style="color: #cbd5e1;">Yêu cầu xóa dữ liệu</a>
-  </div>
-</div>
+<script>
+(function () {
+  // Theme toggle
+  var themeBtn = document.getElementById('themeToggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function () {
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('st-theme', next); } catch (e) {}
+    });
+  }
 
-  <script src="/assets/review-mode.js" defer></script>
-  <script src="/assets/rf-chat-widget.js" defer></script>
+  // Mobile drawer
+  var menuBtn = document.getElementById('menuToggle');
+  var drawer = document.getElementById('mobileDrawer');
+  if (menuBtn && drawer) {
+    menuBtn.addEventListener('click', function () {
+      var open = drawer.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    drawer.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        drawer.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
+  // Interactive 3-Step Pipeline
+  var steps = [
+    {
+      img: '/assets/guides/vidflow-studio.png',
+      alt: 'Giao diện VidFlow Studio dựng video 48kHz',
+      title: 'VidFlow Studio — Sản xuất video không tốn phí render theo phút',
+      desc: 'Hỗ trợ đồng bộ trực tiếp sang PostFlow: 1 kịch bản tự dàn trang sang 9:16 (Shorts/Reels), 1:1 (Feed) và 16:9 (YouTube) mà không bị tràn chữ tiếng Việt.',
+      pills: ['Giọng đọc 48kHz', '9:16 · 1:1 · 16:9', '-map_metadata -1 sạch nhãn AI']
+    },
+    {
+      img: '/assets/socialhub/dashboard-desktop.png',
+      alt: 'Giao diện PostFlow Social Hub lên lịch 15 nền tảng',
+      title: 'PostFlow v4.0 — Quản lý 15 nền tảng × 6 quốc gia trong 1 màn hình',
+      desc: 'Tự chuyển ngữ chuẩn văn phong bản địa, khóa giãn cách 12h an toàn cho Meta, tự động thả link xuống Comment #1 và đo lượt click qua link rút gọn /r/...',
+      pills: ['15 Nền tảng', 'Tự thả Comment #1', 'Proxy & Geo-Targeting']
+    },
+    {
+      img: '/assets/guides/rf-02-inbox-3col.png',
+      alt: 'Giao diện hộp thư 3 cột ReplyFlow v2 chốt đơn 24/7',
+      title: 'ReplyFlow v2 — Nhận Webhook từ bài đăng, ẩn SĐT & chốt đơn 24/7',
+      desc: 'Khách vừa bình luận hỏi giá là tự ẩn SĐT chống cướp đơn, nhắn tin tư vấn đúng kịch bản và xuất mã VietQR động đối soát tiền vào tức thì.',
+      pills: ['Webhook HMAC-SHA256', 'Ẩn SĐT trong 1 giây', 'VietQR & SePay tự động']
+    }
+  ];
+
+  var tabs = document.querySelectorAll('.pipe-tab');
+  var pipeImg = document.getElementById('pipeImg');
+  var pipeTitle = document.getElementById('pipeTitle');
+  var pipeDesc = document.getElementById('pipeDesc');
+  var pipePills = document.getElementById('pipePills');
+  tabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var idx = Number(btn.getAttribute('data-step')) || 0;
+      var s = steps[idx];
+      if (!s) return;
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', t === btn ? 'true' : 'false'); });
+      pipeImg.src = s.img;
+      pipeImg.alt = s.alt;
+      pipeTitle.textContent = s.title;
+      pipeDesc.textContent = s.desc;
+      pipePills.innerHTML = s.pills.map(function (p) { return '<span>' + p + '</span>'; }).join('');
+    });
+  });
+
+  // Interactive ROI Calculator (VNĐ)
+  var range = document.getElementById('channelRange');
+  var valEl = document.getElementById('channelVal');
+  var saasEl = document.getElementById('saasAnnual');
+  var stEl = document.getElementById('stAnnual');
+  var saveEl = document.getElementById('saveAnnual');
+  function fmtVnd(n) { return n.toLocaleString('vi-VN') + ' đ'; }
+  function updateRoi() {
+    var ch = Number(range.value) || 5;
+    var saasMonthly = 250000 + (ch * 150000) + 380000;
+    var saasYr = saasMonthly * 12;
+    var stYr = 99000 * 12;
+    var diff = Math.max(0, saasYr - stYr);
+    valEl.textContent = ch;
+    saasEl.textContent = fmtVnd(saasYr);
+    stEl.textContent = fmtVnd(stYr);
+    saveEl.textContent = 'Tiết kiệm ~' + fmtVnd(diff) + ' / năm';
+  }
+  if (range) {
+    range.addEventListener('input', updateRoi);
+    updateRoi();
+  }
+})();
+</script>
 </body>
 </html>
