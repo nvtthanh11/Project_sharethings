@@ -567,15 +567,17 @@ button { font: inherit; color: inherit; cursor: pointer; }
   color: var(--ink-2);
 }
 .check-list li {
-  display: flex;
-  align-items: flex-start;
-  gap: 8px;
+  position: relative;
+  padding-left: 22px;
+  display: block;
 }
 .check-list li::before {
   content: "✓";
+  position: absolute;
+  left: 0;
+  top: 0;
   color: var(--accent);
   font-weight: 900;
-  flex-shrink: 0;
 }
 .product-card.family-card .check-list li::before { color: var(--teal); }
 .product-actions {
