@@ -291,8 +291,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .visual-frame img {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center;
+  background: var(--surface-alt);
 }
 .frame-caption {
   display: flex;
@@ -433,8 +434,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pipe-panel img {
   width: 100%;
   aspect-ratio: 16 / 10;
-  object-fit: cover;
-  object-position: top center;
+  object-fit: contain;
+  object-position: center;
+  background: var(--surface-alt);
   border-bottom: 1px solid var(--border);
 }
 .pipe-panel-body {
@@ -498,9 +500,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .product-thumb img {
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  object-position: top center;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  object-position: center;
+  background: var(--surface-alt);
 }
 .product-badge {
   position: absolute;
@@ -698,20 +701,81 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .trust-card h3 { margin: 0 0 6px; font-size: 1rem; font-weight: 800; }
 .trust-card p { margin: 0; font-size: 0.88rem; color: var(--ink-2); }
 
-/* 8. Compact Proof & Knowledge Hub */
-.proof-grid {
+/* 8. Smooth CSS Marquee Testimonials & Knowledge Hub */
+.marquee-shell {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 16px;
+  overflow: hidden;
+  padding-block: 4px;
+  mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent);
+}
+.marquee-track {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: st-marquee-left 42s linear infinite;
+}
+.marquee-track.reverse {
+  animation: st-marquee-right 46s linear infinite;
+}
+.marquee-shell:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes st-marquee-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+@keyframes st-marquee-right {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track, .marquee-track.reverse {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+  }
 }
 .proof-card {
-  padding: 22px;
+  width: min(360px, 84vw);
+  flex-shrink: 0;
+  padding: 20px;
   border-radius: var(--radius);
   border: 1px solid var(--border);
   background: var(--surface);
+  box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
+}
+
+/* Detail Page (/vong-khep-kin.html & /closed-loop.html) */
+.detail-step-grid {
+  display: grid;
+  gap: 24px;
+}
+.detail-step-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: center;
+  padding: clamp(20px, 3vw, 32px);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+.detail-step-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  background: var(--surface-alt);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+@media (max-width: 820px) {
+  .detail-step-card { grid-template-columns: 1fr; }
 }
 .proof-tag {
   align-self: flex-start;
