@@ -1,7 +1,7 @@
-/* ShareThings Live AI Support Widget (Auto-matches page language VI / EN) -> https://bot.sharethings.top (ws_demo) */
+/* ShareThings Live AI Support Widget (Auto-matches page language VI / EN) -> https://bot.sharethings.top (ws_sharethings_official) */
 (function () {
   if (document.getElementById('st-rf-widget')) return;
-  const API_URL = 'https://bot.sharethings.top/api/widget/ws_demo/message';
+  const API_URL = 'https://bot.sharethings.top/api/widget/ws_sharethings_official/message';
   const docLang = (document.documentElement.lang || '').toLowerCase();
   const isEn = docLang.startsWith('en') || /-en(\.html)?$/i.test(window.location.pathname);
 
