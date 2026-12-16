@@ -457,6 +457,10 @@
           </div>
         </div>
         <div id="vfStatusAlert" class="alert-status" style="margin-top:14px;">Vui lòng nhập Email và tích đồng ý Điều khoản ở Bước 1 để mở mã VietQR</div>
+        <div id="vfPostPayActions" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
+          <a href="https://app.sharethings.top/" target="_blank" rel="noopener" class="btn-primary" style="font-size:13.5px;padding:10px 16px;">🚀 Mở VidFlow Studio đăng nhập ngay</a>
+          <a href="https://zalo.me/0908674036" target="_blank" rel="noopener" class="btn-secondary" style="font-size:13.5px;padding:10px 16px;">💬 Báo đã CK / Hỗ trợ Zalo</a>
+        </div>
       </div>
     </div>
 
@@ -559,6 +563,7 @@ function selectVfPlan(val){
     else if(a===39000) tier='VFPRO39K';
     else if(a===1499000) tier='VFLIFETIME';
 
+    dlBtn.textContent = (a===0) ? '⬇️ Nhận bộ cài đặt VidFlow Studio (macOS / Windows)' : '📱 Xem mã VietQR thanh toán bên dưới ↓';
     if(a===0){
       amt.textContent='0đ (Bản Free gắn Logo)';
       memo.textContent='Không cần chuyển khoản';
@@ -610,10 +615,16 @@ function selectVfPlan(val){
   });
 
   dlBtn.addEventListener('click', function(){
+    var a = parseInt(pkgEl.value, 10) || 0;
     if(!chkEl.checked){
       chkEl.focus();
       alertEl.className='alert-status';
-      alertEl.textContent='⚠️ Bạn cần tích đồng ý Điều khoản miễn trừ trách nhiệm trước khi tải phần mềm!';
+      alertEl.textContent='⚠️ Bạn cần tích đồng ý Điều khoản miễn trừ trách nhiệm trước khi tiếp tục!';
+      return;
+    }
+    if(a > 0){
+      var qrSec = document.getElementById('vfQrBox');
+      if(qrSec){ qrSec.scrollIntoView({behavior:'smooth', block:'center'}); }
       return;
     }
     var dlSec = document.getElementById('download');
