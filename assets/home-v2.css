@@ -818,6 +818,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .hero-metrics { grid-template-columns: 1fr; gap: 10px; }
   .roi-results { grid-template-columns: 1fr; }
   .trust-grid, .footer-grid { grid-template-columns: 1fr; }
+  .nav-inner { gap: 8px; }
+  .brand-pill { display: none; }
+  .nav-actions { gap: 6px; }
+  .icon-btn { min-width: 40px; padding: 0 8px; }
   .nav-actions .btn-primary { display: none; }
   .hero-ctas .btn { width: 100%; }
 }
