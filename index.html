@@ -37,7 +37,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216b">
+  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216c">
 
   <script type="application/ld+json">
   {
@@ -98,7 +98,7 @@
     <div class="nav-actions">
       <a class="icon-btn" href="/index-en.html" aria-label="Switch to English" title="Switch to English">EN</a>
       <button id="themeToggle" class="icon-btn" type="button" aria-label="Đổi giao diện sáng tối" title="Đổi giao diện sáng tối">◐</button>
-      <a class="btn btn-primary" href="https://social.sharethings.top/">Mở PostFlow</a>
+      <a class="btn btn-primary" href="#ecosystem">Khám phá 4 App</a>
       <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Mở menu">☰</button>
     </div>
   </div>
@@ -121,8 +121,8 @@
         <h1>1 máy tính — trọn vòng <span class="highlight">Tạo Video, Phủ 15 Kênh &amp; Chốt Đơn 24/7</span></h1>
         <p class="hero-lead">Thay vì trả 3–4 triệu/tháng cho CapCut Pro, Buffer, Hootsuite và Manychat mà dữ liệu vẫn nằm trên máy chủ lạ — <strong>ShareThings</strong> kết nối khép kín 3 công cụ tự động hóa ngay trên hạ tầng của bạn (cùng nhánh gia đình <strong>Cam Của Bé / BabyGuard AI</strong> 100% offline).</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://social.sharethings.top/">Dùng thử PostFlow miễn phí →</a>
-          <a class="btn btn-secondary" href="#ecosystem">Xem cả 4 sản phẩm</a>
+          <a class="btn btn-primary" href="#ecosystem">Khám phá 4 sản phẩm →</a>
+          <a class="btn btn-secondary" href="#pipeline">Xem vòng khép kín 3 bước</a>
         </div>
         <div class="hero-metrics">
           <div class="metric-item">
@@ -143,11 +143,17 @@
       <div class="visual-frame">
         <div class="frame-bar">
           <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
-          <span class="frame-url">https://social.sharethings.top/ — PostFlow v4.0</span>
+          <span id="heroUrl" class="frame-url">https://app.sharethings.top/ — VidFlow Studio</span>
         </div>
-        <img src="/assets/socialhub/dashboard-desktop.png" alt="Giao diện thật của PostFlow (ShareThings Social Hub v4.0) quản lý đa kênh toàn cầu" width="1280" height="800" fetchpriority="high">
+        <div class="hero-switcher" role="tablist" aria-label="Xem nhanh giao diện 4 sản phẩm ShareThings">
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="true" data-hero="0">VidFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="1">PostFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="2">ReplyFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="3">Cam Của Bé</button>
+        </div>
+        <img id="heroImg" src="/assets/guides/vidflow-studio.png" alt="Giao diện thật hệ sinh thái ShareThings" width="1280" height="800" fetchpriority="high">
         <div class="frame-caption">
-          <span>Quản lý 1 chỗ: duyệt bài, dựng video 48kHz, tự thả Comment #1</span>
+          <span id="heroCap">VidFlow Studio: Dựng video 48kHz tự dàn 3 khung hình 9:16 · 1:1 · 16:9</span>
           <span class="live-tag">● Đang chạy 24/7</span>
         </div>
       </div>
@@ -594,6 +600,28 @@
       });
     });
   }
+
+  // Interactive 4-App Hero Switcher
+  var heroApps = [
+    { url: 'https://app.sharethings.top/ — VidFlow Studio', img: '/assets/guides/vidflow-studio.png', cap: 'VidFlow Studio: Dựng video 48kHz tự dàn 3 khung hình 9:16 · 1:1 · 16:9' },
+    { url: 'https://social.sharethings.top/ — PostFlow v4.0', img: '/assets/socialhub/dashboard-desktop.png', cap: 'PostFlow v4.0: Quản lý 15 nền tảng × 6 quốc gia, tự thả Comment #1' },
+    { url: 'https://bot.sharethings.top — ReplyFlow v2', img: '/assets/guides/rf-02-inbox-3col.png', cap: 'ReplyFlow v2: Hộp thư AI 3 cột, ẩn SĐT trong 1 giây & chốt đơn VietQR' },
+    { url: 'https://sharethings.top/camcuabe/ — Cam Của Bé', img: '/assets/camcuabe/og-camcuabe.png', cap: 'Cam Của Bé (BabyGuard AI): Giám sát giấc ngủ 100% offline bảo mật riêng tư' }
+  ];
+  var hBtns = document.querySelectorAll('.hero-sw-btn');
+  var hImg = document.getElementById('heroImg');
+  var hUrl = document.getElementById('heroUrl');
+  var hCap = document.getElementById('heroCap');
+  hBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var item = heroApps[Number(b.getAttribute('data-hero')) || 0];
+      if (!item) return;
+      hBtns.forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      hImg.src = item.img;
+      hUrl.textContent = item.url;
+      hCap.textContent = item.cap;
+    });
+  });
 
   // Interactive 3-Step Pipeline
   var steps = [

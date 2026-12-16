@@ -37,7 +37,7 @@
       } catch (e) {}
     })();
   </script>
-  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216b">
+  <link rel="stylesheet" href="/assets/home-v2.css?v=20261216c">
 
   <script type="application/ld+json">
   {
@@ -92,7 +92,7 @@
     <div class="nav-actions">
       <a class="icon-btn" href="/" aria-label="Chuyển sang Tiếng Việt" title="Chuyển sang Tiếng Việt">VI</a>
       <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
-      <a class="btn btn-primary" href="https://social.sharethings.top/">Open PostFlow</a>
+      <a class="btn btn-primary" href="#ecosystem">Explore 4 Apps</a>
       <button id="menuToggle" class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Open menu">☰</button>
     </div>
   </div>
@@ -115,8 +115,8 @@
         <h1>One machine — <span class="highlight">Create Videos, Publish to 15 Platforms &amp; Automate Replies 24/7</span></h1>
         <p class="hero-lead">Stop paying $150+/month across separate cloud tools like CapCut Pro, Buffer, Hootsuite, and Manychat. <strong>ShareThings</strong> connects video production, multilingual publishing, and 24/7 inbox automation in one private stack — plus <strong>BabyGuard AI</strong> for 100% offline nursery safety.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="https://social.sharethings.top/">Try PostFlow Free →</a>
-          <a class="btn btn-secondary" href="#ecosystem">Explore All 4 Products</a>
+          <a class="btn btn-primary" href="#ecosystem">Explore All 4 Products →</a>
+          <a class="btn btn-secondary" href="#pipeline">See 3-Step Closed Loop</a>
         </div>
         <div class="hero-metrics">
           <div class="metric-item">
@@ -137,11 +137,17 @@
       <div class="visual-frame">
         <div class="frame-bar">
           <span class="frame-dot"></span><span class="frame-dot"></span><span class="frame-dot"></span>
-          <span class="frame-url">https://social.sharethings.top/ — PostFlow v4.0</span>
+          <span id="heroUrl" class="frame-url">https://app.sharethings.top/?lang=en — VidFlow Studio</span>
         </div>
-        <img src="/assets/socialhub/dashboard-desktop.png" alt="Live PostFlow (ShareThings Social Hub v4.0) multi-platform dashboard" width="1280" height="800" fetchpriority="high">
+        <div class="hero-switcher" role="tablist" aria-label="Preview all 4 ShareThings apps">
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="true" data-hero="0">VidFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="1">PostFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="2">ReplyFlow</button>
+          <button class="hero-sw-btn" type="button" role="tab" aria-selected="false" data-hero="3">BabyGuard</button>
+        </div>
+        <img id="heroImg" src="/assets/guides/vidflow-studio.png" alt="Live preview of ShareThings Ecosystem apps" width="1280" height="800" fetchpriority="high">
         <div class="frame-caption">
-          <span>One cockpit: review posts, render 48kHz video, auto-post Comment #1</span>
+          <span id="heroCap">VidFlow Studio: Local 48kHz video studio with 9:16 · 1:1 · 16:9 auto reflow</span>
           <span class="live-tag">● Live 24/7</span>
         </div>
       </div>
@@ -586,6 +592,27 @@
       });
     });
   }
+
+  var heroApps = [
+    { url: 'https://app.sharethings.top/?lang=en — VidFlow Studio', img: '/assets/guides/vidflow-studio.png', cap: 'VidFlow Studio: Local 48kHz video studio with 9:16 · 1:1 · 16:9 auto reflow' },
+    { url: 'https://social.sharethings.top/ — PostFlow v4.0', img: '/assets/socialhub/dashboard-desktop.png', cap: 'PostFlow v4.0: 15 platforms × 6 markets, auto Comment #1 & click analytics' },
+    { url: 'https://bot.sharethings.top — ReplyFlow v2', img: '/assets/guides/rf-02-inbox-3col.png', cap: 'ReplyFlow v2: 3-column AI inbox, 1s phone-number hide & 24/7 replies' },
+    { url: 'https://babyguard.site/ — BabyGuard AI', img: '/assets/camcuabe/og-camcuabe.png', cap: 'BabyGuard AI: 100% offline nursery monitoring using any $20 Wi-Fi camera' }
+  ];
+  var hBtns = document.querySelectorAll('.hero-sw-btn');
+  var hImg = document.getElementById('heroImg');
+  var hUrl = document.getElementById('heroUrl');
+  var hCap = document.getElementById('heroCap');
+  hBtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var item = heroApps[Number(b.getAttribute('data-hero')) || 0];
+      if (!item) return;
+      hBtns.forEach(function (x) { x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+      hImg.src = item.img;
+      hUrl.textContent = item.url;
+      hCap.textContent = item.cap;
+    });
+  });
 
   var steps = [
     {
