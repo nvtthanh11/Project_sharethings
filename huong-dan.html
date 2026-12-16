@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hướng Dẫn Sử Dụng Toàn Diện (Có Ảnh Chụp Màn Hình) — ShareThings</title>
+  <meta name="description" content="Cẩm nang hướng dẫn sử dụng từng bước có ảnh chụp màn hình thật cho ReplyFlow v2, Cam Của Bé v3.1.4, VidFlow Studio và PostFlow thuộc hệ sinh thái ShareThings.">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .guide-wrap { max-width: 980px; margin: 0 auto; padding: 32px 18px 64px; }
+    .guide-toc { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 28px; }
+    .guide-toc a { padding: 8px 14px; border-radius: 99px; background: var(--surface); border: 1px solid var(--border); color: var(--text); text-decoration: none; font-weight: 600; font-size: 14px; }
+    .guide-toc a:hover { border-color: var(--accent); color: var(--accent); }
+    .guide-section { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 26px; margin-bottom: 24px; }
+    .guide-section h2 { margin: 0 0 10px; font-size: 22px; color: var(--accent); }
+    .guide-section h3 { margin: 18px 0 8px; font-size: 16.5px; }
+    .guide-figure { margin: 14px 0 20px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; background: var(--surface-2); }
+    .guide-figure img { display: block; width: 100%; height: auto; }
+    .guide-figure figcaption { padding: 10px 14px; font-size: 13px; color: var(--text-muted); border-top: 1px solid var(--border); }
+    .guide-steps { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;padding:14px 18px;">
+      <a href="/" style="font-weight:800;font-size:18px;color:var(--text);text-decoration:none;">ShareThings · Trung tâm Hướng dẫn</a>
+      <nav style="display:flex;gap:14px;font-size:14px;">
+        <a href="/">Trang chủ</a>
+        <a href="/replyflow/">ReplyFlow v2</a>
+        <a href="/camcuabe/">Cam Của Bé</a>
+        <a href="/vidflow.html">VidFlow</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="guide-wrap">
+    <span class="eyebrow-sm">Tài liệu Hướng dẫn Sử dụng Chính thức (Có Ảnh Chụp Màn Hình)</span>
+    <h1 style="margin:6px 0 10px;font-size:30px;">Cẩm Nang Sử Dụng Hệ Sinh Thái ShareThings</h1>
+    <p style="color:var(--text-muted);">Hướng dẫn chi tiết từng bước từ lúc trải nghiệm, cài đặt, kết nối đến thanh toán tự động cho toàn bộ 4 phần mềm. Bạn cũng có thể bấm nút <strong>💬 Hỏi Trợ lý AI</strong> ở góc phải dưới để hỏi trực tiếp bất kỳ thắc mắc nào 24/7.</p>
+
+    <div class="guide-toc">
+      <a href="#replyflow">1. ReplyFlow v2 (Hộp thư AI Đa kênh)</a>
+      <a href="#camcuabe">2. Cam Của Bé v3.1.4 (Camera AI cho bé)</a>
+      <a href="#vidflow">3. VidFlow Studio (Tự động làm Video)</a>
+      <a href="#postflow">4. PostFlow (Đăng bài Đa quốc gia)</a>
+      <a href="#thanh-toan">5. Thanh toán &amp; Hỗ trợ 1-1</a>
+    </div>
+
+    <!-- SECTION 1: REPLYFLOW V2 -->
+    <section id="replyflow" class="guide-section">
+      <h2>1. Hướng Dẫn Sử Dụng ReplyFlow v2 — Hộp Thư AI Đa Kênh</h2>
+      <p>Truy cập trực tiếp trên trình duyệt (không cần tải app cài máy): <a href="https://bot.sharethings.top" target="_blank" rel="noopener"><strong>https://bot.sharethings.top</strong></a></p>
+
+      <h3>Bước 1: Trải nghiệm thật bằng chính bảng giá của shop (0 cần đăng ký)</h3>
+      <ol class="guide-steps">
+        <li>Mở <code>https://bot.sharethings.top</code> — ở cột bên trái, kéo thả file Excel (<code>.xlsx</code>), CSV bảng giá thật của shop bạn hoặc dán nhanh vài dòng sản phẩm.</li>
+        <li>Bấm <strong>✨ Đọc bảng giá &amp; Bật AI test ngay</strong> (bóc tách 0 token trong 0.05s, phiên tạm cô lập riêng tư 30 phút).</li>
+        <li>Nhắn thử 10 câu hỏi giá, tồn kho, mặc cả ngay trên chính sản phẩm vừa nạp. Thấy ưng bấm <strong>🚀 Giữ nguyên bảng giá này &amp; Kích hoạt ngay</strong>.</li>
+      </ol>
+      <figure class="guide-figure">
+        <img src="/assets/guides/rf-01-try-sandbox.png" alt="Màn hình trải nghiệm up bảng giá thật trên ReplyFlow v2" loading="lazy">
+        <figcaption>Ảnh 1: Khung tải file sản phẩm thật &amp; chat kiểm chứng AI ngay không cần đăng nhập.</figcaption>
+      </figure>
+
+      <h3>Bước 2: Kết nối kênh &amp; Quản lý trên 1 màn hình Hộp thư 3 cột</h3>
+      <ol class="guide-steps">
+        <li>Vào tab <strong>🔌 Kênh</strong>, bấm vào logo nền tảng muốn kết nối: <strong>Meta (Facebook Messenger, Comments &amp; Instagram)</strong> kết nối 1-Click; <strong>Telegram Bot</strong> (30 giây qua @BotFather); <strong>Web Livechat</strong> (1 dòng script); <strong>Zalo OA</strong> (doanh nghiệp tự cắm BYO).</li>
+        <li>Mọi hội thoại gom về <strong>1 màn hình 3 cột</strong>. Có đúng <strong>1 nút Bật / Tắt AI</strong> riêng cho từng khách — khi nhân viên gõ tay vào, AI tự tắt để không tranh lời.</li>
+        <li>Cột phải hiển thị <strong>10 Nhóm Tâm Lý</strong>, <strong>Kỹ năng chăm sóc riêng (Care Skills)</strong>, <strong>AI Tự động Upsell</strong> và nút <strong>Chèn câu chốt đơn 1-Click</strong> (mở khóa đầy đủ ở gói Pro).</li>
+      </ol>
+      <figure class="guide-figure">
+        <img src="/assets/guides/rf-02-inbox-3col.png" alt="Giao diện Hộp thư 3 cột ReplyFlow v2" loading="lazy">
+        <figcaption>Ảnh 2: Hộp thư 3 cột hợp nhất đa kênh, nút Bật/Tắt AI từng khách và cột Hồ sơ Tâm lý AI.</figcaption>
+      </figure>
+
+      <h3>Bước 3: Tự học lịch sử chat cũ &amp; Smart Cache Đồng Nghĩa (0 lượt AI)</h3>
+      <ol class="guide-steps">
+        <li>Vào tab <strong>🧠 Huấn luyện AI</strong> $\rightarrow$ bấm <strong>Chạy Tự học ngay</strong> để hệ thống quét lịch sử chat cũ (nén 0 token + phân tích mẻ 10 khách/lần) tự dựng giọng văn và kho FAQ.</li>
+        <li>Tại khung <strong>Smart Cache đồng nghĩa</strong>, bạn có thể bấm nút thử câu lệch chữ (vd <em>"Tiền giao hàng đi tỉnh hết mấy chục?"</em> vẫn khớp FAQ <em>"Phí ship bao nhiêu?"</em> trong ~7ms và <strong>không trừ lượt AI</strong>).</li>
+      </ol>
+      <figure class="guide-figure">
+        <img src="/assets/guides/rf-03-smart-cache.png" alt="Test Smart Cache đồng nghĩa trên ReplyFlow v2" loading="lazy">
+        <figcaption>Ảnh 3: Khu vực Huấn luyện AI &amp; kiểm thử Smart Cache đồng nghĩa (0 lượt AI).</figcaption>
+      </figure>
+
+      <h3>Bước 4: Chọn Gói &amp; Thanh toán tự động</h3>
+      <ul>
+        <li><strong>Starter:</strong> 179.000đ (2.000 lượt AI, mỗi nền tảng 1 Page/Kênh).</li>
+        <li><strong>Pro Đa Kênh:</strong> 299.000đ (8.000 lượt AI, không giới hạn Page, mở khóa 10 Nhóm Tâm Lý + Upsell + Câu chốt đơn 1-Click + Telegram Alert + Zalo OA BYO).</li>
+        <li><strong>Bản Quyền Mua Đứt (Pro + BYOK):</strong> 1.999.000đ (Full Pro + tự cắm API Key riêng mã hóa AES-256 trên Cloud).</li>
+        <li><strong>Nạp thêm lượt chat:</strong> 49.000đ / 2.000 lượt (cộng dồn không hết hạn).</li>
+      </ul>
+      <figure class="guide-figure">
+        <img src="/assets/guides/rf-04-packages.png" alt="Bảng Gói và Lịch sử giao dịch ReplyFlow v2" loading="lazy">
+        <figcaption>Ảnh 4: Màn hình Gói dịch vụ, thanh toán VietQR tự động và Lịch sử giao dịch.</figcaption>
+      </figure>
+    </section>
+
+    <!-- SECTION 2: CAM CỦA BÉ -->
+    <section id="camcuabe" class="guide-section">
+      <h2>2. Hướng Dẫn Cài Đặt Cam Của Bé (v3.1.4) — Camera AI 100% Cục Bộ</h2>
+      <p>Tải miễn phí cho macOS (M1–M4) &amp; Windows 10/11 tại: <a href="/camcuabe/"><strong>https://sharethings.top/camcuabe/</strong></a></p>
+      <ol class="guide-steps">
+        <li><strong>Tải &amp; Cài đặt (0đ, không cần thẻ):</strong> Mở file <code>.DMG</code> (Mac) hoặc <code>.EXE</code> (Windows). Bạn được mở sẵn <strong>14 ngày Full Pro miễn phí</strong>; sau 14 ngày tự chuyển về <strong>Camera thường miễn phí trọn đời</strong> nếu chưa nâng cấp.</li>
+        <li><strong>Kết nối Camera trong 60 giây:</strong> Dùng tính năng <strong>Tự quét Camera LAN</strong> để nhận Webcam hoặc camera Wi-Fi RTSP/ONVIF giá rẻ (TP-Link Tapo, Imou, Ezviz, Reolink, Hikvision...). Mọi video xử lý <strong>100% cục bộ Zero-Cloud</strong> trên máy tính trong nhà.</li>
+        <li><strong>Xem trên điện thoại &amp; Cảnh báo Telegram:</strong> Quét mã QR trong app bằng iPhone/Android để gắn icon PWA (khóa mã hóa 128-bit riêng của gia đình) và nhận ảnh chụp cảnh báo lật sấp / nhịp thở / tiếng khóc (đã lọc REM 3s) qua Telegram.</li>
+        <li><strong>Xuất Phiếu khám Nhi khoa A4 (1-Click):</strong> Tổng hợp giờ ngủ, nhịp thở BPM, góc nghiêng đầu 3D và tăng trưởng WHO.</li>
+      </ol>
+      <p><strong>Bảng giá Pro (VNĐ):</strong> <strong>29.000đ/tháng</strong> hoặc <strong>199.000đ/năm</strong> (tiết kiệm 43%) — hoàn tiền 100% trong 30 ngày.</p>
+      <figure class="guide-figure">
+        <img src="/assets/camcuabe/og-camcuabe.png" alt="Giao diện Cam Của Bé v3.1.4" loading="lazy">
+        <figcaption>Ảnh 5: Giao diện theo dõi giấc ngủ &amp; nhịp thở quang học không dây Cam Của Bé v3.1.4.</figcaption>
+      </figure>
+      <figure class="guide-figure">
+        <img src="/assets/camcuabe/sbar_vi.png" alt="Phiếu tóm tắt khám Nhi 1 trang A4 chuẩn SBAR" loading="lazy">
+        <figcaption>Ảnh 6: Mẫu Phiếu tóm tắt khám Nhi 1 trang A4 xuất 1-Click từ Cam Của Bé.</figcaption>
+      </figure>
+    </section>
+
+    <!-- SECTION 3: VIDFLOW STUDIO -->
+    <section id="vidflow" class="guide-section">
+      <h2>3. Hướng Dẫn Sử Dụng VidFlow Studio — Sản Xuất Video Tự Động</h2>
+      <p>Mở Web Studio trực tiếp tại: <a href="https://app.sharethings.top/" target="_blank" rel="noopener"><strong>https://app.sharethings.top/</strong></a> (hoặc trang giới thiệu <a href="/vidflow.html">/vidflow.html</a>).</p>
+      <ol class="guide-steps">
+        <li>Nhập chủ đề hoặc dán bài viết $\rightarrow$ AI tự động viết kịch bản giữ chân 5 khối &amp; chia phân cảnh.</li>
+        <li>Chọn 1 trong <strong>8 mẫu Template Vector/Editorial sạch Content ID 100%</strong> (tỷ lệ 9:16 TikTok/Reels/Shorts hoặc 16:9 YouTube dài 10–15 phút).</li>
+        <li>Chọn giọng đọc 48kHz tự nhiên + nhạc nền Auto-Ducking $\rightarrow$ bấm <strong>Xuất Video MP4</strong> (tự tẩy sạch metadata kỹ thuật). Hỗ trợ nối Ollama Local AI 0đ trên Desktop.</li>
+      </ol>
+      <figure class="guide-figure">
+        <img src="/assets/guides/vidflow-studio.png" alt="Giao diện VidFlow Studio" loading="lazy">
+        <figcaption>Ảnh 7: Giao diện biên tập &amp; xuất video tự động trên VidFlow Studio.</figcaption>
+      </figure>
+    </section>
+
+    <!-- SECTION 4: POSTFLOW -->
+    <section id="postflow" class="guide-section">
+      <h2>4. Hướng Dẫn Sử Dụng PostFlow (ShareThings Social Hub)</h2>
+      <p>Tự động viết bài bán hàng 6 ngôn ngữ (VI, EN, JA, KO, ES, DE), tự vẽ ảnh Infographic 0đ và rải lịch 24/7 lên 14 nền tảng, kết nối khép kín <strong>VidFlow → PostFlow → ReplyFlow</strong>. Gói Pro <strong>99.000đ/tháng</strong> · Lifetime <strong>1.490.000đ</strong> (hoàn tiền 14 ngày).</p>
+      <figure class="guide-figure">
+        <img src="/assets/socialhub/dashboard-desktop.png" alt="Giao diện PostFlow Social Hub" loading="lazy">
+        <figcaption>Ảnh 8: Bảng điều khiển đa nền tảng đa quốc gia PostFlow (ShareThings Social Hub).</figcaption>
+      </figure>
+    </section>
+
+    <!-- SECTION 5: THANH TOÁN & HỖ TRỢ -->
+    <section id="thanh-toan" class="guide-section">
+      <h2>5. Thanh Toán Tự Động &amp; Liên Hệ Hỗ Trợ 1-1</h2>
+      <ul>
+        <li><strong>Thanh toán tự động VietQR / SePay:</strong> Quét mã QR trực tiếp trên web/app, kích hoạt tự động trong 10–30 giây, không tự động trừ tiền ẩn.</li>
+        <li><strong>Chính sách hoàn tiền minh bạch:</strong> ReplyFlow hoàn 100% trong 7 ngày; PostFlow 14 ngày; Cam Của Bé 30 ngày.</li>
+        <li><strong>Hỗ trợ trực tiếp 1-1:</strong> Zalo/Hotline <a href="https://zalo.me/0908674036" target="_blank" rel="noopener">0908674036</a> · Telegram <a href="https://t.me/nvtthanh11" target="_blank" rel="noopener">@nvtthanh11</a> · Email <a href="mailto:nvtthanh11@gmail.com">nvtthanh11@gmail.com</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="/assets/rf-chat-widget.js" defer></script>
+</body>
+</html>

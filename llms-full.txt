@@ -60,10 +60,12 @@ Hướng dẫn cài đặt: https://sharethings.top/replyflow-huong-dan.html
 Pháp lý: https://sharethings.top/replyflow-privacy.html · https://sharethings.top/replyflow-terms.html · https://sharethings.top/replyflow-data-deletion.html
 
 - **Chức năng:** Kết nối chính thức qua Meta Graph API (tuyệt đối không cần mật khẩu Facebook cá nhân), tự động tư vấn chốt đơn 24/7 trên Fanpage, ẩn ngay bình luận chứa số điện thoại để chống cướp khách, tạo mã VietQR động gửi khách và tự động đối soát qua Webhook SePay.
-- **Bảng giá:**
-  - **VIP:** Phí khởi tạo ban đầu `19.000đ` (đã kèm 30 ngày), duy trì `10.000đ/tháng`.
-  - **RUBY:** `299.000đ/tháng` (AI học lịch sử chat & cá nhân hóa theo tâm lý khách hàng).
-  - **DIAMOND:** `1.999.000đ` bản quyền trọn đời 1 Fanpage (cài đặt riêng Self-Hosted).
+- **Bảng giá ReplyFlow v2 (https://bot.sharethings.top):**
+  - **Starter (Khởi tạo):** `179.000đ` (2.000 lượt AI, mỗi nền tảng 1 Page/Kênh, tự học lịch sử chat cũ, Smart Cache đồng nghĩa 0 lượt, chống spam 4 tầng).
+  - **Pro Đa Kênh:** `299.000đ` (8.000 lượt AI, không giới hạn Page/Kênh, mở khóa 10 Nhóm Tâm Lý + Care Skills + AI Upsell + Câu chốt đơn 1-Click + Telegram Alert + Zalo OA BYO).
+  - **Bản Quyền Mua Đứt (Pro + BYOK):** `1.999.000đ` (Full Pro + tự cắm API Key riêng mã hóa AES-256 trên Cloud + 20.000 lượt AI).
+  - **Nạp thêm lượt chat:** `49.000đ / 2.000 lượt` (cộng dồn không hết hạn).
+- **Hướng dẫn sử dụng có ảnh chụp màn hình:** https://sharethings.top/huong-dan.html
 
 
 ## PostFlow (ShareThings Social Hub)
