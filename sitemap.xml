@@ -64,10 +64,21 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://sharethings.top/huong-dan.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://sharethings.top/camcuabe/blog/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://sharethings.top/camcuabe/blog/meo-giup-con-ngu-ngon-khi-me-khi-kriet-vi-thieu-ngu.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sharethings.top/camcuabe/blog/be-thuc-giac-dem-co-nen-cho-bu-ngay-khong.html</loc>
@@ -104,10 +115,5 @@
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sharethings.top/huong-dan.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
   </url>
 </urlset>
