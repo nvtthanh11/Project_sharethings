@@ -70,9 +70,15 @@
   </url>
   <url>
     <loc>https://sharethings.top/camcuabe/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://sharethings.top/camcuabe/blog/ung-dung-ai-cuc-bo-va-giai-phap-an-toan-cho-giac-ngu-cua-be.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://sharethings.top/camcuabe/blog/meo-giup-con-ngu-ngon-khi-me-khi-kriet-vi-thieu-ngu.html</loc>
